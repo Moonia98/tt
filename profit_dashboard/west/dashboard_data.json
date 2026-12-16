@@ -2,7 +2,7 @@
   "source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算10.25.xlsx",
   "order_source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算10.25.xlsx",
   "cost_source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算8.15.xlsx",
-  "generated_at": "2026-12-11 11:53:09",
+  "generated_at": "2026-12-16 15:40:22",
   "period": {
     "start": "2026-05-09",
     "end": "2026-12-12"
@@ -18,43 +18,43 @@
     "penalty_orders": 17.0,
     "penalty": 840.0,
     "consumable_orders": 159.0,
-    "consumable_cost": 811.6419999999999,
-    "warehouse_order_ops_cost": 1127.2039999999986,
+    "consumable_cost": 811.642,
+    "warehouse_order_ops_cost": 1127.204,
     "advertising_cost": 16.299999999999997,
     "aftersales_orders": 54.0,
     "aftersales_units": 101.0,
     "aftersales_rate": 0.04671280276816609,
     "aftersales_unit_rate": 0.06688741721854305,
-    "aftersales_refund": 2650.3300000000004,
-    "aftersales_freight_refund": 935.9200000000001,
+    "aftersales_refund": 2650.33,
+    "aftersales_freight_refund": 935.92,
     "aftersales_unpaid_loss_units": 4.0,
     "aftersales_loss_cogs": 1540.3374453576705,
     "aftersales_cost": 5126.587445357671,
     "return_relist_cost": 50.986,
     "freight_loss_orders": 369.0,
     "freight_loss_rate": 0.31920415224913495,
-    "freight_income": 22907.409999999996,
-    "freight_cost": 23791.2024,
+    "freight_income": 22907.41,
+    "freight_cost": 23791.202400000002,
     "freight_loss": -883.7924000000021,
-    "avg_freight_loss_per_order": -1.1440876744185975,
-    "unit_cost": 20.61631964889585,
+    "avg_freight_loss_per_order": -1.1440876744186057,
+    "unit_cost": 20.614925076514698,
     "cogs": 27456.253016293136,
-    "gross_profit": 9534.62513834919,
-    "gross_margin": 0.1386757744673709,
+    "gross_profit": 9534.625138349194,
+    "gross_margin": 0.13867577446737092,
     "cancel_rate": 0.051681706316652996,
     "head_freight_compensation_income": 0.0,
     "head_freight_compensation_cogs": 0.0,
     "head_freight_compensation_net": 0.0,
-    "current_sales_net_profit": 9534.62513834919,
+    "current_sales_net_profit": 9534.625138349194,
     "resend_units": 6.0,
-    "projected_remaining_profit": 2154.8629824298255,
-    "projected_total_net_profit": 11689.488120779017,
+    "projected_remaining_profit": 2154.862982429848,
+    "projected_total_net_profit": 11689.488120779042,
     "current_inventory_spend_ex_future_ops": 27536.022736425904,
-    "current_order_spend": 26586.348399999995,
-    "current_total_spend": 54122.3711364259,
+    "current_order_spend": 26586.348400000003,
+    "current_total_spend": 54122.37113642591,
     "current_spend_breakdown": [],
-    "current_collected": 66104.46999999999,
-    "current_cash_gap": -11982.098863574087,
+    "current_collected": 66104.47,
+    "current_cash_gap": -11982.098863574094,
     "current_cash_loss": 0
   },
   "products": [
@@ -70,13 +70,13 @@
       "remaining_qty": 1.0,
       "stock_days": 0.26923076923076955,
       "avg_daily_7d": 3.71428571428571,
-      "avg_net_profit": 3.6377060398634313,
-      "projected_remaining_profit": 3.6377060398634313,
+      "avg_net_profit": 3.637706039863353,
+      "projected_remaining_profit": 3.637706039863353,
       "placed_orders": 313,
       "paid_orders": 292,
       "paid_units": 381.0,
-      "sales": 8018.010000000032,
-      "avg_unit_price": 21.044645669291423,
+      "sales": 8018.01,
+      "avg_unit_price": 21.044645669291338,
       "cancel_orders": 21,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 7,
@@ -89,22 +89,22 @@
       "aftersales_units": 17.0,
       "aftersales_rate": 0.05136986301369863,
       "aftersales_unit_rate": 0.04461942257217848,
-      "aftersales_refund": 357.46000000000015,
-      "aftersales_freight_refund": 302.75000000000006,
+      "aftersales_refund": 357.46,
+      "aftersales_freight_refund": 302.75,
       "aftersales_unpaid_loss_units": 0.0,
       "aftersales_loss_cogs": 244.5390254063125,
-      "aftersales_cost": 904.7490254063127,
+      "aftersales_cost": 904.7490254063125,
       "return_relist_cost": 0.0,
       "freight_loss_orders": 84,
       "freight_loss_rate": 0.2876712328767123,
-      "freight_income": 5858.980000000001,
-      "freight_cost": 5727.064900000003,
-      "freight_loss": 131.91509999999835,
-      "avg_freight_loss_per_order": 0.45176404109588475,
+      "freight_income": 5858.9800000000005,
+      "freight_cost": 5727.0649,
+      "freight_loss": 131.91510000000017,
+      "avg_freight_loss_per_order": 0.45176404109589097,
       "unit_cost": 14.3846485533125,
       "cogs": 5236.01207340575,
-      "gross_profit": 1385.9660011879673,
-      "gross_margin": 0.09987511709585176,
+      "gross_profit": 1385.9660011879375,
+      "gross_margin": 0.09987511709584984,
       "cancel_rate": 0.0670926517571885
     },
     {
@@ -119,13 +119,13 @@
       "remaining_qty": 278.0,
       "stock_days": 108.11111111111117,
       "avg_daily_7d": 2.57142857142857,
-      "avg_net_profit": 7.615992297357734,
-      "projected_remaining_profit": 2117.24585866545,
+      "avg_net_profit": 7.615992297357814,
+      "projected_remaining_profit": 2117.2458586654725,
       "placed_orders": 307,
       "paid_orders": 289,
       "paid_units": 319.0,
-      "sales": 8002.519999999977,
-      "avg_unit_price": 25.086269592476416,
+      "sales": 8002.5199999999995,
+      "avg_unit_price": 25.086269592476487,
       "cancel_orders": 18,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 4,
@@ -138,22 +138,22 @@
       "aftersales_units": 17.0,
       "aftersales_rate": 0.058823529411764705,
       "aftersales_unit_rate": 0.05329153605015674,
-      "aftersales_refund": 331.99000000000007,
+      "aftersales_refund": 331.99,
       "aftersales_freight_refund": 262.56,
       "aftersales_unpaid_loss_units": 4.0,
       "aftersales_loss_cogs": 267.99067142857143,
-      "aftersales_cost": 862.5406714285715,
+      "aftersales_cost": 862.5406714285714,
       "return_relist_cost": 0.0,
       "freight_loss_orders": 72,
       "freight_loss_rate": 0.2491349480968858,
-      "freight_income": 5827.459999999996,
-      "freight_cost": 5475.802699999999,
-      "freight_loss": 351.6572999999971,
-      "avg_freight_loss_per_order": 1.2168072664359761,
+      "freight_income": 5827.46,
+      "freight_cost": 5475.8027,
+      "freight_loss": 351.65729999999985,
+      "avg_freight_loss_per_order": 1.2168072664359857,
       "unit_cost": 15.764157142857142,
       "cogs": 4823.832085714285,
-      "gross_profit": 2429.5015428571173,
-      "gross_margin": 0.1756692014635684,
+      "gross_profit": 2429.501542857143,
+      "gross_margin": 0.17566920146356993,
       "cancel_rate": 0.05863192182410423
     },
     {
@@ -168,19 +168,19 @@
       "remaining_qty": 30.0,
       "stock_days": 42.00000000000002,
       "avg_daily_7d": 0.714285714285714,
-      "avg_net_profit": -10.238719205003113,
-      "projected_remaining_profit": -307.16157615009337,
+      "avg_net_profit": -10.238719205003099,
+      "projected_remaining_profit": -307.16157615009297,
       "placed_orders": 177,
       "paid_orders": 167,
       "paid_units": 269.0,
-      "sales": 2098.7499999999977,
-      "avg_unit_price": 7.802044609665419,
+      "sales": 2098.75,
+      "avg_unit_price": 7.802044609665428,
       "cancel_orders": 10,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 4,
       "penalty": 160.0,
       "consumable_orders": 46,
-      "consumable_cost": 264.5759999999999,
+      "consumable_cost": 264.576,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
       "aftersales_orders": 3,
@@ -195,14 +195,14 @@
       "return_relist_cost": 0.0,
       "freight_loss_orders": 52,
       "freight_loss_rate": 0.31137724550898205,
-      "freight_income": 3385.589999999999,
-      "freight_cost": 3295.6456000000003,
-      "freight_loss": 89.9443999999985,
-      "avg_freight_loss_per_order": 0.5385892215568772,
+      "freight_income": 3385.59,
+      "freight_cost": 3295.6456,
+      "freight_loss": 89.94440000000031,
+      "avg_freight_loss_per_order": 0.5385892215568882,
       "unit_cost": 15.922430729166669,
       "cogs": 3757.6936520833337,
-      "gross_profit": -2754.2154661458376,
-      "gross_margin": -0.5021963383280101,
+      "gross_profit": -2754.2154661458335,
+      "gross_margin": -0.5021963383280091,
       "cancel_rate": 0.05649717514124294
     },
     {
@@ -217,13 +217,13 @@
       "remaining_qty": 1.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 12.9407136958133,
-      "projected_remaining_profit": 12.9407136958133,
+      "avg_net_profit": 12.940713695813368,
+      "projected_remaining_profit": 12.940713695813368,
       "placed_orders": 153,
       "paid_orders": 148,
       "paid_units": 159.0,
-      "sales": 5439.769999999991,
-      "avg_unit_price": 34.21238993710686,
+      "sales": 5439.7699999999995,
+      "avg_unit_price": 34.21238993710691,
       "cancel_orders": 5,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 0,
@@ -236,22 +236,22 @@
       "aftersales_units": 7.0,
       "aftersales_rate": 0.04054054054054054,
       "aftersales_unit_rate": 0.0440251572327044,
-      "aftersales_refund": 238.77000000000004,
-      "aftersales_freight_refund": 120.37,
+      "aftersales_refund": 238.76999999999998,
+      "aftersales_freight_refund": 120.36999999999999,
       "aftersales_unpaid_loss_units": 0.0,
       "aftersales_loss_cogs": 133.64911230540702,
-      "aftersales_cost": 492.78911230540706,
+      "aftersales_cost": 492.789112305407,
       "return_relist_cost": 0.0,
       "freight_loss_orders": 32,
       "freight_loss_rate": 0.21621621621621623,
-      "freight_income": 2951.6799999999967,
-      "freight_cost": 2913.4993999999997,
-      "freight_loss": 38.18059999999696,
-      "avg_freight_loss_per_order": 0.2579770270270065,
+      "freight_income": 2951.68,
+      "freight_cost": 2913.4994,
+      "freight_loss": 38.180599999999686,
+      "avg_freight_loss_per_order": 0.2579770270270249,
       "unit_cost": 19.09273032934386,
       "cogs": 2902.0950100602663,
-      "gross_profit": 2057.5734776343147,
-      "gross_margin": 0.24519880087878945,
+      "gross_profit": 2057.5734776343256,
+      "gross_margin": 0.24519880087879042,
       "cancel_rate": 0.032679738562091505
     },
     {
@@ -266,13 +266,13 @@
       "remaining_qty": 3.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 12.075106163216594,
-      "projected_remaining_profit": 36.22531848964978,
+      "avg_net_profit": 12.075106163216532,
+      "projected_remaining_profit": 36.225318489649595,
       "placed_orders": 84,
       "paid_orders": 84,
       "paid_units": 87.0,
-      "sales": 4072.580000000002,
-      "avg_unit_price": 46.811264367816115,
+      "sales": 4072.58,
+      "avg_unit_price": 46.811264367816094,
       "cancel_orders": 0,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 1,
@@ -293,14 +293,14 @@
       "return_relist_cost": 0.0,
       "freight_loss_orders": 37,
       "freight_loss_rate": 0.44047619047619047,
-      "freight_income": 1684.070000000003,
-      "freight_cost": 1862.9878,
-      "freight_loss": -178.91779999999721,
-      "avg_freight_loss_per_order": -2.1299738095237766,
+      "freight_income": 1684.07,
+      "freight_cost": 1862.9877999999999,
+      "freight_loss": -178.91779999999994,
+      "avg_freight_loss_per_order": -2.129973809523809,
       "unit_cost": 29.31080418161105,
       "cogs": 2462.1075512553284,
-      "gross_profit": 1050.5342361998437,
-      "gross_margin": 0.18249055200504508,
+      "gross_profit": 1050.5342361998382,
+      "gross_margin": 0.1824905520050443,
       "cancel_rate": 0.0
     },
     {
@@ -315,20 +315,20 @@
       "remaining_qty": 0.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 4.38862880638634,
+      "avg_net_profit": 4.388628806386315,
       "projected_remaining_profit": 0.0,
       "placed_orders": 77,
       "paid_orders": 75,
       "paid_units": 128.0,
-      "sales": 4298.7300000000005,
-      "avg_unit_price": 33.583828125000004,
+      "sales": 4298.73,
+      "avg_unit_price": 33.583828125,
       "cancel_orders": 2,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 1,
       "penalty": 80.0,
       "consumable_orders": 0,
       "consumable_cost": 0.0,
-      "warehouse_order_ops_cost": 675.2199999999989,
+      "warehouse_order_ops_cost": 675.22,
       "advertising_cost": 0.0,
       "aftersales_orders": 9,
       "aftersales_units": 18.0,
@@ -342,14 +342,14 @@
       "return_relist_cost": 0.0,
       "freight_loss_orders": 28,
       "freight_loss_rate": 0.37333333333333335,
-      "freight_income": 1427.6300000000015,
-      "freight_cost": 1655.5350000000003,
-      "freight_loss": -227.90499999999884,
-      "avg_freight_loss_per_order": -3.038733333333318,
+      "freight_income": 1427.63,
+      "freight_cost": 1655.535,
+      "freight_loss": -227.90499999999997,
+      "avg_freight_loss_per_order": -3.038733333333333,
       "unit_cost": 15.599222756113681,
       "cogs": 1715.914503172505,
-      "gross_profit": 561.7444872174515,
-      "gross_margin": 0.09809800418022116,
+      "gross_profit": 561.7444872174483,
+      "gross_margin": 0.09809800418022065,
       "cancel_rate": 0.025974025974025976
     },
     {
@@ -364,13 +364,13 @@
       "remaining_qty": 0.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": -0.490540833333343,
+      "avg_net_profit": -0.49054083333333587,
       "projected_remaining_profit": -0.0,
       "placed_orders": 39,
       "paid_orders": 38,
       "paid_units": 64.0,
-      "sales": 1008.0599999999998,
-      "avg_unit_price": 15.750937499999997,
+      "sales": 1008.06,
+      "avg_unit_price": 15.7509375,
       "cancel_orders": 1,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 0,
@@ -391,14 +391,14 @@
       "return_relist_cost": 0.0,
       "freight_loss_orders": 15,
       "freight_loss_rate": 0.39473684210526316,
-      "freight_income": 748.3899999999996,
+      "freight_income": 748.39,
       "freight_cost": 803.23,
-      "freight_loss": -54.84000000000037,
-      "avg_freight_loss_per_order": -1.443157894736852,
+      "freight_loss": -54.84000000000003,
+      "avg_freight_loss_per_order": -1.4431578947368429,
       "unit_cost": 14.523353333333334,
       "cogs": 929.4946133333334,
-      "gross_profit": -31.39461333333395,
-      "gross_margin": -0.01787390095552618,
+      "gross_profit": -31.394613333333496,
+      "gross_margin": -0.017873900955525917,
       "cancel_rate": 0.02564102564102564
     },
     {
@@ -413,8 +413,8 @@
       "remaining_qty": 6.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 48.662493614857034,
-      "projected_remaining_profit": 291.9749616891422,
+      "avg_net_profit": 48.66249361485706,
+      "projected_remaining_profit": 291.9749616891424,
       "placed_orders": 38,
       "paid_orders": 36,
       "paid_units": 56.0,
@@ -440,14 +440,14 @@
       "return_relist_cost": 0.0,
       "freight_loss_orders": 27,
       "freight_loss_rate": 0.75,
-      "freight_income": 601.8800000000001,
-      "freight_cost": 1189.2800000000004,
-      "freight_loss": -587.4000000000003,
-      "avg_freight_loss_per_order": -16.316666666666677,
+      "freight_income": 601.88,
+      "freight_cost": 1189.28,
+      "freight_loss": -587.4,
+      "avg_freight_loss_per_order": -16.316666666666666,
       "unit_cost": 59.96993495657153,
       "cogs": 3358.3163575680055,
-      "gross_profit": 2725.0996424319937,
-      "gross_margin": 0.3682144135379036,
+      "gross_profit": 2725.0996424319956,
+      "gross_margin": 0.3682144135379038,
       "cancel_rate": 0.05263157894736842
     },
     {
@@ -462,7 +462,7 @@
       "remaining_qty": 0.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 44.88969851701433,
+      "avg_net_profit": 44.88969851701431,
       "projected_remaining_profit": 0.0,
       "placed_orders": 31,
       "paid_orders": 27,
@@ -475,7 +475,7 @@
       "penalty": 0.0,
       "consumable_orders": 0,
       "consumable_cost": 0.0,
-      "warehouse_order_ops_cost": 451.98399999999975,
+      "warehouse_order_ops_cost": 451.984,
       "advertising_cost": 0.0,
       "aftersales_orders": 1,
       "aftersales_units": 6.0,
@@ -489,15 +489,200 @@
       "return_relist_cost": 50.986,
       "freight_loss_orders": 22,
       "freight_loss_rate": 0.8148148148148148,
-      "freight_income": 421.73000000000013,
-      "freight_cost": 868.1569999999999,
-      "freight_loss": -446.4269999999998,
-      "avg_freight_loss_per_order": -16.534333333333326,
+      "freight_income": 421.73,
+      "freight_cost": 868.157,
+      "freight_loss": -446.427,
+      "avg_freight_loss_per_order": -16.534333333333333,
       "unit_cost": 55.385052919520184,
       "cogs": 2270.7871697003275,
-      "gross_profit": 2109.8158302996735,
-      "gross_margin": 0.3230102637891758,
+      "gross_profit": 2109.8158302996726,
+      "gross_margin": 0.32301026378917574,
       "cancel_rate": 0.12903225806451613
+    }
+  ],
+  "category_analysis": [
+    {
+      "category": "金盘",
+      "sku_count": 4,
+      "warehouse_labels": [
+        "金盘-商赢-美东",
+        "金盘-美西",
+        "金盘-美东",
+        "金盘-商赢-美西"
+      ],
+      "placed_orders": 152.0,
+      "paid_orders": 137.0,
+      "paid_units": 208.0,
+      "sales": 25939.96,
+      "freight_loss": -1795.6819999999998,
+      "advertising_cost": 522.84,
+      "aftersales_orders": 4.0,
+      "aftersales_units": 12.0,
+      "aftersales_rate": 0.029197080291970802,
+      "aftersales_unit_rate": 0.057692307692307696,
+      "gross_profit": 8283.008091374752,
+      "gross_margin": 0.29376067169359094,
+      "unit_profit": 39.82215428545554,
+      "purchase_qty": 303.0,
+      "remaining_qty": 85.0,
+      "inventory_total": 18720.668815957855,
+      "inventory_unit_cost": 61.78438553121404,
+      "projected_remaining_profit": 2865.1884164741587
+    },
+    {
+      "category": "转盘",
+      "sku_count": 4,
+      "warehouse_labels": [
+        "转盘-商赢-美东",
+        "转盘-美西",
+        "转盘-美东",
+        "转盘-商赢-美西"
+      ],
+      "placed_orders": 625.0,
+      "paid_orders": 594.0,
+      "paid_units": 761.0,
+      "sales": 25706.44,
+      "freight_loss": -771.4323999999995,
+      "advertising_cost": 0.0,
+      "aftersales_orders": 30.0,
+      "aftersales_units": 45.0,
+      "aftersales_rate": 0.050505050505050504,
+      "aftersales_unit_rate": 0.05913272010512484,
+      "gross_profit": 5383.329349477051,
+      "gross_margin": 0.14354741066439083,
+      "unit_profit": 7.074020170140672,
+      "purchase_qty": 768.0,
+      "remaining_qty": 2.0,
+      "inventory_total": 14508.189313931212,
+      "inventory_unit_cost": 18.8908715025146,
+      "projected_remaining_profit": 20.342447644617756
+    },
+    {
+      "category": "纸巾架",
+      "sku_count": 2,
+      "warehouse_labels": [
+        "纸巾架-美西",
+        "纸巾架-美东"
+      ],
+      "placed_orders": 390.0,
+      "paid_orders": 370.0,
+      "paid_units": 432.0,
+      "sales": 10122.4,
+      "freight_loss": 647.79613,
+      "advertising_cost": 150.59,
+      "aftersales_orders": 19.0,
+      "aftersales_units": 19.0,
+      "aftersales_rate": 0.051351351351351354,
+      "aftersales_unit_rate": 0.04398148148148148,
+      "gross_profit": 2345.956934761248,
+      "gross_margin": 0.13345641593890517,
+      "unit_profit": 5.4304558675028884,
+      "purchase_qty": 920.0,
+      "remaining_qty": 485.0,
+      "inventory_total": 14120.348337391384,
+      "inventory_unit_cost": 15.348204714555852,
+      "projected_remaining_profit": 1964.203965958833
+    },
+    {
+      "category": "砧板架",
+      "sku_count": 2,
+      "warehouse_labels": [
+        "砧板架-美东",
+        "砧板架-美西"
+      ],
+      "placed_orders": 178.0,
+      "paid_orders": 167.0,
+      "paid_units": 175.0,
+      "sales": 8103.57,
+      "freight_loss": -264.7277999999999,
+      "advertising_cost": 14.47,
+      "aftersales_orders": 7.0,
+      "aftersales_units": 7.0,
+      "aftersales_rate": 0.041916167664670656,
+      "aftersales_unit_rate": 0.04,
+      "gross_profit": 2020.2400954874715,
+      "gross_margin": 0.17633145811294273,
+      "unit_profit": 11.544229117071266,
+      "purchase_qty": 180.0,
+      "remaining_qty": 5.0,
+      "inventory_total": 5444.18667594177,
+      "inventory_unit_cost": 30.245481533009833,
+      "projected_remaining_profit": 58.26408801891399
+    },
+    {
+      "category": "垃圾桶",
+      "sku_count": 1,
+      "warehouse_labels": [
+        "垃圾桶-美西"
+      ],
+      "placed_orders": 313.0,
+      "paid_orders": 292.0,
+      "paid_units": 381.0,
+      "sales": 8018.01,
+      "freight_loss": 131.91510000000017,
+      "advertising_cost": 0.0,
+      "aftersales_orders": 15.0,
+      "aftersales_units": 17.0,
+      "aftersales_rate": 0.05136986301369863,
+      "aftersales_unit_rate": 0.04461942257217848,
+      "gross_profit": 1385.9660011879375,
+      "gross_margin": 0.09987511709584984,
+      "unit_profit": 3.637706039863353,
+      "purchase_qty": 384.0,
+      "remaining_qty": 1.0,
+      "inventory_total": 5523.705044472,
+      "inventory_unit_cost": 14.3846485533125,
+      "projected_remaining_profit": 3.637706039863353
+    },
+    {
+      "category": "挂钩",
+      "sku_count": 1,
+      "warehouse_labels": [
+        "挂钩-美西"
+      ],
+      "placed_orders": 39.0,
+      "paid_orders": 38.0,
+      "paid_units": 64.0,
+      "sales": 1008.06,
+      "freight_loss": -54.84000000000003,
+      "advertising_cost": 0.0,
+      "aftersales_orders": 0.0,
+      "aftersales_units": 0.0,
+      "aftersales_rate": 0.0,
+      "aftersales_unit_rate": 0.0,
+      "gross_profit": -31.394613333333496,
+      "gross_margin": -0.017873900955525917,
+      "unit_profit": -0.49054083333333587,
+      "purchase_qty": 60.0,
+      "remaining_qty": 0.0,
+      "inventory_total": 871.4012,
+      "inventory_unit_cost": 14.523353333333334,
+      "projected_remaining_profit": 0.0
+    },
+    {
+      "category": "模具",
+      "sku_count": 1,
+      "warehouse_labels": [
+        "模具-美西"
+      ],
+      "placed_orders": 177.0,
+      "paid_orders": 167.0,
+      "paid_units": 269.0,
+      "sales": 2098.75,
+      "freight_loss": 89.94440000000031,
+      "advertising_cost": 0.0,
+      "aftersales_orders": 3.0,
+      "aftersales_units": 33.0,
+      "aftersales_rate": 0.017964071856287425,
+      "aftersales_unit_rate": 0.12267657992565056,
+      "gross_profit": -2754.2154661458335,
+      "gross_margin": -0.5021963383280091,
+      "unit_profit": -10.238719205003099,
+      "purchase_qty": 300.0,
+      "remaining_qty": 30.0,
+      "inventory_total": 4776.729218750001,
+      "inventory_unit_cost": 15.922430729166669,
+      "projected_remaining_profit": -307.16157615009297
     }
   ],
   "daily": [
@@ -620,25 +805,25 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 89.47758745516687
+      "profit": 89.47758745516684
     },
     {
       "date": "2026-12-01",
       "orders": 9.0,
       "paid_orders": 9.0,
       "units": 9.0,
-      "sales": 422.63999999999993,
+      "sales": 422.64,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 104.87836236550044
+      "profit": 104.8783623655005
     },
     {
       "date": "2026-11-30",
       "orders": 7.0,
       "paid_orders": 7.0,
       "units": 7.0,
-      "sales": 328.71999999999997,
+      "sales": 328.72,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
@@ -1012,7 +1197,7 @@
       "orders": 20.0,
       "paid_orders": 20.0,
       "units": 25.0,
-      "sales": 1140.2400000000002,
+      "sales": 1140.24,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
@@ -1034,11 +1219,11 @@
       "orders": 9.0,
       "paid_orders": 9.0,
       "units": 11.0,
-      "sales": 467.62000000000006,
+      "sales": 467.62,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 228.26516503157052
+      "profit": 228.2651650315704
     },
     {
       "date": "2026-10-24",
@@ -1067,22 +1252,22 @@
       "orders": 10.0,
       "paid_orders": 10.0,
       "units": 14.0,
-      "sales": 477.5400000000001,
+      "sales": 477.53999999999996,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 188.7438814144085
+      "profit": 188.74388141440838
     },
     {
       "date": "2026-10-21",
       "orders": 7.0,
       "paid_orders": 7.0,
       "units": 8.0,
-      "sales": 368.77000000000004,
+      "sales": 368.77,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 189.00761054379777
+      "profit": 189.0076105437977
     },
     {
       "date": "2026-10-20",
@@ -1412,7 +1597,7 @@
       "penalty": 0.0,
       "aftersales_cost": 73.26273032934387,
       "return_relist_cost": 0.0,
-      "profit": 57.6340683885457
+      "profit": 57.63406838854573
     },
     {
       "date": "2026-09-20",
@@ -1478,18 +1663,18 @@
       "penalty": 120.0,
       "aftersales_cost": 115.71880569616965,
       "return_relist_cost": 0.0,
-      "profit": -105.27656156778477
+      "profit": -105.2765615677848
     },
     {
       "date": "2026-09-14",
       "orders": 14.0,
       "paid_orders": 14.0,
       "units": 15.0,
-      "sales": 693.5200000000002,
+      "sales": 693.52,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 306.71671758141827
+      "profit": 306.71671758141815
     },
     {
       "date": "2026-09-13",
@@ -1507,18 +1692,18 @@
       "orders": 16.0,
       "paid_orders": 16.0,
       "units": 16.0,
-      "sales": 517.7400000000001,
+      "sales": 517.74,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 239.4879389412488
+      "profit": 239.48793894124864
     },
     {
       "date": "2026-09-11",
       "orders": 16.0,
       "paid_orders": 16.0,
       "units": 20.0,
-      "sales": 645.3100000000002,
+      "sales": 645.31,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
@@ -1529,29 +1714,29 @@
       "orders": 11.0,
       "paid_orders": 10.0,
       "units": 10.0,
-      "sales": 504.01000000000005,
+      "sales": 504.01,
       "penalty": 40.0,
       "aftersales_cost": 41.02243072916667,
       "return_relist_cost": 0.0,
-      "profit": 141.68716023877002
+      "profit": 141.68716023876993
     },
     {
       "date": "2026-09-09",
       "orders": 14.0,
       "paid_orders": 14.0,
       "units": 14.0,
-      "sales": 541.8100000000001,
+      "sales": 541.81,
       "penalty": 40.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 245.5429828673336
+      "profit": 245.54298286733348
     },
     {
       "date": "2026-09-08",
       "orders": 8.0,
       "paid_orders": 8.0,
       "units": 8.0,
-      "sales": 329.69000000000005,
+      "sales": 329.69,
       "penalty": 0.0,
       "aftersales_cost": 15.764157142857142,
       "return_relist_cost": 0.0,
@@ -1577,14 +1762,14 @@
       "penalty": 0.0,
       "aftersales_cost": 100.48080418161105,
       "return_relist_cost": 0.0,
-      "profit": 28.417987119392876
+      "profit": 28.417987119392905
     },
     {
       "date": "2026-09-05",
       "orders": 11.0,
       "paid_orders": 10.0,
       "units": 10.0,
-      "sales": 285.04,
+      "sales": 285.03999999999996,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
@@ -1595,11 +1780,11 @@
       "orders": 8.0,
       "paid_orders": 8.0,
       "units": 8.0,
-      "sales": 220.91000000000003,
+      "sales": 220.91,
       "penalty": 80.0,
       "aftersales_cost": 77.70901860119048,
       "return_relist_cost": 0.0,
-      "profit": -40.8748495303889
+      "profit": -40.87484953038893
     },
     {
       "date": "2026-09-03",
@@ -1610,7 +1795,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 54.2460306235094
+      "profit": 54.246030623509526
     },
     {
       "date": "2026-09-02",
@@ -1632,7 +1817,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 114.31509092565916
+      "profit": 114.3150909256591
     },
     {
       "date": "2026-08-31",
@@ -1665,7 +1850,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 106.20562406105523
+      "profit": 106.2056240610552
     },
     {
       "date": "2026-08-28",
@@ -1742,7 +1927,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": -12.354339646760565
+      "profit": -12.35433964676055
     },
     {
       "date": "2026-08-21",
@@ -1764,7 +1949,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": -1.747342072333339
+      "profit": -1.747342072333332
     },
     {
       "date": "2026-08-19",
@@ -1775,29 +1960,29 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 14.820184613098178
+      "profit": 14.820184613098235
     },
     {
       "date": "2026-08-18",
       "orders": 16.0,
       "paid_orders": 12.0,
       "units": 13.0,
-      "sales": 367.81999999999994,
+      "sales": 367.82000000000005,
       "penalty": 0.0,
       "aftersales_cost": 107.549297106625,
       "return_relist_cost": 0.0,
-      "profit": 16.94553097959193
+      "profit": 16.945530979591958
     },
     {
       "date": "2026-08-17",
       "orders": 13.0,
       "paid_orders": 12.0,
       "units": 13.0,
-      "sales": 380.04999999999995,
+      "sales": 380.05,
       "penalty": 40.0,
       "aftersales_cost": 61.25415714285714,
       "return_relist_cost": 0.0,
-      "profit": 57.62800912661135
+      "profit": 57.62800912661141
     },
     {
       "date": "2026-08-16",
@@ -1819,7 +2004,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 71.29932599833529
+      "profit": 71.29932599833526
     },
     {
       "date": "2026-08-14",
@@ -1896,7 +2081,7 @@
       "penalty": 0.0,
       "aftersales_cost": 61.194157142857144,
       "return_relist_cost": 0.0,
-      "profit": -15.326179282479146
+      "profit": -15.326179282479174
     },
     {
       "date": "2026-08-07",
@@ -1940,7 +2125,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 120.39144575051785
+      "profit": 120.39144575051787
     },
     {
       "date": "2026-08-03",
@@ -1969,11 +2154,11 @@
       "orders": 13.0,
       "paid_orders": 12.0,
       "units": 13.0,
-      "sales": 287.16,
+      "sales": 287.15999999999997,
       "penalty": 0.0,
       "aftersales_cost": 61.25415714285714,
       "return_relist_cost": 0.0,
-      "profit": 49.150209325181585
+      "profit": 49.15020932518156
     },
     {
       "date": "2026-07-31",
@@ -2006,7 +2191,7 @@
       "penalty": 0.0,
       "aftersales_cost": 58.614157142857145,
       "return_relist_cost": 0.0,
-      "profit": -42.58475256146429
+      "profit": -42.584752561464306
     },
     {
       "date": "2026-07-28",
@@ -2046,11 +2231,11 @@
       "orders": 4.0,
       "paid_orders": 4.0,
       "units": 4.0,
-      "sales": 98.30999999999999,
+      "sales": 98.31,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 55.08337142857142
+      "profit": 55.08337142857143
     },
     {
       "date": "2026-07-24",
@@ -2061,7 +2246,7 @@
       "penalty": 0.0,
       "aftersales_cost": 62.084157142857144,
       "return_relist_cost": 0.0,
-      "profit": -16.03337358630951
+      "profit": -16.033373586309523
     },
     {
       "date": "2026-07-23",
@@ -2127,7 +2312,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 26.934742857142865
+      "profit": 26.934742857142894
     },
     {
       "date": "2026-07-17",
@@ -2182,7 +2367,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 78.68823146480358
+      "profit": 78.6882314648036
     },
     {
       "date": "2026-07-12",
@@ -2237,18 +2422,18 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 132.40661252588086
+      "profit": 132.40661252588097
     },
     {
       "date": "2026-07-07",
       "orders": 11.0,
       "paid_orders": 11.0,
       "units": 18.0,
-      "sales": 384.35,
+      "sales": 384.34999999999997,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 111.8893133158661
+      "profit": 111.88931331586605
     },
     {
       "date": "2026-07-06",
@@ -2266,7 +2451,7 @@
       "orders": 11.0,
       "paid_orders": 10.0,
       "units": 15.0,
-      "sales": 328.88000000000005,
+      "sales": 328.88,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
@@ -2281,18 +2466,18 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 55.67849728778566
+      "profit": 55.67849728778572
     },
     {
       "date": "2026-07-03",
       "orders": 6.0,
       "paid_orders": 6.0,
       "units": 8.0,
-      "sales": 156.40999999999997,
+      "sales": 156.41,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 48.28269912008328
+      "profit": 48.282699120083336
     },
     {
       "date": "2026-07-02",
@@ -2365,11 +2550,11 @@
       "orders": 5.0,
       "paid_orders": 5.0,
       "units": 5.0,
-      "sales": 123.07999999999998,
+      "sales": 123.08,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 71.43872287525892
+      "profit": 71.43872287525893
     },
     {
       "date": "2026-06-25",
@@ -2424,7 +2609,7 @@
       "penalty": 0.0,
       "aftersales_cost": 63.64464855331251,
       "return_relist_cost": 0.0,
-      "profit": -20.4495507110506
+      "profit": -20.449550711050613
     },
     {
       "date": "2026-06-20",
@@ -2600,7 +2785,7 @@
       "penalty": 0.0,
       "aftersales_cost": 63.6846485533125,
       "return_relist_cost": 0.0,
-      "profit": -35.32711998188393
+      "profit": -35.32711998188392
     },
     {
       "date": "2026-06-04",
@@ -2787,7 +2972,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 67.92247432194642
+      "profit": 67.92247432194644
     },
     {
       "date": "2026-05-17",
@@ -2820,7 +3005,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 76.15342576863392
+      "profit": 76.15342576863394
     },
     {
       "date": "2026-05-12",
@@ -2842,7 +3027,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 48.29288001811606
+      "profit": 48.29288001811607
     },
     {
       "date": "2026-05-10",
@@ -3550,13 +3735,13 @@
         "orders": 5,
         "paid_orders": 5,
         "units": 6.0,
-        "sales": 128.14999999999998,
+        "sales": 128.15,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 73.81540578674995
+        "profit": 73.81540578675
       },
       {
         "date": "2026-07-04",
@@ -3569,14 +3754,14 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 30.506811573499945
+        "profit": 30.506811573500002
       },
       {
         "date": "2026-07-05",
         "orders": 8,
         "paid_orders": 8,
         "units": 13.0,
-        "sales": 277.64000000000004,
+        "sales": 277.64,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -3602,26 +3787,26 @@
         "orders": 6,
         "paid_orders": 6,
         "units": 13.0,
-        "sales": 277.59000000000003,
+        "sales": 277.59,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 68.26756880693753
+        "profit": 68.26756880693748
       },
       {
         "date": "2026-07-08",
         "orders": 10,
         "paid_orders": 8,
         "units": 8.0,
-        "sales": 158.02999999999997,
+        "sales": 158.03,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 53.222811573499925
+        "profit": 53.22281157350001
       },
       {
         "date": "2026-07-09",
@@ -3868,7 +4053,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 16.96605434006249
+        "profit": 16.9660543400625
       },
       {
         "date": "2026-07-28",
@@ -3894,7 +4079,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 21.825405786750004
+        "profit": 21.82540578674999
       },
       {
         "date": "2026-07-30",
@@ -3959,7 +4144,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 24.775405786749992
+        "profit": 24.775405786750007
       },
       {
         "date": "2026-08-04",
@@ -4115,14 +4300,14 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 52.76151446687501
+        "profit": 52.761514466874985
       },
       {
         "date": "2026-08-16",
         "orders": 11,
         "paid_orders": 10,
         "units": 11.0,
-        "sales": 196.20999999999998,
+        "sales": 196.21,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -4135,26 +4320,26 @@
         "orders": 7,
         "paid_orders": 6,
         "units": 7.0,
-        "sales": 140.7,
+        "sales": 140.70000000000002,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 54.97146012681246
+        "profit": 54.97146012681252
       },
       {
         "date": "2026-08-18",
         "orders": 8,
         "paid_orders": 7,
         "units": 8.0,
-        "sales": 160.79999999999998,
+        "sales": 160.8,
         "penalty": 0,
         "aftersales_cost": 107.549297106625,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -54.28248553312501
+        "profit": -54.282485533124984
       },
       {
         "date": "2026-08-19",
@@ -4167,7 +4352,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 55.01508327381248
+        "profit": 55.015083273812536
       },
       {
         "date": "2026-08-20",
@@ -4226,13 +4411,13 @@
         "orders": 7,
         "paid_orders": 7,
         "units": 10.0,
-        "sales": 200.99999999999997,
+        "sales": 201.0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 65.23751446687498
+        "profit": 65.23751446687501
       },
       {
         "date": "2026-08-25",
@@ -4570,7 +4755,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -26.789242766562502
+        "profit": -26.789242766562488
       },
       {
         "date": "2026-09-20",
@@ -5703,7 +5888,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 33.28752857142856
+        "profit": 33.287528571428574
       },
       {
         "date": "2026-05-12",
@@ -5729,7 +5914,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 39.853371428571414
+        "profit": 39.85337142857143
       },
       {
         "date": "2026-05-16",
@@ -5768,7 +5953,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 48.44177142857142
+        "profit": 48.441771428571435
       },
       {
         "date": "2026-05-19",
@@ -5989,7 +6174,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 28.357528571428567
+        "profit": 28.35752857142858
       },
       {
         "date": "2026-06-06",
@@ -6197,7 +6382,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 37.90752857142858
+        "profit": 37.907528571428564
       },
       {
         "date": "2026-06-22",
@@ -6256,13 +6441,13 @@
         "orders": 4,
         "paid_orders": 4,
         "units": 4.0,
-        "sales": 101.71999999999998,
+        "sales": 101.72,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 57.39337142857142
+        "profit": 57.393371428571434
       },
       {
         "date": "2026-06-27",
@@ -6340,7 +6525,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 27.04752857142858
+        "profit": 27.047528571428565
       },
       {
         "date": "2026-07-03",
@@ -6483,7 +6668,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 54.207528571428576
+        "profit": 54.20752857142859
       },
       {
         "date": "2026-07-14",
@@ -6548,7 +6733,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 26.934742857142865
+        "profit": 26.934742857142894
       },
       {
         "date": "2026-07-19",
@@ -6620,26 +6805,26 @@
         "orders": 4,
         "paid_orders": 4,
         "units": 5.0,
-        "sales": 119.58000000000001,
+        "sales": 119.58,
         "penalty": 0,
         "aftersales_cost": 62.084157142857144,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -18.64094285714284
+        "profit": -18.640942857142853
       },
       {
         "date": "2026-07-25",
         "orders": 4,
         "paid_orders": 4,
         "units": 4.0,
-        "sales": 98.30999999999999,
+        "sales": 98.31,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 55.08337142857142
+        "profit": 55.08337142857143
       },
       {
         "date": "2026-07-26",
@@ -6724,13 +6909,13 @@
         "orders": 9,
         "paid_orders": 9,
         "units": 9.0,
-        "sales": 227.16000000000003,
+        "sales": 227.16,
         "penalty": 0,
         "aftersales_cost": 61.25415714285714,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 57.26258571428575
+        "profit": 57.26258571428572
       },
       {
         "date": "2026-08-02",
@@ -6769,7 +6954,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 98.53074285714284
+        "profit": 98.53074285714287
       },
       {
         "date": "2026-08-05",
@@ -6821,7 +7006,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -6.859099999999977
+        "profit": -6.859100000000005
       },
       {
         "date": "2026-08-09",
@@ -9774,7 +9959,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -47.43415364583335
+        "profit": -47.43415364583334
       },
       {
         "date": "2026-08-21",
@@ -9800,7 +9985,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -41.973015104166706
+        "profit": -41.97301510416669
       },
       {
         "date": "2026-08-23",
@@ -9956,7 +10141,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -79.93415364583335
+        "profit": -79.93415364583333
       },
       {
         "date": "2026-09-04",
@@ -10190,7 +10375,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -39.51215364583335
+        "profit": -39.51215364583334
       },
       {
         "date": "2026-09-22",
@@ -16688,7 +16873,7 @@
         "orders": 7,
         "paid_orders": 7,
         "units": 7.0,
-        "sales": 328.71999999999997,
+        "sales": 328.72,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -16701,13 +16886,13 @@
         "orders": 9,
         "paid_orders": 9,
         "units": 9.0,
-        "sales": 422.63999999999993,
+        "sales": 422.64,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 104.87836236550044
+        "profit": 104.8783623655005
       },
       {
         "date": "2026-12-02",
@@ -16720,7 +16905,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 89.47758745516687
+        "profit": 89.47758745516684
       },
       {
         "date": "2026-12-03",
@@ -21008,7 +21193,7 @@
         "orders": 5,
         "paid_orders": 3,
         "units": 3.0,
-        "sales": 103.24,
+        "sales": 103.24000000000001,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -21079,7 +21264,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 63.01907868262461
+        "profit": 63.01907868262458
       },
       {
         "date": "2026-08-30",
@@ -21112,13 +21297,13 @@
         "orders": 5,
         "paid_orders": 5,
         "units": 6.0,
-        "sales": 204.66000000000003,
+        "sales": 204.66,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 104.76761802393689
+        "profit": 104.76761802393683
       },
       {
         "date": "2026-09-02",
@@ -21144,27 +21329,27 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 126.59942703590525
+        "profit": 126.59942703590536
       },
       {
         "date": "2026-09-04",
         "orders": 5,
         "paid_orders": 5,
         "units": 5.0,
-        "sales": 170.53000000000003,
+        "sales": 170.53,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 82.12124835328075
+        "profit": 82.12124835328072
       },
       {
         "date": "2026-09-05",
         "orders": 7,
         "paid_orders": 6,
         "units": 6.0,
-        "sales": 204.64000000000001,
+        "sales": 204.64,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -21177,20 +21362,20 @@
         "orders": 5,
         "paid_orders": 5,
         "units": 5.0,
-        "sales": 170.52999999999997,
+        "sales": 170.53,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 59.20734835328071
+        "profit": 59.207348353280736
       },
       {
         "date": "2026-09-07",
         "orders": 9,
         "paid_orders": 9,
         "units": 12.0,
-        "sales": 409.28000000000003,
+        "sales": 409.28,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -21203,7 +21388,7 @@
         "orders": 6,
         "paid_orders": 6,
         "units": 6.0,
-        "sales": 204.65000000000003,
+        "sales": 204.65,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -21216,33 +21401,33 @@
         "orders": 11,
         "paid_orders": 11,
         "units": 11.0,
-        "sales": 375.2100000000001,
+        "sales": 375.21,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 176.55756637721763
+        "profit": 176.5575663772175
       },
       {
         "date": "2026-09-10",
         "orders": 8,
         "paid_orders": 7,
         "units": 7.0,
-        "sales": 238.77000000000004,
+        "sales": 238.76999999999998,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 115.99361802393689
+        "profit": 115.9936180239368
       },
       {
         "date": "2026-09-11",
         "orders": 14,
         "paid_orders": 14,
         "units": 17.0,
-        "sales": 579.8700000000001,
+        "sales": 579.87,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -21255,13 +21440,13 @@
         "orders": 14,
         "paid_orders": 14,
         "units": 14.0,
-        "sales": 477.54000000000013,
+        "sales": 477.53999999999996,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 217.6472360478738
+        "profit": 217.64723604787363
       },
       {
         "date": "2026-09-13",
@@ -21281,26 +21466,26 @@
         "orders": 12,
         "paid_orders": 12,
         "units": 12.0,
-        "sales": 409.3200000000001,
+        "sales": 409.32,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 190.31723604787376
+        "profit": 190.31723604787365
       },
       {
         "date": "2026-09-15",
         "orders": 6,
         "paid_orders": 6,
         "units": 6.0,
-        "sales": 204.66000000000003,
+        "sales": 204.66,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 113.62634835328072
+        "profit": 113.62634835328069
       },
       {
         "date": "2026-09-16",
@@ -27356,26 +27541,26 @@
         "orders": 6,
         "paid_orders": 6,
         "units": 7.0,
-        "sales": 238.77000000000004,
+        "sales": 238.76999999999998,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 116.00266346331793
+        "profit": 116.00266346331787
       },
       {
         "date": "2026-10-22",
         "orders": 10,
         "paid_orders": 10,
         "units": 14.0,
-        "sales": 477.5400000000001,
+        "sales": 477.53999999999996,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 188.7438814144085
+        "profit": 188.74388141440838
       },
       {
         "date": "2026-10-23",
@@ -27408,20 +27593,20 @@
         "orders": 8,
         "paid_orders": 8,
         "units": 10.0,
-        "sales": 337.62000000000006,
+        "sales": 337.62,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 172.9202179510907
+        "profit": 172.9202179510906
       },
       {
         "date": "2026-10-26",
         "orders": 9,
         "paid_orders": 9,
         "units": 15.0,
-        "sales": 509.79999999999995,
+        "sales": 509.8,
         "penalty": 0,
         "aftersales_cost": 67.92922275611367,
         "return_relist_cost": 0,
@@ -27434,7 +27619,7 @@
         "orders": 17,
         "paid_orders": 17,
         "units": 22.0,
-        "sales": 750.2400000000001,
+        "sales": 750.24,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
@@ -28047,7 +28232,7 @@
     "orders": 4.0,
     "units": 5.0,
     "avg_unit_price": 22.618000000000002,
-    "unit_profit": -9.274011101830656,
+    "unit_profit": -9.274011101830657,
     "product_rows": [
       {
         "label": "转盘-商赢-美西",
@@ -28120,7 +28305,7 @@
     "compensation_income": 0.0,
     "compensation_cogs": 0.0,
     "penalty": 0.0,
-    "profit": -46.37005550915328,
+    "profit": -46.37005550915329,
     "drivers": []
   },
   "day_order_analysis": [
@@ -28129,7 +28314,7 @@
       "orders": 4.0,
       "units": 5.0,
       "avg_unit_price": 22.618000000000002,
-      "unit_profit": -9.274011101830656,
+      "unit_profit": -9.274011101830657,
       "product_rows": [
         {
           "label": "转盘-商赢-美西",
@@ -28202,7 +28387,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -46.37005550915328,
+      "profit": -46.37005550915329,
       "drivers": []
     },
     {
@@ -28439,7 +28624,7 @@
       "orders": 4.0,
       "units": 4.0,
       "avg_unit_price": 46.96,
-      "unit_profit": 22.369396863791717,
+      "unit_profit": 22.36939686379171,
       "product_rows": [
         {
           "label": "砧板架-美西",
@@ -28447,7 +28632,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 187.84,
-          "freight_loss": -10.429999999999993,
+          "freight_loss": -10.430000000000007,
           "cogs": 87.93241254483316,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -28457,14 +28642,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 89.47758745516687,
-          "unit_profit": 22.369396863791717
+          "profit": 89.47758745516684,
+          "unit_profit": 22.36939686379171
         }
       ],
       "paid_orders": 4.0,
       "paid_units": 4.0,
       "sales": 187.84,
-      "freight_loss": -10.429999999999993,
+      "freight_loss": -10.430000000000007,
       "cogs": 87.93241254483316,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -28474,22 +28659,22 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 89.47758745516687,
+      "profit": 89.47758745516684,
       "drivers": []
     },
     {
       "date": "2026-12-01",
       "orders": 9.0,
       "units": 9.0,
-      "avg_unit_price": 46.959999999999994,
-      "unit_profit": 11.653151373944493,
+      "avg_unit_price": 46.96,
+      "unit_profit": 11.6531513739445,
       "product_rows": [
         {
           "label": "砧板架-美西",
           "name": "Under-Cabinet Cutting Board Organizer - 62811-A5",
           "paid_orders": 9,
           "paid_units": 9.0,
-          "sales": 422.63999999999993,
+          "sales": 422.64,
           "freight_loss": -53.96440000000001,
           "cogs": 263.7972376344995,
           "consumable_cost": 0.0,
@@ -28500,13 +28685,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 104.87836236550044,
-          "unit_profit": 11.653151373944493
+          "profit": 104.8783623655005,
+          "unit_profit": 11.6531513739445
         }
       ],
       "paid_orders": 9.0,
       "paid_units": 9.0,
-      "sales": 422.63999999999993,
+      "sales": 422.64,
       "freight_loss": -53.96440000000001,
       "cogs": 263.7972376344995,
       "consumable_cost": 0.0,
@@ -28517,14 +28702,14 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 104.87836236550044,
+      "profit": 104.8783623655005,
       "drivers": []
     },
     {
       "date": "2026-11-30",
       "orders": 7.0,
       "units": 7.0,
-      "avg_unit_price": 46.959999999999994,
+      "avg_unit_price": 46.96,
       "unit_profit": 14.864910104103236,
       "product_rows": [
         {
@@ -28532,8 +28717,8 @@
           "name": "Under-Cabinet Cutting Board Organizer - 62811-A5",
           "paid_orders": 7,
           "paid_units": 7.0,
-          "sales": 328.71999999999997,
-          "freight_loss": -19.48999999999998,
+          "sales": 328.72,
+          "freight_loss": -19.49000000000001,
           "cogs": 205.17562927127736,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -28549,8 +28734,8 @@
       ],
       "paid_orders": 7.0,
       "paid_units": 7.0,
-      "sales": 328.71999999999997,
-      "freight_loss": -19.48999999999998,
+      "sales": 328.72,
+      "freight_loss": -19.49000000000001,
       "cogs": 205.17562927127736,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -29628,7 +29813,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 88.48,
-      "unit_profit": 8.534706284762443,
+      "unit_profit": 8.534706284762445,
       "product_rows": [
         {
           "label": "转盘-美西",
@@ -29701,7 +29886,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 17.069412569524886,
+      "profit": 17.06941256952489,
       "drivers": []
     },
     {
@@ -29897,7 +30082,7 @@
       "paid_units": 13.0,
       "sales": 1267.96,
       "freight_loss": -73.45999999999998,
-      "cogs": 242.9100471546186,
+      "cogs": 242.91004715461864,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 93.704,
       "advertising_cost": 0.0,
@@ -29913,7 +30098,7 @@
       "date": "2026-10-27",
       "orders": 20.0,
       "units": 25.0,
-      "avg_unit_price": 45.60960000000001,
+      "avg_unit_price": 45.6096,
       "unit_profit": 18.81202435501118,
       "product_rows": [
         {
@@ -29940,8 +30125,8 @@
           "name": "Rotating Wooden Turntable - LX-006",
           "paid_orders": 17,
           "paid_units": 22.0,
-          "sales": 750.2400000000001,
-          "freight_loss": -45.94000000000017,
+          "sales": 750.24,
+          "freight_loss": -45.94,
           "cogs": 296.3852323661599,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 117.819,
@@ -29957,8 +30142,8 @@
       ],
       "paid_orders": 20.0,
       "paid_units": 25.0,
-      "sales": 1140.2400000000002,
-      "freight_loss": -68.91000000000017,
+      "sales": 1140.24,
+      "freight_loss": -68.91,
       "cogs": 462.5403911247205,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 138.489,
@@ -30002,7 +30187,7 @@
           "name": "Rotating Wooden Turntable - LX-006",
           "paid_orders": 9,
           "paid_units": 15.0,
-          "sales": 509.79999999999995,
+          "sales": 509.8,
           "freight_loss": -104.63000000000002,
           "cogs": 233.98834134170522,
           "consumable_cost": 0.0,
@@ -30056,8 +30241,8 @@
       "date": "2026-10-25",
       "orders": 9.0,
       "units": 11.0,
-      "avg_unit_price": 42.510909090909095,
-      "unit_profit": 20.751378639233682,
+      "avg_unit_price": 42.51090909090909,
+      "unit_profit": 20.751378639233675,
       "product_rows": [
         {
           "label": "金盘-商赢-美西",
@@ -30083,8 +30268,8 @@
           "name": "Rotating Wooden Turntable - LX-006",
           "paid_orders": 8,
           "paid_units": 10.0,
-          "sales": 337.62000000000006,
-          "freight_loss": 17.970000000000056,
+          "sales": 337.62,
+          "freight_loss": 17.97,
           "cogs": 124.79378204890945,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 57.876000000000005,
@@ -30094,14 +30279,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 172.9202179510907,
-          "unit_profit": 17.292021795109072
+          "profit": 172.9202179510906,
+          "unit_profit": 17.292021795109058
         }
       ],
       "paid_orders": 9.0,
       "paid_units": 11.0,
-      "sales": 467.62000000000006,
-      "freight_loss": 5.590000000000053,
+      "sales": 467.62,
+      "freight_loss": 5.589999999999996,
       "cogs": 180.17883496842964,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 64.766,
@@ -30111,14 +30296,14 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 228.26516503157052,
+      "profit": 228.2651650315704,
       "drivers": []
     },
     {
       "date": "2026-10-24",
       "orders": 17.0,
       "units": 52.0,
-      "avg_unit_price": 47.8175,
+      "avg_unit_price": 47.817499999999995,
       "unit_profit": 19.645789261759717,
       "product_rows": [
         {
@@ -30200,7 +30385,7 @@
       ],
       "paid_orders": 17.0,
       "paid_units": 52.0,
-      "sales": 2486.51,
+      "sales": 2486.5099999999998,
       "freight_loss": -170.8,
       "cogs": 1018.5289583884949,
       "consumable_cost": 0.0,
@@ -30219,7 +30404,7 @@
       "orders": 12.0,
       "units": 19.0,
       "avg_unit_price": 66.05894736842104,
-      "unit_profit": 29.92383860007178,
+      "unit_profit": 29.923838600071775,
       "product_rows": [
         {
           "label": "砧板架-美西",
@@ -30249,7 +30434,7 @@
           "freight_loss": 1.6050000000000182,
           "cogs": 93.59533653668208,
           "consumable_cost": 0.0,
-          "warehouse_order_ops_cost": 54.431000000000004,
+          "warehouse_order_ops_cost": 54.431,
           "advertising_cost": 0.0,
           "compensation_income": 0.0,
           "compensation_cogs": 0.0,
@@ -30292,22 +30477,22 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 568.5529334013638,
+      "profit": 568.5529334013637,
       "drivers": []
     },
     {
       "date": "2026-10-22",
       "orders": 10.0,
       "units": 14.0,
-      "avg_unit_price": 34.11000000000001,
-      "unit_profit": 13.481705815314893,
+      "avg_unit_price": 34.11,
+      "unit_profit": 13.481705815314884,
       "product_rows": [
         {
           "label": "转盘-商赢-美西",
           "name": "Rotating Wooden Turntable - LX-006",
           "paid_orders": 10,
           "paid_units": 14.0,
-          "sales": 477.5400000000001,
+          "sales": 477.53999999999996,
           "freight_loss": 7.449999999999989,
           "cogs": 218.38911858559155,
           "consumable_cost": 0.0,
@@ -30318,13 +30503,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 188.7438814144085,
-          "unit_profit": 13.481705815314893
+          "profit": 188.74388141440838,
+          "unit_profit": 13.481705815314884
         }
       ],
       "paid_orders": 10.0,
       "paid_units": 14.0,
-      "sales": 477.5400000000001,
+      "sales": 477.53999999999996,
       "freight_loss": 7.449999999999989,
       "cogs": 218.38911858559155,
       "consumable_cost": 0.0,
@@ -30335,15 +30520,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 188.7438814144085,
+      "profit": 188.74388141440838,
       "drivers": []
     },
     {
       "date": "2026-10-21",
       "orders": 7.0,
       "units": 8.0,
-      "avg_unit_price": 46.096250000000005,
-      "unit_profit": 23.62595131797472,
+      "avg_unit_price": 46.09625,
+      "unit_profit": 23.625951317974714,
       "product_rows": [
         {
           "label": "金盘-商赢-美西",
@@ -30369,7 +30554,7 @@
           "name": "Rotating Wooden Turntable - LX-006",
           "paid_orders": 6,
           "paid_units": 7.0,
-          "sales": 238.77000000000004,
+          "sales": 238.76999999999998,
           "freight_loss": 10.789999999999992,
           "cogs": 93.59533653668208,
           "consumable_cost": 0.0,
@@ -30380,13 +30565,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 116.00266346331793,
-          "unit_profit": 16.571809066188276
+          "profit": 116.00266346331787,
+          "unit_profit": 16.57180906618827
         }
       ],
       "paid_orders": 7.0,
       "paid_units": 8.0,
-      "sales": 368.77000000000004,
+      "sales": 368.77,
       "freight_loss": 16.069999999999993,
       "cogs": 148.98038945620226,
       "consumable_cost": 0.0,
@@ -30397,7 +30582,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 189.00761054379777,
+      "profit": 189.0076105437977,
       "drivers": []
     },
     {
@@ -30485,7 +30670,7 @@
       "date": "2026-10-19",
       "orders": 4.0,
       "units": 5.0,
-      "avg_unit_price": 55.85799999999999,
+      "avg_unit_price": 55.858000000000004,
       "unit_profit": 15.007565215443046,
       "product_rows": [
         {
@@ -30567,7 +30752,7 @@
       ],
       "paid_orders": 4.0,
       "paid_units": 5.0,
-      "sales": 279.28999999999996,
+      "sales": 279.29,
       "freight_loss": 6.5600000000000005,
       "cogs": 131.49352536947228,
       "consumable_cost": 0.0,
@@ -31188,7 +31373,7 @@
       "paid_orders": 6.0,
       "paid_units": 6.0,
       "sales": 247.94,
-      "freight_loss": 12.20999999999999,
+      "freight_loss": 12.209999999999992,
       "cogs": 145.15174207978004,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
@@ -31270,7 +31455,7 @@
       "paid_units": 6.0,
       "sales": 102.6,
       "freight_loss": 23.419999999999995,
-      "cogs": 107.38517565159022,
+      "cogs": 107.38517565159023,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -31697,7 +31882,7 @@
       "orders": 6.0,
       "units": 6.0,
       "avg_unit_price": 32.016666666666666,
-      "unit_profit": -0.9814105949013067,
+      "unit_profit": -0.9814105949013076,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -31789,7 +31974,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -5.88846356940784,
+      "profit": -5.888463569407845,
       "drivers": []
     },
     {
@@ -32445,7 +32630,7 @@
       "orders": 4.0,
       "units": 6.0,
       "avg_unit_price": 49.48333333333333,
-      "unit_profit": 12.361031557674073,
+      "unit_profit": 12.36103155767407,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -32509,7 +32694,7 @@
       "paid_units": 6.0,
       "sales": 296.9,
       "freight_loss": -35.13000000000001,
-      "cogs": 182.09181065395558,
+      "cogs": 182.09181065395555,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -32518,7 +32703,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 74.16618934604443,
+      "profit": 74.16618934604442,
       "drivers": []
     },
     {
@@ -32526,7 +32711,7 @@
       "orders": 10.0,
       "units": 13.0,
       "avg_unit_price": 37.309230769230766,
-      "unit_profit": 4.433389876041978,
+      "unit_profit": 4.433389876041979,
       "product_rows": [
         {
           "label": "转盘-美西",
@@ -32553,7 +32738,7 @@
           "paid_orders": 5,
           "paid_units": 5.0,
           "sales": 28.0,
-          "freight_loss": 12.099999999999994,
+          "freight_loss": 12.100000000000009,
           "cogs": 79.61215364583335,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -32563,8 +32748,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -39.51215364583335,
-          "unit_profit": -7.90243072916667
+          "profit": -39.51215364583334,
+          "unit_profit": -7.902430729166667
         },
         {
           "label": "垃圾桶-美西",
@@ -32608,7 +32793,7 @@
       "paid_orders": 10.0,
       "paid_units": 13.0,
       "sales": 485.02,
-      "freight_loss": -14.409999999999997,
+      "freight_loss": -14.409999999999982,
       "cogs": 331.4452012821104,
       "consumable_cost": 8.268,
       "warehouse_order_ops_cost": 0.0,
@@ -32618,7 +32803,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 57.634068388545714,
+      "profit": 57.63406838854573,
       "drivers": []
     },
     {
@@ -32734,7 +32919,7 @@
           "paid_orders": 3,
           "paid_units": 4.0,
           "sales": 80.4,
-          "freight_loss": 5.679999999999993,
+          "freight_loss": 5.68,
           "cogs": 57.53859421325,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -32744,8 +32929,8 @@
           "aftersales_cost": 52.5746485533125,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -26.789242766562502,
-          "unit_profit": -6.6973106916406255
+          "profit": -26.789242766562488,
+          "unit_profit": -6.697310691640622
         },
         {
           "label": "模具-美西",
@@ -32789,7 +32974,7 @@
       "paid_orders": 5.0,
       "paid_units": 11.0,
       "sales": 878.6999999999999,
-      "freight_loss": -134.57000000000002,
+      "freight_loss": -134.57,
       "cogs": 433.2806346818458,
       "consumable_cost": 39.961999999999996,
       "warehouse_order_ops_cost": 0.0,
@@ -33031,7 +33216,7 @@
       "orders": 12.0,
       "units": 13.0,
       "avg_unit_price": 24.335384615384616,
-      "unit_profit": -8.098197043675752,
+      "unit_profit": -8.098197043675755,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -33095,8 +33280,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 6,
           "paid_units": 6.0,
-          "sales": 204.66000000000003,
-          "freight_loss": 4.429999999999978,
+          "sales": 204.66,
+          "freight_loss": 4.429999999999993,
           "cogs": 95.46365164671928,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -33106,14 +33291,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 113.62634835328072,
-          "unit_profit": 18.937724725546786
+          "profit": 113.62634835328069,
+          "unit_profit": 18.937724725546783
         }
       ],
       "paid_orders": 12.0,
       "paid_units": 13.0,
       "sales": 316.36,
-      "freight_loss": 16.069999999999972,
+      "freight_loss": 16.069999999999986,
       "cogs": 199.23175587161512,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -33123,15 +33308,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 120.0,
-      "profit": -105.27656156778477,
+      "profit": -105.27656156778481,
       "drivers": []
     },
     {
       "date": "2026-09-14",
       "orders": 14.0,
       "units": 15.0,
-      "avg_unit_price": 46.23466666666668,
-      "unit_profit": 20.44778117209455,
+      "avg_unit_price": 46.23466666666666,
+      "unit_profit": 20.44778117209454,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -33176,7 +33361,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 12,
           "paid_units": 12.0,
-          "sales": 409.3200000000001,
+          "sales": 409.32,
           "freight_loss": 10.109999999999985,
           "cogs": 229.1127639521263,
           "consumable_cost": 0.0,
@@ -33187,13 +33372,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 190.31723604787376,
-          "unit_profit": 15.859769670656148
+          "profit": 190.31723604787365,
+          "unit_profit": 15.859769670656137
         }
       ],
       "paid_orders": 14.0,
       "paid_units": 15.0,
-      "sales": 693.5200000000002,
+      "sales": 693.52,
       "freight_loss": -20.610000000000014,
       "cogs": 363.43728241858184,
       "consumable_cost": 2.7560000000000002,
@@ -33204,7 +33389,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 306.71671758141827,
+      "profit": 306.7167175814181,
       "drivers": []
     },
     {
@@ -33292,8 +33477,8 @@
       "date": "2026-09-12",
       "orders": 16.0,
       "units": 16.0,
-      "avg_unit_price": 32.35875000000001,
-      "unit_profit": 14.96799618382805,
+      "avg_unit_price": 32.35875,
+      "unit_profit": 14.96799618382804,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -33319,7 +33504,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 14,
           "paid_units": 14.0,
-          "sales": 477.54000000000013,
+          "sales": 477.53999999999996,
           "freight_loss": -30.78000000000003,
           "cogs": 229.1127639521263,
           "consumable_cost": 0.0,
@@ -33330,13 +33515,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 217.6472360478738,
-          "unit_profit": 15.5462311462767
+          "profit": 217.64723604787363,
+          "unit_profit": 15.546231146276687
         }
       ],
       "paid_orders": 16.0,
       "paid_units": 16.0,
-      "sales": 517.7400000000001,
+      "sales": 517.74,
       "freight_loss": -20.370000000000033,
       "cogs": 257.8820610587513,
       "consumable_cost": 0.0,
@@ -33347,14 +33532,14 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 239.4879389412488,
+      "profit": 239.48793894124864,
       "drivers": []
     },
     {
       "date": "2026-09-11",
       "orders": 16.0,
       "units": 20.0,
-      "avg_unit_price": 32.26550000000001,
+      "avg_unit_price": 32.2655,
       "unit_profit": 14.762016056985193,
       "product_rows": [
         {
@@ -33400,7 +33585,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 14,
           "paid_units": 17.0,
-          "sales": 579.8700000000001,
+          "sales": 579.87,
           "freight_loss": -33.60000000000002,
           "cogs": 267.29822461081403,
           "consumable_cost": 5.5120000000000005,
@@ -33417,7 +33602,7 @@
       ],
       "paid_orders": 16.0,
       "paid_units": 20.0,
-      "sales": 645.3100000000002,
+      "sales": 645.3100000000001,
       "freight_loss": -29.970000000000027,
       "cogs": 311.83167886029617,
       "consumable_cost": 8.268,
@@ -33435,8 +33620,8 @@
       "date": "2026-09-10",
       "orders": 10.0,
       "units": 10.0,
-      "avg_unit_price": 50.401,
-      "unit_profit": 18.168716023877,
+      "avg_unit_price": 50.400999999999996,
+      "unit_profit": 18.168716023876993,
       "product_rows": [
         {
           "label": "模具",
@@ -33500,8 +33685,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 7,
           "paid_units": 7.0,
-          "sales": 238.77000000000004,
-          "freight_loss": -8.219999999999999,
+          "sales": 238.76999999999998,
+          "freight_loss": -8.220000000000027,
           "cogs": 114.55638197606315,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -33511,15 +33696,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 115.99361802393689,
-          "unit_profit": 16.570516860562414
+          "profit": 115.9936180239368,
+          "unit_profit": 16.5705168605624
         }
       ],
       "paid_orders": 10.0,
       "paid_units": 10.0,
-      "sales": 504.01000000000005,
-      "freight_loss": -31.040000000000006,
-      "cogs": 250.26040903206336,
+      "sales": 504.01,
+      "freight_loss": -31.040000000000035,
+      "cogs": 250.26040903206334,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -33528,15 +33713,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 181.68716023877,
+      "profit": 181.68716023876993,
       "drivers": []
     },
     {
       "date": "2026-09-09",
       "orders": 14.0,
       "units": 14.0,
-      "avg_unit_price": 38.70071428571429,
-      "unit_profit": 17.538784490523827,
+      "avg_unit_price": 38.700714285714284,
+      "unit_profit": 17.53878449052382,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -33600,8 +33785,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 11,
           "paid_units": 11.0,
-          "sales": 375.2100000000001,
-          "freight_loss": 11.367599999999982,
+          "sales": 375.21,
+          "freight_loss": 11.36760000000001,
           "cogs": 210.02003362278245,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -33611,14 +33796,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 176.55756637721763,
-          "unit_profit": 16.05068785247433
+          "profit": 176.5575663772175,
+          "unit_profit": 16.05068785247432
         }
       ],
       "paid_orders": 14.0,
       "paid_units": 14.0,
-      "sales": 541.8100000000001,
-      "freight_loss": 28.107599999999984,
+      "sales": 541.81,
+      "freight_loss": 28.107600000000012,
       "cogs": 284.37461713266646,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -33628,15 +33813,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 40.0,
-      "profit": 245.5429828673336,
+      "profit": 245.54298286733348,
       "drivers": []
     },
     {
       "date": "2026-09-08",
       "orders": 8.0,
       "units": 8.0,
-      "avg_unit_price": 41.21125000000001,
-      "unit_profit": 14.71963689941769,
+      "avg_unit_price": 41.21125,
+      "unit_profit": 14.719636899417692,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -33700,8 +33885,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 6,
           "paid_units": 6.0,
-          "sales": 204.65000000000003,
-          "freight_loss": 16.579999999999984,
+          "sales": 204.65,
+          "freight_loss": 16.58,
           "cogs": 114.55638197606315,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -33717,8 +33902,8 @@
       ],
       "paid_orders": 8.0,
       "paid_units": 8.0,
-      "sales": 329.69000000000005,
-      "freight_loss": -5.720000000000017,
+      "sales": 329.69,
+      "freight_loss": -5.720000000000002,
       "cogs": 190.44874766180135,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -33728,7 +33913,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 117.75709519534152,
+      "profit": 117.75709519534153,
       "drivers": []
     },
     {
@@ -33800,8 +33985,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 9,
           "paid_units": 12.0,
-          "sales": 409.28000000000003,
-          "freight_loss": -26.370000000000033,
+          "sales": 409.28,
+          "freight_loss": -26.370000000000005,
           "cogs": 229.1127639521263,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -33818,8 +34003,8 @@
       "paid_orders": 12.0,
       "paid_units": 20.0,
       "sales": 826.28,
-      "freight_loss": -54.85000000000004,
-      "cogs": 485.55915811596594,
+      "freight_loss": -54.85000000000001,
+      "cogs": 485.5591581159659,
       "consumable_cost": 13.780000000000001,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -33836,7 +34021,7 @@
       "orders": 11.0,
       "units": 12.0,
       "avg_unit_price": 26.7925,
-      "unit_profit": 2.3681655932827397,
+      "unit_profit": 2.368165593282742,
       "product_rows": [
         {
           "label": "砧板架-美西",
@@ -33900,7 +34085,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 5,
           "paid_units": 5.0,
-          "sales": 170.52999999999997,
+          "sales": 170.53,
           "freight_loss": -15.169999999999987,
           "cogs": 95.46365164671928,
           "consumable_cost": 0.6890000000000001,
@@ -33911,15 +34096,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 59.20734835328071,
-          "unit_profit": 11.841469670656142
+          "profit": 59.207348353280736,
+          "unit_profit": 11.841469670656148
         }
       ],
       "paid_orders": 11.0,
       "paid_units": 12.0,
       "sales": 321.51,
       "freight_loss": 9.060000000000013,
-      "cogs": 198.91520869899608,
+      "cogs": 198.91520869899605,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -33928,14 +34113,14 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 28.417987119392876,
+      "profit": 28.4179871193929,
       "drivers": []
     },
     {
       "date": "2026-09-05",
       "orders": 10.0,
       "units": 10.0,
-      "avg_unit_price": 28.504,
+      "avg_unit_price": 28.503999999999998,
       "unit_profit": 16.139502381068688,
       "product_rows": [
         {
@@ -33944,7 +34129,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 80.4,
-          "freight_loss": 21.210000000000008,
+          "freight_loss": 21.21,
           "cogs": 57.53859421325,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -33962,7 +34147,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 6,
           "paid_units": 6.0,
-          "sales": 204.64000000000001,
+          "sales": 204.64,
           "freight_loss": 27.239999999999995,
           "cogs": 114.55638197606315,
           "consumable_cost": 0.0,
@@ -33979,8 +34164,8 @@
       ],
       "paid_orders": 10.0,
       "paid_units": 10.0,
-      "sales": 285.04,
-      "freight_loss": 48.45,
+      "sales": 285.03999999999996,
+      "freight_loss": 48.449999999999996,
       "cogs": 172.09497618931314,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -33997,8 +34182,8 @@
       "date": "2026-09-04",
       "orders": 8.0,
       "units": 8.0,
-      "avg_unit_price": 27.613750000000003,
-      "unit_profit": 4.890643808701387,
+      "avg_unit_price": 27.61375,
+      "unit_profit": 4.890643808701383,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -34062,8 +34247,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 5,
           "paid_units": 5.0,
-          "sales": 170.53000000000003,
-          "freight_loss": 7.0549000000000035,
+          "sales": 170.53,
+          "freight_loss": 7.054899999999989,
           "cogs": 95.46365164671928,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -34073,14 +34258,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 82.12124835328075,
-          "unit_profit": 16.42424967065615
+          "profit": 82.12124835328072,
+          "unit_profit": 16.424249670656145
         }
       ],
       "paid_orders": 8.0,
       "paid_units": 8.0,
-      "sales": 220.91000000000003,
-      "freight_loss": 21.694900000000004,
+      "sales": 220.91,
+      "freight_loss": 21.69489999999999,
       "cogs": 125.77073092919845,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -34090,7 +34275,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 39.12515046961109,
+      "profit": 39.125150469611064,
       "drivers": []
     },
     {
@@ -34098,7 +34283,7 @@
       "orders": 13.0,
       "units": 19.0,
       "avg_unit_price": 22.829473684210527,
-      "unit_profit": 2.8550542433426,
+      "unit_profit": 2.8550542433426065,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -34106,7 +34291,7 @@
           "paid_orders": 3,
           "paid_units": 5.0,
           "sales": 26.32,
-          "freight_loss": -21.130000000000003,
+          "freight_loss": -21.129999999999995,
           "cogs": 79.61215364583335,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -34116,8 +34301,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -79.93415364583335,
-          "unit_profit": -15.98683072916667
+          "profit": -79.93415364583333,
+          "unit_profit": -15.986830729166666
         },
         {
           "label": "垃圾桶-美西",
@@ -34144,7 +34329,7 @@
           "paid_orders": 8,
           "paid_units": 9.0,
           "sales": 306.94,
-          "freight_loss": -5.750000000000028,
+          "freight_loss": -5.749999999999972,
           "cogs": 171.83457296409472,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -34154,14 +34339,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 126.59942703590525,
-          "unit_profit": 14.066603003989472
+          "profit": 126.59942703590536,
+          "unit_profit": 14.066603003989485
         }
       ],
       "paid_orders": 13.0,
       "paid_units": 19.0,
       "sales": 433.76,
-      "freight_loss": -45.12000000000003,
+      "freight_loss": -45.11999999999997,
       "cogs": 323.36996937649053,
       "consumable_cost": 11.024000000000001,
       "warehouse_order_ops_cost": 0.0,
@@ -34171,7 +34356,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 54.2460306235094,
+      "profit": 54.246030623509526,
       "drivers": []
     },
     {
@@ -34179,7 +34364,7 @@
       "orders": 10.0,
       "units": 19.0,
       "avg_unit_price": 11.638421052631578,
-      "unit_profit": -10.00194878381761,
+      "unit_profit": -10.001948783817609,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -34262,7 +34447,7 @@
       "paid_units": 19.0,
       "sales": 221.13,
       "freight_loss": 16.38000000000002,
-      "cogs": 310.34102689253456,
+      "cogs": 310.3410268925346,
       "consumable_cost": 37.205999999999996,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -34271,7 +34456,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 80.0,
-      "profit": -190.03702689253458,
+      "profit": -190.03702689253456,
       "drivers": []
     },
     {
@@ -34279,7 +34464,7 @@
       "orders": 8.0,
       "units": 11.0,
       "avg_unit_price": 25.453636363636363,
-      "unit_profit": 10.392280993241743,
+      "unit_profit": 10.392280993241737,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -34324,8 +34509,8 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 5,
           "paid_units": 6.0,
-          "sales": 204.66000000000003,
-          "freight_loss": 17.42000000000003,
+          "sales": 204.66,
+          "freight_loss": 17.42,
           "cogs": 114.55638197606315,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -34335,14 +34520,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 104.76761802393689,
-          "unit_profit": 17.461269670656147
+          "profit": 104.76761802393683,
+          "unit_profit": 17.46126967065614
         }
       ],
       "paid_orders": 8.0,
       "paid_units": 11.0,
       "sales": 279.99,
-      "freight_loss": 50.150000000000034,
+      "freight_loss": 50.150000000000006,
       "cogs": 207.55690907434087,
       "consumable_cost": 8.268,
       "warehouse_order_ops_cost": 0.0,
@@ -34352,7 +34537,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 114.31509092565916,
+      "profit": 114.3150909256591,
       "drivers": []
     },
     {
@@ -34560,7 +34745,7 @@
       "orders": 8.0,
       "units": 8.0,
       "avg_unit_price": 31.0225,
-      "unit_profit": 13.275703007631904,
+      "unit_profit": 13.2757030076319,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -34625,7 +34810,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 136.42000000000002,
-          "freight_loss": 2.970000000000013,
+          "freight_loss": 2.969999999999999,
           "cogs": 76.37092131737543,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -34635,14 +34820,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 63.01907868262461,
-          "unit_profit": 15.754769670656152
+          "profit": 63.01907868262458,
+          "unit_profit": 15.754769670656145
         }
       ],
       "paid_orders": 8.0,
       "paid_units": 8.0,
       "sales": 248.18,
-      "freight_loss": 7.000000000000018,
+      "freight_loss": 7.0000000000000036,
       "cogs": 148.97437593894483,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -34652,14 +34837,14 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 106.20562406105523,
+      "profit": 106.2056240610552,
       "drivers": []
     },
     {
       "date": "2026-08-28",
       "orders": 14.0,
       "units": 44.0,
-      "avg_unit_price": 9.555909090909092,
+      "avg_unit_price": 9.55590909090909,
       "unit_profit": 2.4615250168052523,
       "product_rows": [
         {
@@ -34668,7 +34853,7 @@
           "paid_orders": 7,
           "paid_units": 37.0,
           "sales": 216.0,
-          "freight_loss": -79.55000000000001,
+          "freight_loss": -79.55,
           "cogs": 111.45701510416669,
           "consumable_cost": 39.961999999999996,
           "warehouse_order_ops_cost": 0.0,
@@ -34741,8 +34926,8 @@
       ],
       "paid_orders": 14.0,
       "paid_units": 44.0,
-      "sales": 420.46000000000004,
-      "freight_loss": -38.45,
+      "sales": 420.46,
+      "freight_loss": -38.44999999999999,
       "cogs": 233.7408992605689,
       "consumable_cost": 39.961999999999996,
       "warehouse_order_ops_cost": 0.0,
@@ -34952,7 +35137,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -52.89928780025021,
+      "profit": -52.899287800250214,
       "drivers": []
     },
     {
@@ -35086,7 +35271,7 @@
           "name": "Rotating Wooden Turntable - 62811-A6",
           "paid_orders": 3,
           "paid_units": 3.0,
-          "sales": 103.24,
+          "sales": 103.24000000000001,
           "freight_loss": 17.940000000000005,
           "cogs": 57.278190988031575,
           "consumable_cost": 0.0,
@@ -35105,7 +35290,7 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 7,
           "paid_units": 10.0,
-          "sales": 200.99999999999997,
+          "sales": 201.0,
           "freight_loss": 10.840000000000003,
           "cogs": 143.846485533125,
           "consumable_cost": 2.7560000000000002,
@@ -35116,8 +35301,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 65.23751446687498,
-          "unit_profit": 6.523751446687498
+          "profit": 65.23751446687501,
+          "unit_profit": 6.523751446687501
         },
         {
           "label": "金盘-美西",
@@ -35260,7 +35445,7 @@
       "orders": 10.0,
       "units": 12.0,
       "avg_unit_price": 14.542499999999999,
-      "unit_profit": -1.0295283038967138,
+      "unit_profit": -1.0295283038967125,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -35268,7 +35453,7 @@
           "paid_orders": 5,
           "paid_units": 7.0,
           "sales": 60.0,
-          "freight_loss": 12.23999999999998,
+          "freight_loss": 12.239999999999995,
           "cogs": 111.45701510416669,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -35278,8 +35463,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -41.973015104166706,
-          "unit_profit": -5.996145014880958
+          "profit": -41.97301510416669,
+          "unit_profit": -5.996145014880956
         },
         {
           "label": "纸巾架-美西",
@@ -35342,7 +35527,7 @@
       "paid_orders": 10.0,
       "paid_units": 12.0,
       "sales": 174.51,
-      "freight_loss": 3.979999999999979,
+      "freight_loss": 3.9799999999999933,
       "cogs": 188.08833964676055,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -35352,7 +35537,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -12.354339646760565,
+      "profit": -12.35433964676055,
       "drivers": []
     },
     {
@@ -35387,7 +35572,7 @@
           "paid_orders": 4,
           "paid_units": 13.0,
           "sales": 261.3,
-          "freight_loss": -42.6,
+          "freight_loss": -42.599999999999994,
           "cogs": 187.0004311930625,
           "consumable_cost": 37.205999999999996,
           "warehouse_order_ops_cost": 0.0,
@@ -35442,7 +35627,7 @@
       "paid_orders": 9.0,
       "paid_units": 22.0,
       "sales": 427.01,
-      "freight_loss": -72.98000000000002,
+      "freight_loss": -72.98,
       "cogs": 374.19153839665785,
       "consumable_cost": 45.474,
       "warehouse_order_ops_cost": 0.0,
@@ -35460,7 +35645,7 @@
       "orders": 9.0,
       "units": 13.0,
       "avg_unit_price": 14.292307692307693,
-      "unit_profit": -0.13441092864102608,
+      "unit_profit": -0.13441092864102552,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -35468,7 +35653,7 @@
           "paid_orders": 3,
           "paid_units": 5.0,
           "sales": 25.0,
-          "freight_loss": 12.689999999999998,
+          "freight_loss": 12.690000000000005,
           "cogs": 79.61215364583335,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -35478,8 +35663,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -47.43415364583335,
-          "unit_profit": -9.48683072916667
+          "profit": -47.43415364583334,
+          "unit_profit": -9.486830729166668
         },
         {
           "label": "金盘-美西",
@@ -35523,7 +35708,7 @@
       "paid_orders": 9.0,
       "paid_units": 13.0,
       "sales": 185.8,
-      "freight_loss": 15.409999999999997,
+      "freight_loss": 15.410000000000004,
       "cogs": 194.68934207233335,
       "consumable_cost": 8.268,
       "warehouse_order_ops_cost": 0.0,
@@ -35533,7 +35718,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -1.747342072333339,
+      "profit": -1.747342072333332,
       "drivers": []
     },
     {
@@ -35541,7 +35726,7 @@
       "orders": 13.0,
       "units": 31.0,
       "avg_unit_price": 17.509032258064515,
-      "unit_profit": 0.4780704713902638,
+      "unit_profit": 0.47807047139026576,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -35587,7 +35772,7 @@
           "paid_orders": 7,
           "paid_units": 23.0,
           "sales": 462.3,
-          "freight_loss": -33.72000000000001,
+          "freight_loss": -33.72,
           "cogs": 330.8469167261875,
           "consumable_cost": 42.717999999999996,
           "warehouse_order_ops_cost": 0.0,
@@ -35597,14 +35782,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 55.01508327381248,
-          "unit_profit": 2.391960142339673
+          "profit": 55.015083273812536,
+          "unit_profit": 2.3919601423396757
         }
       ],
       "paid_orders": 13.0,
       "paid_units": 31.0,
       "sales": 542.78,
-      "freight_loss": -21.820000000000014,
+      "freight_loss": -21.82,
       "cogs": 457.90981538690176,
       "consumable_cost": 48.23,
       "warehouse_order_ops_cost": 0.0,
@@ -35614,7 +35799,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 14.820184613098178,
+      "profit": 14.820184613098238,
       "drivers": []
     },
     {
@@ -35622,14 +35807,14 @@
       "orders": 12.0,
       "units": 13.0,
       "avg_unit_price": 28.293846153846154,
-      "unit_profit": 1.303502383045533,
+      "unit_profit": 1.3035023830455355,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 7,
           "paid_units": 8.0,
-          "sales": 160.79999999999998,
+          "sales": 160.8,
           "freight_loss": 10.300000000000011,
           "cogs": 115.0771884265,
           "consumable_cost": 2.7560000000000002,
@@ -35640,8 +35825,8 @@
           "aftersales_cost": 107.549297106625,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -54.28248553312501,
-          "unit_profit": -6.7853106916406265
+          "profit": -54.282485533124984,
+          "unit_profit": -6.785310691640623
         },
         {
           "label": "模具-美西",
@@ -35724,7 +35909,7 @@
       "paid_units": 13.0,
       "sales": 367.82,
       "freight_loss": 4.350000000000005,
-      "cogs": 244.91917191378303,
+      "cogs": 244.91917191378306,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -35733,15 +35918,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 16.94553097959193,
+      "profit": 16.94553097959196,
       "drivers": []
     },
     {
       "date": "2026-08-17",
       "orders": 12.0,
       "units": 13.0,
-      "avg_unit_price": 29.23461538461538,
-      "unit_profit": 4.432923778970104,
+      "avg_unit_price": 29.234615384615385,
+      "unit_profit": 4.432923778970109,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -35805,8 +35990,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 6,
           "paid_units": 7.0,
-          "sales": 140.7,
-          "freight_loss": 17.719999999999985,
+          "sales": 140.70000000000002,
+          "freight_loss": 17.72,
           "cogs": 100.6925398731875,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -35816,15 +36001,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 54.97146012681246,
-          "unit_profit": 7.85306573240178
+          "profit": 54.97146012681252,
+          "unit_profit": 7.853065732401788
         }
       ],
       "paid_orders": 12.0,
       "paid_units": 13.0,
-      "sales": 380.04999999999995,
-      "freight_loss": 24.399999999999977,
-      "cogs": 242.81183373053148,
+      "sales": 380.05,
+      "freight_loss": 24.39999999999999,
+      "cogs": 242.81183373053145,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -35833,7 +36018,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 40.0,
-      "profit": 57.62800912661135,
+      "profit": 57.62800912661141,
       "drivers": []
     },
     {
@@ -35886,8 +36071,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 10,
           "paid_units": 11.0,
-          "sales": 196.20999999999998,
-          "freight_loss": 16.140000000000015,
+          "sales": 196.21,
+          "freight_loss": 16.139999999999986,
           "cogs": 143.846485533125,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -35923,7 +36108,7 @@
       "paid_orders": 15.0,
       "paid_units": 22.0,
       "sales": 792.05,
-      "freight_loss": -8.199999999999982,
+      "freight_loss": -8.20000000000001,
       "cogs": 538.9141975183636,
       "consumable_cost": 45.474,
       "warehouse_order_ops_cost": 0.0,
@@ -35941,7 +36126,7 @@
       "orders": 14.0,
       "units": 16.0,
       "avg_unit_price": 24.886875,
-      "unit_profit": 4.456207874895956,
+      "unit_profit": 4.456207874895954,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -36025,7 +36210,7 @@
           "paid_orders": 8,
           "paid_units": 10.0,
           "sales": 192.2,
-          "freight_loss": 9.920000000000016,
+          "freight_loss": 9.919999999999987,
           "cogs": 143.846485533125,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -36035,14 +36220,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 52.76151446687501,
-          "unit_profit": 5.276151446687502
+          "profit": 52.761514466874985,
+          "unit_profit": 5.276151446687498
         }
       ],
       "paid_orders": 14.0,
       "paid_units": 16.0,
       "sales": 398.19,
-      "freight_loss": -24.719999999999985,
+      "freight_loss": -24.72000000000001,
       "cogs": 296.65867400166474,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -36052,7 +36237,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 71.29932599833529,
+      "profit": 71.29932599833526,
       "drivers": []
     },
     {
@@ -36309,7 +36494,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 190.92348063464192,
+      "profit": 190.92348063464195,
       "drivers": []
     },
     {
@@ -36462,7 +36647,7 @@
       "paid_units": 6.0,
       "sales": 145.45999999999998,
       "freight_loss": -2.419999999999984,
-      "cogs": 105.80825586315866,
+      "cogs": 105.80825586315868,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -36479,7 +36664,7 @@
       "orders": 10.0,
       "units": 12.0,
       "avg_unit_price": 20.940833333333334,
-      "unit_profit": 7.2681693500367075,
+      "unit_profit": 7.268169350036707,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -36552,7 +36737,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 87.21803220044049,
+      "profit": 87.21803220044048,
       "drivers": []
     },
     {
@@ -36622,7 +36807,7 @@
       "orders": 8.0,
       "units": 8.0,
       "avg_unit_price": 21.80125,
-      "unit_profit": -1.9157724103098934,
+      "unit_profit": -1.9157724103098968,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -36649,7 +36834,7 @@
           "paid_orders": 6,
           "paid_units": 6.0,
           "sales": 151.44,
-          "freight_loss": -2.519999999999996,
+          "freight_loss": -2.5200000000000102,
           "cogs": 94.58494285714285,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -36659,8 +36844,8 @@
           "aftersales_cost": 61.194157142857144,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -6.859099999999977,
-          "unit_profit": -1.1431833333333294
+          "profit": -6.859100000000005,
+          "unit_profit": -1.143183333333334
         },
         {
           "label": "垃圾桶-美西",
@@ -36685,7 +36870,7 @@
       "paid_orders": 8.0,
       "paid_units": 8.0,
       "sales": 174.41,
-      "freight_loss": -3.649999999999995,
+      "freight_loss": -3.6500000000000092,
       "cogs": 124.89202213962201,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -36695,7 +36880,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -15.326179282479147,
+      "profit": -15.326179282479174,
       "drivers": []
     },
     {
@@ -36946,7 +37131,7 @@
       "orders": 9.0,
       "units": 10.0,
       "avg_unit_price": 24.464,
-      "unit_profit": 12.039144575051784,
+      "unit_profit": 12.039144575051788,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -36973,7 +37158,7 @@
           "paid_orders": 7,
           "paid_units": 8.0,
           "sales": 201.92,
-          "freight_loss": 25.480000000000004,
+          "freight_loss": 25.480000000000018,
           "cogs": 126.11325714285714,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -36983,14 +37168,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 98.53074285714284,
-          "unit_profit": 12.316342857142855
+          "profit": 98.53074285714287,
+          "unit_profit": 12.316342857142859
         }
       ],
       "paid_orders": 9.0,
       "paid_units": 10.0,
       "sales": 244.64,
-      "freight_loss": 33.39000000000001,
+      "freight_loss": 33.39000000000002,
       "cogs": 154.88255424948213,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -37000,15 +37185,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 120.39144575051785,
+      "profit": 120.39144575051787,
       "drivers": []
     },
     {
       "date": "2026-08-03",
       "orders": 9.0,
       "units": 11.0,
-      "avg_unit_price": 19.884545454545453,
-      "unit_profit": 6.817366500094155,
+      "avg_unit_price": 19.884545454545457,
+      "unit_profit": 6.817366500094158,
       "product_rows": [
         {
           "label": "挂钩-美西",
@@ -37035,7 +37220,7 @@
           "paid_orders": 4,
           "paid_units": 5.0,
           "sales": 90.0,
-          "freight_loss": -4.930000000000007,
+          "freight_loss": -4.929999999999993,
           "cogs": 57.53859421325,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -37045,8 +37230,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 24.775405786749992,
-          "unit_profit": 4.955081157349999
+          "profit": 24.775405786750007,
+          "unit_profit": 4.955081157350001
         },
         {
           "label": "纸巾架-美西",
@@ -37070,8 +37255,8 @@
       ],
       "paid_orders": 9.0,
       "paid_units": 11.0,
-      "sales": 218.73,
-      "freight_loss": -5.589999999999996,
+      "sales": 218.73000000000002,
+      "freight_loss": -5.589999999999982,
       "cogs": 132.63696849896428,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -37081,7 +37266,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 74.9910315010357,
+      "profit": 74.99103150103574,
       "drivers": []
     },
     {
@@ -37153,7 +37338,7 @@
       "paid_units": 8.0,
       "sales": 171.14999999999998,
       "freight_loss": 17.990000000000006,
-      "cogs": 107.74835640722023,
+      "cogs": 107.74835640722024,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -37169,8 +37354,8 @@
       "date": "2026-08-01",
       "orders": 12.0,
       "units": 13.0,
-      "avg_unit_price": 22.08923076923077,
-      "unit_profit": 3.7807853327062757,
+      "avg_unit_price": 22.089230769230767,
+      "unit_profit": 3.7807853327062735,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -37215,7 +37400,7 @@
           "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
           "paid_orders": 9,
           "paid_units": 9.0,
-          "sales": 227.16000000000003,
+          "sales": 227.16,
           "freight_loss": 17.47,
           "cogs": 126.11325714285714,
           "consumable_cost": 0.0,
@@ -37226,13 +37411,13 @@
           "aftersales_cost": 61.25415714285714,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 57.26258571428575,
-          "unit_profit": 6.3625095238095275
+          "profit": 57.26258571428572,
+          "unit_profit": 6.362509523809525
         }
       ],
       "paid_orders": 12.0,
       "paid_units": 13.0,
-      "sales": 287.16,
+      "sales": 287.15999999999997,
       "freight_loss": 11.190000000000001,
       "cogs": 185.1896335319613,
       "consumable_cost": 2.7560000000000002,
@@ -37243,7 +37428,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 49.150209325181585,
+      "profit": 49.15020932518156,
       "drivers": []
     },
     {
@@ -37396,7 +37581,7 @@
       "paid_units": 6.0,
       "sales": 101.35,
       "freight_loss": 21.18999999999999,
-      "cogs": 76.5170204878363,
+      "cogs": 76.51702048783632,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -37413,7 +37598,7 @@
       "orders": 6.0,
       "units": 10.0,
       "avg_unit_price": 15.862,
-      "unit_profit": -4.258475256146429,
+      "unit_profit": -4.258475256146431,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -37478,7 +37663,7 @@
           "paid_orders": 3,
           "paid_units": 4.0,
           "sales": 72.0,
-          "freight_loss": 10.119999999999997,
+          "freight_loss": 10.11999999999999,
           "cogs": 57.53859421325,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -37488,14 +37673,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 21.825405786750004,
-          "unit_profit": 5.456351446687501
+          "profit": 21.82540578674999,
+          "unit_profit": 5.456351446687497
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 10.0,
       "sales": 158.62,
-      "freight_loss": 10.239999999999995,
+      "freight_loss": 10.239999999999988,
       "cogs": 147.31859541860715,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -37505,7 +37690,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -42.58475256146429,
+      "profit": -42.584752561464306,
       "drivers": []
     },
     {
@@ -37602,7 +37787,7 @@
           "paid_orders": 3,
           "paid_units": 3.0,
           "sales": 54.0,
-          "freight_loss": 6.11999999999999,
+          "freight_loss": 6.119999999999997,
           "cogs": 43.1539456599375,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -37612,8 +37797,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 16.96605434006249,
-          "unit_profit": 5.655351446687497
+          "profit": 16.9660543400625,
+          "unit_profit": 5.6553514466875
         },
         {
           "label": "纸巾架-美西",
@@ -37638,7 +37823,7 @@
       "paid_orders": 8.0,
       "paid_units": 8.0,
       "sales": 180.2,
-      "freight_loss": 21.019999999999996,
+      "freight_loss": 21.020000000000003,
       "cogs": 106.21057423136607,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -37717,15 +37902,15 @@
       "date": "2026-07-25",
       "orders": 4.0,
       "units": 4.0,
-      "avg_unit_price": 24.577499999999997,
-      "unit_profit": 13.770842857142854,
+      "avg_unit_price": 24.5775,
+      "unit_profit": 13.770842857142858,
       "product_rows": [
         {
           "label": "纸巾架-美西",
           "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
           "paid_orders": 4,
           "paid_units": 4.0,
-          "sales": 98.30999999999999,
+          "sales": 98.31,
           "freight_loss": 19.83,
           "cogs": 63.05662857142857,
           "consumable_cost": 0.0,
@@ -37736,13 +37921,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 55.08337142857142,
-          "unit_profit": 13.770842857142854
+          "profit": 55.08337142857143,
+          "unit_profit": 13.770842857142858
         }
       ],
       "paid_orders": 4.0,
       "paid_units": 4.0,
-      "sales": 98.30999999999999,
+      "sales": 98.31,
       "freight_loss": 19.83,
       "cogs": 63.05662857142857,
       "consumable_cost": 0.0,
@@ -37753,7 +37938,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 55.08337142857142,
+      "profit": 55.08337142857143,
       "drivers": []
     },
     {
@@ -37761,14 +37946,14 @@
       "orders": 5.0,
       "units": 6.0,
       "avg_unit_price": 21.618333333333336,
-      "unit_profit": -2.6722289310515848,
+      "unit_profit": -2.672228931051587,
       "product_rows": [
         {
           "label": "纸巾架-美西",
           "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
           "paid_orders": 4,
           "paid_units": 5.0,
-          "sales": 119.58000000000001,
+          "sales": 119.58,
           "freight_loss": 5.439999999999998,
           "cogs": 78.8207857142857,
           "consumable_cost": 2.7560000000000002,
@@ -37779,8 +37964,8 @@
           "aftersales_cost": 62.084157142857144,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -18.64094285714284,
-          "unit_profit": -3.728188571428568
+          "profit": -18.640942857142853,
+          "unit_profit": -3.7281885714285705
         },
         {
           "label": "模具-美西",
@@ -37815,7 +38000,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -16.03337358630951,
+      "profit": -16.033373586309523,
       "drivers": []
     },
     {
@@ -38079,7 +38264,7 @@
           "paid_orders": 7,
           "paid_units": 7.0,
           "sales": 170.07,
-          "freight_loss": 26.710000000000036,
+          "freight_loss": 26.710000000000022,
           "cogs": 110.34909999999999,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -38096,7 +38281,7 @@
       "paid_orders": 10.0,
       "paid_units": 12.0,
       "sales": 243.06,
-      "freight_loss": 9.39000000000004,
+      "freight_loss": 9.390000000000025,
       "cogs": 182.82716188664583,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -38114,7 +38299,7 @@
       "orders": 6.0,
       "units": 8.0,
       "avg_unit_price": 25.40875,
-      "unit_profit": 3.366842857142858,
+      "unit_profit": 3.3668428571428617,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -38122,7 +38307,7 @@
           "paid_orders": 6,
           "paid_units": 8.0,
           "sales": 203.27,
-          "freight_loss": -44.71000000000001,
+          "freight_loss": -44.70999999999998,
           "cogs": 126.11325714285714,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -38132,14 +38317,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 26.934742857142865,
-          "unit_profit": 3.366842857142858
+          "profit": 26.934742857142894,
+          "unit_profit": 3.3668428571428617
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 8.0,
       "sales": 203.27,
-      "freight_loss": -44.71000000000001,
+      "freight_loss": -44.70999999999998,
       "cogs": 126.11325714285714,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -38149,7 +38334,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 26.934742857142865,
+      "profit": 26.934742857142894,
       "drivers": []
     },
     {
@@ -38257,7 +38442,7 @@
       "orders": 7.0,
       "units": 12.0,
       "avg_unit_price": 21.349166666666665,
-      "unit_profit": -1.8760874527690987,
+      "unit_profit": -1.8760874527690985,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -38330,7 +38515,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -22.513049433229185,
+      "profit": -22.51304943322918,
       "drivers": []
     },
     {
@@ -38402,7 +38587,7 @@
       "paid_units": 16.0,
       "sales": 341.96000000000004,
       "freight_loss": 20.210000000000008,
-      "cogs": 245.74508567805356,
+      "cogs": 245.74508567805358,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
@@ -38500,7 +38685,7 @@
       "orders": 6.0,
       "units": 6.0,
       "avg_unit_price": 22.843333333333334,
-      "unit_profit": 13.11470524413393,
+      "unit_profit": 13.114705244133932,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -38527,7 +38712,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 94.34,
-          "freight_loss": 7.159999999999997,
+          "freight_loss": 7.160000000000011,
           "cogs": 47.292471428571424,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -38537,14 +38722,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 54.207528571428576,
-          "unit_profit": 13.551882142857144
+          "profit": 54.20752857142859,
+          "unit_profit": 13.551882142857147
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 6.0,
       "sales": 137.06,
-      "freight_loss": 17.69,
+      "freight_loss": 17.690000000000015,
       "cogs": 76.06176853519642,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -38554,7 +38739,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 78.68823146480358,
+      "profit": 78.6882314648036,
       "drivers": []
     },
     {
@@ -38848,7 +39033,7 @@
       "orders": 16.0,
       "units": 18.0,
       "avg_unit_price": 20.459444444444443,
-      "unit_profit": 7.355922918104493,
+      "unit_profit": 7.355922918104499,
       "product_rows": [
         {
           "label": "挂钩-美西",
@@ -38874,8 +39059,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 8,
           "paid_units": 8.0,
-          "sales": 158.02999999999997,
-          "freight_loss": 10.269999999999953,
+          "sales": 158.03,
+          "freight_loss": 10.27000000000001,
           "cogs": 115.0771884265,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -38885,8 +39070,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 53.222811573499925,
-          "unit_profit": 6.652851446687491
+          "profit": 53.22281157350001,
+          "unit_profit": 6.652851446687501
         },
         {
           "label": "纸巾架-美西",
@@ -38911,7 +39096,7 @@
       "paid_orders": 16.0,
       "paid_units": 18.0,
       "sales": 368.27,
-      "freight_loss": 21.63999999999995,
+      "freight_loss": 21.640000000000008,
       "cogs": 251.99138747411905,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -38921,15 +39106,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 132.4066125258809,
+      "profit": 132.40661252588097,
       "drivers": []
     },
     {
       "date": "2026-07-07",
       "orders": 11.0,
       "units": 18.0,
-      "avg_unit_price": 21.352777777777778,
-      "unit_profit": 6.216072961992562,
+      "avg_unit_price": 21.352777777777774,
+      "unit_profit": 6.216072961992558,
       "product_rows": [
         {
           "label": "挂钩-美西",
@@ -38993,8 +39178,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 6,
           "paid_units": 13.0,
-          "sales": 277.59000000000003,
-          "freight_loss": 17.640000000000015,
+          "sales": 277.59,
+          "freight_loss": 17.64,
           "cogs": 187.0004311930625,
           "consumable_cost": 39.961999999999996,
           "warehouse_order_ops_cost": 0.0,
@@ -39004,14 +39189,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 68.26756880693753,
-          "unit_profit": 5.251351446687503
+          "profit": 68.26756880693748,
+          "unit_profit": 5.251351446687498
         }
       ],
       "paid_orders": 11.0,
       "paid_units": 18.0,
-      "sales": 384.35,
-      "freight_loss": 32.240000000000016,
+      "sales": 384.34999999999997,
+      "freight_loss": 32.24,
       "cogs": 264.73868668413394,
       "consumable_cost": 39.961999999999996,
       "warehouse_order_ops_cost": 0.0,
@@ -39021,7 +39206,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 111.8893133158661,
+      "profit": 111.88931331586605,
       "drivers": []
     },
     {
@@ -39075,7 +39260,7 @@
           "paid_orders": 6,
           "paid_units": 7.0,
           "sales": 149.51999999999998,
-          "freight_loss": 1.7099999999999795,
+          "freight_loss": 1.7099999999999937,
           "cogs": 71.9232427665625,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -39092,7 +39277,7 @@
       "paid_orders": 9.0,
       "paid_units": 10.0,
       "sales": 215.64999999999998,
-      "freight_loss": 1.3399999999999785,
+      "freight_loss": 1.3399999999999928,
       "cogs": 117.97491038561012,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -39109,7 +39294,7 @@
       "date": "2026-07-05",
       "orders": 10.0,
       "units": 15.0,
-      "avg_unit_price": 21.925333333333338,
+      "avg_unit_price": 21.925333333333334,
       "unit_profit": 6.983150301414882,
       "product_rows": [
         {
@@ -39136,8 +39321,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 8,
           "paid_units": 13.0,
-          "sales": 277.64000000000004,
-          "freight_loss": 0.719999999999942,
+          "sales": 277.64,
+          "freight_loss": 0.7199999999999989,
           "cogs": 187.0004311930625,
           "consumable_cost": 11.024000000000001,
           "warehouse_order_ops_cost": 0.0,
@@ -39153,8 +39338,8 @@
       ],
       "paid_orders": 10.0,
       "paid_units": 15.0,
-      "sales": 328.88000000000005,
-      "freight_loss": 5.419999999999938,
+      "sales": 328.88,
+      "freight_loss": 5.419999999999995,
       "cogs": 218.52874547877678,
       "consumable_cost": 11.024000000000001,
       "warehouse_order_ops_cost": 0.0,
@@ -39172,7 +39357,7 @@
       "orders": 9.0,
       "units": 10.0,
       "avg_unit_price": 22.288,
-      "unit_profit": 5.567849728778566,
+      "unit_profit": 5.5678497287785715,
       "product_rows": [
         {
           "label": "纸巾架-美西",
@@ -39199,7 +39384,7 @@
           "paid_orders": 7,
           "paid_units": 8.0,
           "sales": 170.88,
-          "freight_loss": -22.54000000000005,
+          "freight_loss": -22.539999999999992,
           "cogs": 115.0771884265,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -39209,14 +39394,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 30.506811573499945,
-          "unit_profit": 3.813351446687493
+          "profit": 30.506811573500002,
+          "unit_profit": 3.8133514466875003
         }
       ],
       "paid_orders": 9.0,
       "paid_units": 10.0,
       "sales": 222.88,
-      "freight_loss": -17.840000000000053,
+      "freight_loss": -17.839999999999996,
       "cogs": 146.60550271221427,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -39226,15 +39411,15 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 55.67849728778566,
+      "profit": 55.67849728778572,
       "drivers": []
     },
     {
       "date": "2026-07-03",
       "orders": 6.0,
       "units": 8.0,
-      "avg_unit_price": 19.551249999999996,
-      "unit_profit": 6.03533739001041,
+      "avg_unit_price": 19.55125,
+      "unit_profit": 6.035337390010417,
       "product_rows": [
         {
           "label": "挂钩-美西",
@@ -39260,8 +39445,8 @@
           "name": "Wall-Mounted Foldable Trash Can With Scraper, 2-in-1 Kitchen Garbage Bin, No More Bending, Easy Cleanup",
           "paid_orders": 5,
           "paid_units": 6.0,
-          "sales": 128.14999999999998,
-          "freight_loss": 5.9599999999999795,
+          "sales": 128.15,
+          "freight_loss": 5.959999999999994,
           "cogs": 57.53859421325,
           "consumable_cost": 2.7560000000000002,
           "warehouse_order_ops_cost": 0.0,
@@ -39271,14 +39456,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 73.81540578674995,
-          "unit_profit": 12.302567631124992
+          "profit": 73.81540578675,
+          "unit_profit": 12.302567631125001
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 8.0,
-      "sales": 156.40999999999997,
-      "freight_loss": -16.03000000000002,
+      "sales": 156.41,
+      "freight_loss": -16.030000000000005,
       "cogs": 86.58530087991667,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -39288,7 +39473,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 48.28269912008328,
+      "profit": 48.282699120083336,
       "drivers": []
     },
     {
@@ -39296,7 +39481,7 @@
       "orders": 9.0,
       "units": 11.0,
       "avg_unit_price": 20.728181818181817,
-      "unit_profit": 5.575539144080629,
+      "unit_profit": 5.575539144080628,
       "product_rows": [
         {
           "label": "挂钩-美西",
@@ -39323,7 +39508,7 @@
           "paid_orders": 3,
           "paid_units": 3.0,
           "sales": 76.47999999999999,
-          "freight_loss": -2.1399999999999935,
+          "freight_loss": -2.1400000000000006,
           "cogs": 47.292471428571424,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -39333,8 +39518,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 27.04752857142858,
-          "unit_profit": 9.015842857142859
+          "profit": 27.047528571428565,
+          "unit_profit": 9.015842857142855
         },
         {
           "label": "垃圾桶-美西",
@@ -39359,7 +39544,7 @@
       "paid_orders": 9.0,
       "paid_units": 11.0,
       "sales": 228.01,
-      "freight_loss": 1.480000000000004,
+      "freight_loss": 1.4799999999999969,
       "cogs": 162.6470694151131,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -39369,7 +39554,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 61.33093058488692,
+      "profit": 61.33093058488691,
       "drivers": []
     },
     {
@@ -39705,8 +39890,8 @@
       "date": "2026-06-26",
       "orders": 5.0,
       "units": 5.0,
-      "avg_unit_price": 24.615999999999996,
-      "unit_profit": 14.287744575051784,
+      "avg_unit_price": 24.616,
+      "unit_profit": 14.287744575051786,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -39732,7 +39917,7 @@
           "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
           "paid_orders": 4,
           "paid_units": 4.0,
-          "sales": 101.71999999999998,
+          "sales": 101.72,
           "freight_loss": 18.730000000000004,
           "cogs": 63.05662857142857,
           "consumable_cost": 0.0,
@@ -39743,13 +39928,13 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 57.39337142857142,
-          "unit_profit": 14.348342857142855
+          "profit": 57.393371428571434,
+          "unit_profit": 14.348342857142859
         }
       ],
       "paid_orders": 5.0,
       "paid_units": 5.0,
-      "sales": 123.07999999999998,
+      "sales": 123.08,
       "freight_loss": 25.800000000000004,
       "cogs": 77.44127712474106,
       "consumable_cost": 0.0,
@@ -39760,7 +39945,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 71.43872287525892,
+      "profit": 71.43872287525893,
       "drivers": []
     },
     {
@@ -39768,7 +39953,7 @@
       "orders": 5.0,
       "units": 6.0,
       "avg_unit_price": 20.195,
-      "unit_profit": 7.592208927169641,
+      "unit_profit": 7.592208927169643,
       "product_rows": [
         {
           "label": "模具-美西",
@@ -39841,7 +40026,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 45.55325356301785,
+      "profit": 45.553253563017854,
       "drivers": []
     },
     {
@@ -40054,7 +40239,7 @@
       "orders": 4.0,
       "units": 4.0,
       "avg_unit_price": 24.0875,
-      "unit_profit": -5.11238767776265,
+      "unit_profit": -5.112387677762653,
       "product_rows": [
         {
           "label": "垃圾桶",
@@ -40100,7 +40285,7 @@
           "paid_orders": 3,
           "paid_units": 3.0,
           "sales": 78.57,
-          "freight_loss": 6.63000000000001,
+          "freight_loss": 6.630000000000003,
           "cogs": 47.292471428571424,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -40110,14 +40295,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 37.90752857142858,
-          "unit_profit": 12.63584285714286
+          "profit": 37.907528571428564,
+          "unit_profit": 12.635842857142855
         }
       ],
       "paid_orders": 4.0,
       "paid_units": 4.0,
       "sales": 96.35,
-      "freight_loss": 10.06000000000001,
+      "freight_loss": 10.060000000000002,
       "cogs": 63.214902157738095,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -40127,7 +40312,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -20.4495507110506,
+      "profit": -20.449550711050613,
       "drivers": []
     },
     {
@@ -41008,7 +41193,7 @@
       "orders": 3.0,
       "units": 3.0,
       "avg_unit_price": 25.99333333333333,
-      "unit_profit": -11.775706660627977,
+      "unit_profit": -11.775706660627973,
       "product_rows": [
         {
           "label": "垃圾桶",
@@ -41035,7 +41220,7 @@
           "paid_orders": 3,
           "paid_units": 3.0,
           "sales": 77.97999999999999,
-          "freight_loss": -2.3299999999999983,
+          "freight_loss": -2.329999999999991,
           "cogs": 47.292471428571424,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -41045,14 +41230,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 28.357528571428567,
-          "unit_profit": 9.452509523809523
+          "profit": 28.35752857142858,
+          "unit_profit": 9.452509523809526
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 3.0,
       "sales": 77.97999999999999,
-      "freight_loss": -2.3299999999999983,
+      "freight_loss": -2.329999999999991,
       "cogs": 47.292471428571424,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -41062,7 +41247,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -35.32711998188393,
+      "profit": -35.32711998188392,
       "drivers": []
     },
     {
@@ -41929,7 +42114,7 @@
       "orders": 6.0,
       "units": 6.0,
       "avg_unit_price": 26.99333333333333,
-      "unit_profit": 11.320412386991071,
+      "unit_profit": 11.320412386991073,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -41956,7 +42141,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 103.96,
-          "freight_loss": 7.538399999999996,
+          "freight_loss": 7.53840000000001,
           "cogs": 63.05662857142857,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -41966,14 +42151,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 48.44177142857142,
-          "unit_profit": 12.110442857142855
+          "profit": 48.441771428571435,
+          "unit_profit": 12.110442857142859
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 6.0,
       "sales": 161.95999999999998,
-      "freight_loss": -2.2116000000000042,
+      "freight_loss": -2.21159999999999,
       "cogs": 91.82592567805357,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -41983,7 +42168,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 67.92247432194642,
+      "profit": 67.92247432194644,
       "drivers": []
     },
     {
@@ -42080,7 +42265,7 @@
           "paid_orders": 3,
           "paid_units": 5.0,
           "sales": 129.59,
-          "freight_loss": 1.5900000000000105,
+          "freight_loss": 1.5900000000000034,
           "cogs": 78.8207857142857,
           "consumable_cost": 5.5120000000000005,
           "warehouse_order_ops_cost": 0.0,
@@ -42097,7 +42282,7 @@
       "paid_orders": 4.0,
       "paid_units": 6.0,
       "sales": 159.58,
-      "freight_loss": 7.697700000000012,
+      "freight_loss": 7.697700000000005,
       "cogs": 93.2054342675982,
       "consumable_cost": 5.5120000000000005,
       "warehouse_order_ops_cost": 0.0,
@@ -42115,7 +42300,7 @@
       "orders": 6.0,
       "units": 7.0,
       "avg_unit_price": 27.635714285714283,
-      "unit_profit": 10.87906082409056,
+      "unit_profit": 10.879060824090562,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -42142,7 +42327,7 @@
           "paid_orders": 4,
           "paid_units": 4.0,
           "sales": 103.48,
-          "freight_loss": -0.5700000000000216,
+          "freight_loss": -0.5700000000000074,
           "cogs": 63.05662857142857,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -42152,14 +42337,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 39.853371428571414,
-          "unit_profit": 9.963342857142854
+          "profit": 39.85337142857143,
+          "unit_profit": 9.963342857142857
         }
       ],
       "paid_orders": 6.0,
       "paid_units": 7.0,
       "sales": 193.45,
-      "freight_loss": -8.33000000000002,
+      "freight_loss": -8.330000000000005,
       "cogs": 106.21057423136607,
       "consumable_cost": 2.7560000000000002,
       "warehouse_order_ops_cost": 0.0,
@@ -42169,7 +42354,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 76.15342576863392,
+      "profit": 76.15342576863394,
       "drivers": []
     },
     {
@@ -42239,7 +42424,7 @@
       "orders": 4.0,
       "units": 4.0,
       "avg_unit_price": 26.9,
-      "unit_profit": 12.073220004529015,
+      "unit_profit": 12.073220004529018,
       "product_rows": [
         {
           "label": "垃圾桶-美西",
@@ -42266,7 +42451,7 @@
           "paid_orders": 3,
           "paid_units": 3.0,
           "sales": 77.61,
-          "freight_loss": 2.9699999999999918,
+          "freight_loss": 2.969999999999999,
           "cogs": 47.292471428571424,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 0.0,
@@ -42276,14 +42461,14 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 33.28752857142856,
-          "unit_profit": 11.095842857142854
+          "profit": 33.287528571428574,
+          "unit_profit": 11.095842857142857
         }
       ],
       "paid_orders": 4.0,
       "paid_units": 4.0,
       "sales": 107.6,
-      "freight_loss": 2.3699999999999903,
+      "freight_loss": 2.3699999999999974,
       "cogs": 61.677119981883926,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
@@ -42293,7 +42478,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 48.29288001811606,
+      "profit": 48.29288001811607,
       "drivers": []
     },
     {
@@ -42515,13 +42700,13 @@
       "span_days": 121,
       "avg_daily_all": 0.71900826446281,
       "stock_days_all": 4.172413793103448,
-      "recent_units": 7.0,
-      "avg_daily_7d": 1.0,
-      "stock_days_7d": 3.0,
-      "recent_3d_units": 1.0,
-      "avg_daily_3d": 0.3333333333333333,
-      "stock_days_3d": 9.0,
-      "daily_change_3d_vs_7d": -0.6666666666666667,
+      "recent_units": 1.0,
+      "avg_daily_7d": 0.14285714285714285,
+      "stock_days_7d": 21.0,
+      "recent_3d_units": 0,
+      "avg_daily_3d": 0.0,
+      "stock_days_3d": null,
+      "daily_change_3d_vs_7d": -1.0,
       "next_arrival_date": "2026-07-30",
       "days_to_arrival": 0,
       "stockout_unit_threshold": null,
@@ -42529,8 +42714,8 @@
       "stockout_risk_ratio": null,
       "stockout_risk": "安全",
       "target_days": 45,
-      "target_qty": 45,
-      "recommended_qty": 42,
+      "target_qty": 33,
+      "recommended_qty": 30,
       "action": "立即补货"
     },
     {
@@ -42547,13 +42732,13 @@
       "span_days": 213,
       "avg_daily_all": 1.4976525821596245,
       "stock_days_all": 185.62382445141066,
-      "recent_units": 6.0,
-      "avg_daily_7d": 0.8571428571428571,
-      "stock_days_7d": 324.33333333333337,
-      "recent_3d_units": 4.0,
-      "avg_daily_3d": 1.3333333333333333,
-      "stock_days_3d": 208.5,
-      "daily_change_3d_vs_7d": 0.5555555555555556,
+      "recent_units": 4.0,
+      "avg_daily_7d": 0.5714285714285714,
+      "stock_days_7d": 486.5,
+      "recent_3d_units": 0,
+      "avg_daily_3d": 0.0,
+      "stock_days_3d": null,
+      "daily_change_3d_vs_7d": -1.0,
       "next_arrival_date": "2026-07-30",
       "days_to_arrival": 0,
       "stockout_unit_threshold": null,
@@ -42706,7 +42891,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 17.0,
       "aftersales_unpaid_loss_units": 4.0,
-      "sales": 8002.519999999977,
+      "sales": 8002.5199999999995,
       "goods_cost": 4316.0,
       "domestic_freight": 325.0,
       "purchase_cost": 4641.0,
@@ -42720,10 +42905,10 @@
       "sku_code": "62811-A2",
       "storage_cost_raw": 23.9772,
       "storage_cost": 369.0621678899995,
-      "daily_storage_cost": 4.731566255000001,
+      "daily_storage_cost": 4.731566255,
       "storage_age_days": 126.0,
       "chargeable_days": 96.0,
-      "volume_cbm": 0.6867295000000001,
+      "volume_cbm": 0.6867295,
       "current_rate_usd": 1.0,
       "special_cost": 0.0,
       "special_unit_cost": 0.0,
@@ -42734,7 +42919,7 @@
       "unit_cost": 14.943231144326479,
       "sold_unit_cost": 15.764157142857142,
       "sold_cost_allocated": 5028.766128571428,
-      "cost_to_sales_rate": 0.6283978207578916,
+      "cost_to_sales_rate": 0.6283978207578899,
       "components": {
         "商品货值": 4316.0,
         "国内运费": 325.0,
@@ -42765,7 +42950,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 17.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 8018.010000000032,
+      "sales": 8018.01,
       "goods_cost": 2565.0,
       "domestic_freight": 155.0,
       "purchase_cost": 2720.0,
@@ -42793,7 +42978,7 @@
       "unit_cost": 14.3846485533125,
       "sold_unit_cost": 14.3846485533125,
       "sold_cost_allocated": 5480.551098812062,
-      "cost_to_sales_rate": 0.6835300902358615,
+      "cost_to_sales_rate": 0.6835300902358643,
       "components": {
         "商品货值": 2565.0,
         "国内运费": 155.0,
@@ -42824,7 +43009,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 33.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 2098.7499999999977,
+      "sales": 2098.75,
       "goods_cost": 2662.0,
       "domestic_freight": 90.0,
       "purchase_cost": 2752.0,
@@ -42852,7 +43037,7 @@
       "unit_cost": 15.922430729166669,
       "sold_unit_cost": 15.922430729166669,
       "sold_cost_allocated": 4283.133866145834,
-      "cost_to_sales_rate": 2.0408023185924185,
+      "cost_to_sales_rate": 2.0408023185924162,
       "components": {
         "商品货值": 2662.0,
         "国内运费": 90.0,
@@ -42942,7 +43127,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 7.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 5439.769999999991,
+      "sales": 5439.7699999999995,
       "goods_cost": 1600.0,
       "domestic_freight": 50.0,
       "purchase_cost": 1650.0,
@@ -42970,7 +43155,7 @@
       "unit_cost": 19.09273032934386,
       "sold_unit_cost": 19.09273032934386,
       "sold_cost_allocated": 3035.7441223656733,
-      "cost_to_sales_rate": 0.5580647936154798,
+      "cost_to_sales_rate": 0.5580647936154789,
       "components": {
         "商品货值": 1600.0,
         "国内运费": 50.0,
@@ -43001,7 +43186,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 3.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 4072.580000000002,
+      "sales": 4072.58,
       "goods_cost": 1170.0,
       "domestic_freight": 185.53,
       "purchase_cost": 1355.53,
@@ -43029,7 +43214,7 @@
       "unit_cost": 29.31080418161105,
       "sold_unit_cost": 29.31080418161105,
       "sold_cost_allocated": 2550.0399638001613,
-      "cost_to_sales_rate": 0.6261485259467364,
+      "cost_to_sales_rate": 0.6261485259467368,
       "components": {
         "商品货值": 1170.0,
         "国内运费": 185.53,
@@ -43119,7 +43304,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 18.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 4298.7300000000005,
+      "sales": 4298.73,
       "goods_cost": 1408.0,
       "domestic_freight": 120.0,
       "purchase_cost": 1528.0,
@@ -43147,7 +43332,7 @@
       "unit_cost": 15.599222756113681,
       "sold_unit_cost": 15.599222756113681,
       "sold_cost_allocated": 1996.7005127825512,
-      "cost_to_sales_rate": 0.4644861419029692,
+      "cost_to_sales_rate": 0.46448614190296933,
       "components": {
         "商品货值": 1408.0,
         "国内运费": 120.0,
@@ -43178,7 +43363,7 @@
       "relisted_units": 0,
       "aftersales_loss_units": 0.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 1008.0599999999998,
+      "sales": 1008.06,
       "goods_cost": 240.0,
       "domestic_freight": 72.5,
       "purchase_cost": 312.5,
@@ -43206,7 +43391,7 @@
       "unit_cost": 14.523353333333334,
       "sold_unit_cost": 14.523353333333334,
       "sold_cost_allocated": 929.4946133333334,
-      "cost_to_sales_rate": 0.9220627872679539,
+      "cost_to_sales_rate": 0.9220627872679538,
       "components": {
         "商品货值": 240.0,
         "国内运费": 72.5,
@@ -43267,7 +43452,7 @@
     "qty": 133.0
   },
   "restock_target_days": 45,
-  "restock_base_date": "2026-12-11",
+  "restock_base_date": "2026-12-16",
   "latest_order_date": "2026-12-10",
   "next_batch_arrival_date": "2026-07-30",
   "warehouse_free_storage_days": 30,
