@@ -2,59 +2,59 @@
   "source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算10.25.xlsx",
   "order_source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算10.25.xlsx",
   "cost_source": "C:\\Users\\Administrator\\Desktop\\2\\成本测算8.15.xlsx",
-  "generated_at": "2026-12-28 02:40:37",
+  "generated_at": "2026-12-28 20:40:35",
   "period": {
     "start": "2026-05-09",
     "end": "2026-12-28"
   },
   "overall": {
-    "placed_orders": 174.0,
-    "paid_orders": 156.0,
-    "paid_units": 249.0,
-    "sales": 31269.960000000003,
-    "avg_unit_price": 125.5821686746988,
+    "placed_orders": 176.0,
+    "paid_orders": 158.0,
+    "paid_units": 251.0,
+    "sales": 31529.960000000003,
+    "avg_unit_price": 125.6173705179283,
     "cancel_orders": 18.0,
     "after_ship_cancel_orders": 0.0,
     "penalty_orders": 0.0,
     "penalty": 0.0,
-    "consumable_orders": 9.0,
-    "consumable_cost": 128.154,
-    "warehouse_order_ops_cost": 1455.1679999999992,
-    "advertising_cost": 987.2699999999996,
+    "consumable_orders": 10.0,
+    "consumable_cost": 130.91,
+    "warehouse_order_ops_cost": 1440.6989999999992,
+    "advertising_cost": 1013.2899999999997,
     "aftersales_orders": 4.0,
     "aftersales_units": 12.0,
-    "aftersales_rate": 0.02564102564102564,
-    "aftersales_unit_rate": 0.04819277108433735,
+    "aftersales_rate": 0.02531645569620253,
+    "aftersales_unit_rate": 0.04780876494023904,
     "aftersales_refund": 1606.2628,
     "aftersales_freight_refund": 41.2,
     "aftersales_unpaid_loss_units": 0.0,
-    "aftersales_loss_cogs": 383.45892807375617,
-    "aftersales_cost": 2030.9217280737562,
+    "aftersales_loss_cogs": 383.4622573376213,
+    "aftersales_cost": 2030.9250573376212,
     "return_relist_cost": 50.986,
-    "freight_loss_orders": 94.0,
-    "freight_loss_rate": 0.6025641025641025,
-    "freight_income": 2589.4000000000005,
-    "freight_cost": 4706.619000000001,
-    "freight_loss": -2117.219,
-    "avg_freight_loss_per_order": -1.092534719160218,
-    "unit_cost": 21.380177108293882,
-    "cogs": 14591.173810116792,
-    "gross_profit": 10129.167950434494,
-    "gross_margin": 0.2928402671315764,
-    "cancel_rate": 0.10344827586206896,
-    "head_freight_compensation_income": 730.0359517641903,
-    "head_freight_compensation_cogs": 509.9354631391502,
-    "head_freight_compensation_net": 220.10048862504004,
-    "current_sales_net_profit": 10129.167950434494,
+    "freight_loss_orders": 95.0,
+    "freight_loss_rate": 0.6012658227848101,
+    "freight_income": 2630.6000000000004,
+    "freight_cost": 4753.452,
+    "freight_loss": -2122.852,
+    "avg_freight_loss_per_order": -1.0884072196141097,
+    "unit_cost": 21.394054376422,
+    "cogs": 14707.499822127706,
+    "gross_profit": 10252.892758546861,
+    "gross_margin": 0.29385828143048515,
+    "cancel_rate": 0.10227272727272728,
+    "head_freight_compensation_income": 730.043418206797,
+    "head_freight_compensation_cogs": 509.94878019461066,
+    "head_freight_compensation_net": 220.09463801218635,
+    "current_sales_net_profit": 10252.892758546861,
     "resend_units": 0.0,
-    "projected_remaining_profit": 1652.9181199414438,
-    "projected_total_net_profit": 11782.086070375937,
-    "current_inventory_spend_ex_future_ops": 20301.57639189693,
-    "current_order_spend": 7277.211,
-    "current_total_spend": 27578.78739189693,
+    "projected_remaining_profit": 1545.5383358891418,
+    "projected_total_net_profit": 11798.431094436002,
+    "current_inventory_spend_ex_future_ops": 20301.82941595068,
+    "current_order_spend": 7338.351,
+    "current_total_spend": 27640.18041595068,
     "current_spend_breakdown": [],
-    "current_collected": 32983.13315176419,
-    "current_cash_gap": -5404.345759867258,
+    "current_collected": 33284.3406182068,
+    "current_cash_gap": -5644.16020225612,
     "current_cash_loss": 0
   },
   "products": [
@@ -67,15 +67,15 @@
       "available_qty": 136.0,
       "resend_units": 0.0,
       "relisted_units": 0,
-      "remaining_qty": 38.0,
+      "remaining_qty": 39.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 35.814293638218466,
-      "projected_remaining_profit": 1360.9431582523016,
+      "avg_net_profit": 35.87605402206542,
+      "projected_remaining_profit": 1399.1661068605513,
       "placed_orders": 67,
       "paid_orders": 62,
-      "paid_units": 98.0,
-      "sales": 12740.0,
+      "paid_units": 97.0,
+      "sales": 12610.0,
       "avg_unit_price": 130.0,
       "cancel_orders": 5,
       "after_ship_cancel_orders": 0,
@@ -83,28 +83,28 @@
       "penalty": 0.0,
       "consumable_orders": 0,
       "consumable_cost": 0.0,
-      "warehouse_order_ops_cost": 740.6749999999995,
-      "advertising_cost": 987.2699999999996,
+      "warehouse_order_ops_cost": 726.2059999999994,
+      "advertising_cost": 980.3599999999998,
       "aftersales_orders": 2,
       "aftersales_units": 2.0,
       "aftersales_rate": 0.03225806451612903,
-      "aftersales_unit_rate": 0.02040816326530612,
+      "aftersales_unit_rate": 0.020618556701030927,
       "aftersales_refund": 346.26279999999997,
       "aftersales_freight_refund": 41.2,
       "aftersales_unpaid_loss_units": 0.0,
-      "aftersales_loss_cogs": 127.48386578478755,
-      "aftersales_cost": 514.9466657847875,
+      "aftersales_loss_cogs": 127.48719504865267,
+      "aftersales_cost": 514.9499950486527,
       "return_relist_cost": 0.0,
       "freight_loss_orders": 32,
       "freight_loss_rate": 0.5161290322580645,
-      "freight_income": 1043.8600000000004,
-      "freight_cost": 1911.942,
-      "freight_loss": -868.0819999999997,
-      "avg_freight_loss_per_order": -14.001322580645155,
-      "unit_cost": 63.74193289239378,
-      "cogs": 6119.225557669803,
-      "gross_profit": 3509.80077654541,
-      "gross_margin": 0.25463119739647744,
+      "freight_income": 1064.4600000000003,
+      "freight_cost": 1917.325,
+      "freight_loss": -852.8649999999998,
+      "avg_freight_loss_per_order": -13.75588709677419,
+      "unit_cost": 63.74359752432633,
+      "cogs": 6055.641764811002,
+      "gross_profit": 3479.977240140345,
+      "gross_margin": 0.25448736111995246,
       "cancel_rate": 0.07462686567164178
     },
     {
@@ -116,24 +116,24 @@
       "available_qty": 62.0,
       "resend_units": 0.0,
       "relisted_units": 6.0,
-      "remaining_qty": 6.0,
+      "remaining_qty": 3.0,
       "stock_days": 0.0,
       "avg_daily_7d": 0.0,
-      "avg_net_profit": 48.662493614857034,
-      "projected_remaining_profit": 291.9749616891422,
-      "placed_orders": 38,
-      "paid_orders": 36,
-      "paid_units": 56.0,
-      "sales": 6798.97,
-      "avg_unit_price": 121.41017857142857,
+      "avg_net_profit": 48.79074300953017,
+      "projected_remaining_profit": 146.3722290285905,
+      "placed_orders": 40,
+      "paid_orders": 38,
+      "paid_units": 59.0,
+      "sales": 7188.97,
+      "avg_unit_price": 121.84694915254238,
       "cancel_orders": 2,
       "after_ship_cancel_orders": 0,
       "penalty_orders": 0,
       "penalty": 0.0,
-      "consumable_orders": 9,
-      "consumable_cost": 128.154,
+      "consumable_orders": 10,
+      "consumable_cost": 130.91,
       "warehouse_order_ops_cost": 0.0,
-      "advertising_cost": 0.0,
+      "advertising_cost": 32.93,
       "aftersales_orders": 0,
       "aftersales_units": 0.0,
       "aftersales_rate": 0.0,
@@ -144,17 +144,17 @@
       "aftersales_loss_cogs": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "freight_loss_orders": 27,
-      "freight_loss_rate": 0.75,
-      "freight_income": 601.8800000000001,
-      "freight_cost": 1189.2800000000004,
-      "freight_loss": -587.4000000000003,
-      "avg_freight_loss_per_order": -16.316666666666677,
+      "freight_loss_orders": 28,
+      "freight_loss_rate": 0.7368421052631579,
+      "freight_income": 622.4800000000001,
+      "freight_cost": 1230.7300000000005,
+      "freight_loss": -608.2500000000003,
+      "avg_freight_loss_per_order": -16.00657894736843,
       "unit_cost": 59.96993495657153,
-      "cogs": 3358.3163575680055,
-      "gross_profit": 2725.0996424319937,
-      "gross_margin": 0.3682144135379036,
-      "cancel_rate": 0.05263157894736842
+      "cogs": 3538.22616243772,
+      "gross_profit": 2878.65383756228,
+      "gross_margin": 0.36851721992232933,
+      "cancel_rate": 0.05
     },
     {
       "name": "Gold Plate - JS-007",
@@ -265,24 +265,24 @@
         "金盘-美东",
         "金盘-商赢-美西"
       ],
-      "placed_orders": 174.0,
-      "paid_orders": 156.0,
-      "paid_units": 249.0,
-      "sales": 31269.960000000003,
-      "freight_loss": -2117.2189999999996,
-      "advertising_cost": 987.2699999999996,
+      "placed_orders": 176.0,
+      "paid_orders": 158.0,
+      "paid_units": 251.0,
+      "sales": 31529.960000000003,
+      "freight_loss": -2122.852,
+      "advertising_cost": 1013.2899999999997,
       "aftersales_orders": 4.0,
       "aftersales_units": 12.0,
-      "aftersales_rate": 0.02564102564102564,
-      "aftersales_unit_rate": 0.04819277108433735,
-      "gross_profit": 9909.067461809454,
-      "gross_margin": 0.29265371412245994,
-      "unit_profit": 39.79545165385323,
+      "aftersales_rate": 0.02531645569620253,
+      "aftersales_unit_rate": 0.04780876494023904,
+      "gross_profit": 10032.798120534675,
+      "gross_margin": 0.2936953644944542,
+      "unit_profit": 39.9713072531262,
       "purchase_qty": 335.0,
-      "remaining_qty": 44.0,
-      "inventory_total": 20513.78839189693,
-      "inventory_unit_cost": 61.235189229543074,
-      "projected_remaining_profit": 1652.9181199414438
+      "remaining_qty": 42.0,
+      "inventory_total": 20514.04141595068,
+      "inventory_unit_cost": 61.23594452522591,
+      "projected_remaining_profit": 1545.5383358891418
     },
     {
       "category": "转盘",
@@ -293,19 +293,19 @@
         "转盘-美东",
         "转盘-商赢-美西"
       ],
-      "placed_orders": 682.0,
-      "paid_orders": 647.0,
-      "paid_units": 827.0,
-      "sales": 27986.939999999944,
-      "freight_loss": -697.9444399999779,
+      "placed_orders": 688.0,
+      "paid_orders": 653.0,
+      "paid_units": 833.0,
+      "sales": 28181.27999999994,
+      "freight_loss": -687.608439999974,
       "advertising_cost": 0.0,
       "aftersales_orders": 32.0,
       "aftersales_units": 52.0,
-      "aftersales_rate": 0.04945904173106646,
-      "aftersales_unit_rate": 0.06287787182587666,
-      "gross_profit": 5771.902664633877,
-      "gross_margin": 0.14098770402913313,
-      "unit_profit": 6.979326075736248,
+      "aftersales_rate": 0.04900459418070444,
+      "aftersales_unit_rate": 0.062424969987995196,
+      "gross_profit": 5820.4041650154995,
+      "gross_margin": 0.1410768009255039,
+      "unit_profit": 6.987279909982592,
       "purchase_qty": 1088.0,
       "remaining_qty": 2.0,
       "inventory_total": 20219.971907689807,
@@ -345,24 +345,24 @@
         "纸巾架-美西",
         "纸巾架-美东"
       ],
-      "placed_orders": 465.0,
-      "paid_orders": 439.0,
-      "paid_units": 536.0,
-      "sales": 12516.139999999981,
-      "freight_loss": 791.0083000000036,
-      "advertising_cost": 335.31000000000006,
+      "placed_orders": 469.0,
+      "paid_orders": 443.0,
+      "paid_units": 540.0,
+      "sales": 12610.819999999982,
+      "freight_loss": 781.1073000000047,
+      "advertising_cost": 345.06000000000006,
       "aftersales_orders": 22.0,
       "aftersales_units": 23.0,
-      "aftersales_rate": 0.05011389521640091,
-      "aftersales_unit_rate": 0.04291044776119403,
-      "gross_profit": 1900.9916849196031,
-      "gross_margin": 0.08904617984688322,
-      "unit_profit": 3.5466262778350806,
+      "aftersales_rate": 0.04966139954853273,
+      "aftersales_unit_rate": 0.04259259259259259,
+      "gross_profit": 1909.9840673005428,
+      "gross_margin": 0.08863886541772431,
+      "unit_profit": 3.5370075320380425,
       "purchase_qty": 920.0,
-      "remaining_qty": 381.0,
-      "inventory_total": 14605.75629926139,
-      "inventory_unit_cost": 15.875822064414553,
-      "projected_remaining_profit": 1228.6811558984512
+      "remaining_qty": 377.0,
+      "inventory_total": 14579.938477101387,
+      "inventory_unit_cost": 15.847759214240638,
+      "projected_remaining_profit": 1228.8596919111778
     },
     {
       "category": "垃圾桶",
@@ -468,14 +468,14 @@
   "daily": [
     {
       "date": "2026-12-28",
-      "orders": 0.0,
-      "paid_orders": 0.0,
-      "units": 0.0,
-      "sales": 0.0,
+      "orders": 2.0,
+      "paid_orders": 2.0,
+      "units": 2.0,
+      "sales": 260.0,
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 0.0
+      "profit": 87.07980495134734
     },
     {
       "date": "2026-12-27",
@@ -486,7 +486,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 44.78106710760622
+      "profit": 44.77940247567366
     },
     {
       "date": "2026-12-26",
@@ -530,7 +530,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 140.46326843042488
+      "profit": 140.45660990269465
     },
     {
       "date": "2026-12-22",
@@ -541,7 +541,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 46.75806710760622
+      "profit": 46.75640247567367
     },
     {
       "date": "2026-12-21",
@@ -552,7 +552,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 48.02806710760623
+      "profit": 48.02640247567368
     },
     {
       "date": "2026-12-20",
@@ -563,7 +563,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 50.37806710760623
+      "profit": 50.37640247567367
     },
     {
       "date": "2026-12-19",
@@ -585,7 +585,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 84.43613421521243
+      "profit": 84.43280495134732
     },
     {
       "date": "2026-12-17",
@@ -596,7 +596,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 52.318067107606225
+      "profit": 52.31640247567367
     },
     {
       "date": "2026-12-16",
@@ -607,7 +607,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 98.42613421521244
+      "profit": 98.42280495134733
     },
     {
       "date": "2026-12-15",
@@ -618,7 +618,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 972.0407447977618
+      "profit": 998.147789503025
     },
     {
       "date": "2026-12-14",
@@ -629,7 +629,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 56.068067107606225
+      "profit": 66.73006504342845
     },
     {
       "date": "2026-12-13",
@@ -660,9 +660,9 @@
       "units": 0.0,
       "sales": 0.0,
       "penalty": 0.0,
-      "aftersales_cost": 214.34193289239377,
+      "aftersales_cost": 214.34359752432633,
       "return_relist_cost": 0.0,
-      "profit": -214.34193289239377
+      "profit": -214.34359752432633
     },
     {
       "date": "2026-12-10",
@@ -673,7 +673,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 49.88806710760623
+      "profit": 49.88640247567368
     },
     {
       "date": "2026-12-09",
@@ -706,7 +706,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 64.21806710760622
+      "profit": 64.21640247567366
     },
     {
       "date": "2026-12-06",
@@ -750,7 +750,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 221.64533553803113
+      "profit": 221.63701237836835
     },
     {
       "date": "2026-12-02",
@@ -772,7 +772,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 114.20613421521244
+      "profit": 114.20280495134733
     },
     {
       "date": "2026-11-30",
@@ -794,7 +794,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 130.4862684304249
+      "profit": 130.47960990269468
     },
     {
       "date": "2026-11-28",
@@ -805,7 +805,7 @@
       "penalty": 0.0,
       "aftersales_cost": 86.2628,
       "return_relist_cost": 0.0,
-      "profit": -45.47473289239379
+      "profit": -45.476397524326345
     },
     {
       "date": "2026-11-27",
@@ -827,7 +827,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 41.078067107606216
+      "profit": 41.07640247567366
     },
     {
       "date": "2026-11-25",
@@ -838,7 +838,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 126.54520132281863
+      "profit": 126.54020742702096
     },
     {
       "date": "2026-11-24",
@@ -871,7 +871,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 117.26420132281868
+      "profit": 117.25920742702101
     },
     {
       "date": "2026-11-21",
@@ -893,7 +893,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 153.47326843042492
+      "profit": 153.4666099026947
     },
     {
       "date": "2026-11-19",
@@ -913,9 +913,9 @@
       "units": 3.0,
       "sales": 390.0,
       "penalty": 0.0,
-      "aftersales_cost": 214.34193289239377,
+      "aftersales_cost": 214.34359752432633,
       "return_relist_cost": 0.0,
-      "profit": 112.4037570554649
+      "profit": 112.39124791488098
     },
     {
       "date": "2026-11-17",
@@ -937,7 +937,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 50.55806710760622
+      "profit": 50.556402475673664
     },
     {
       "date": "2026-11-15",
@@ -948,7 +948,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 94.00613421521248
+      "profit": 94.00280495134737
     },
     {
       "date": "2026-11-14",
@@ -959,7 +959,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 126.35626843042485
+      "profit": 126.34960990269462
     },
     {
       "date": "2026-11-13",
@@ -970,7 +970,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 180.05240264563736
+      "profit": 180.04241485404202
     },
     {
       "date": "2026-11-12",
@@ -981,7 +981,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 128.7142013228186
+      "profit": 128.70920742702094
     },
     {
       "date": "2026-11-11",
@@ -1003,7 +1003,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 47.33820132281869
+      "profit": 47.33320742702102
     },
     {
       "date": "2026-11-09",
@@ -1014,7 +1014,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 98.36613421521244
+      "profit": 98.36280495134733
     },
     {
       "date": "2026-11-08",
@@ -1047,7 +1047,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 134.08626843042487
+      "profit": 134.07960990269464
     },
     {
       "date": "2026-11-05",
@@ -1058,7 +1058,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 120.88613421521242
+      "profit": 120.88280495134731
     },
     {
       "date": "2026-11-04",
@@ -1080,7 +1080,7 @@
       "penalty": 0.0,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
-      "profit": 172.81508126856585
+      "profit": 172.8134166366333
     },
     {
       "date": "2026-11-02",
@@ -5820,29 +5820,29 @@
       },
       {
         "date": "2026-12-14",
-        "orders": 0,
-        "paid_orders": 0,
-        "units": 0,
-        "sales": 0,
+        "orders": 1,
+        "paid_orders": 1,
+        "units": 1.0,
+        "sales": 130.0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 0.0
+        "profit": 66.73006504342845
       },
       {
         "date": "2026-12-15",
-        "orders": 0,
-        "paid_orders": 0,
-        "units": 0,
-        "sales": 0,
+        "orders": 1,
+        "paid_orders": 1,
+        "units": 2.0,
+        "sales": 260.0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 0.0
+        "profit": 86.82413008685695
       },
       {
         "date": "2026-12-16",
@@ -14311,7 +14311,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 61.678067107606225
+        "profit": 61.67640247567367
       },
       {
         "date": "2026-11-04",
@@ -14337,7 +14337,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 120.88613421521242
+        "profit": 120.88280495134731
       },
       {
         "date": "2026-11-06",
@@ -14350,7 +14350,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 134.08626843042487
+        "profit": 134.07960990269464
       },
       {
         "date": "2026-11-07",
@@ -14389,7 +14389,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 98.36613421521244
+        "profit": 98.36280495134733
       },
       {
         "date": "2026-11-10",
@@ -14402,7 +14402,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 47.33820132281869
+        "profit": 47.33320742702102
       },
       {
         "date": "2026-11-11",
@@ -14428,7 +14428,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 128.7142013228186
+        "profit": 128.70920742702094
       },
       {
         "date": "2026-11-13",
@@ -14441,7 +14441,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 180.05240264563736
+        "profit": 180.04241485404202
       },
       {
         "date": "2026-11-14",
@@ -14454,7 +14454,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 126.35626843042485
+        "profit": 126.34960990269462
       },
       {
         "date": "2026-11-15",
@@ -14467,7 +14467,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 94.00613421521248
+        "profit": 94.00280495134737
       },
       {
         "date": "2026-11-16",
@@ -14480,7 +14480,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 50.55806710760622
+        "profit": 50.556402475673664
       },
       {
         "date": "2026-11-17",
@@ -14502,11 +14502,11 @@
         "units": 3.0,
         "sales": 390.0,
         "penalty": 0,
-        "aftersales_cost": 214.34193289239377,
+        "aftersales_cost": 214.34359752432633,
         "return_relist_cost": 0,
-        "compensation_income": 730.0359517641903,
-        "compensation_cogs": 509.9354631391502,
-        "profit": 112.4037570554649
+        "compensation_income": 730.043418206797,
+        "compensation_cogs": 509.94878019461066,
+        "profit": 112.39124791488098
       },
       {
         "date": "2026-11-19",
@@ -14532,7 +14532,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 153.47326843042492
+        "profit": 153.4666099026947
       },
       {
         "date": "2026-11-21",
@@ -14558,7 +14558,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 117.26420132281868
+        "profit": 117.25920742702101
       },
       {
         "date": "2026-11-23",
@@ -14597,7 +14597,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 126.54520132281863
+        "profit": 126.54020742702096
       },
       {
         "date": "2026-11-26",
@@ -14610,7 +14610,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 41.078067107606216
+        "profit": 41.07640247567366
       },
       {
         "date": "2026-11-27",
@@ -14636,7 +14636,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -45.47473289239379
+        "profit": -45.476397524326345
       },
       {
         "date": "2026-11-29",
@@ -14649,7 +14649,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 130.4862684304249
+        "profit": 130.47960990269468
       },
       {
         "date": "2026-11-30",
@@ -14675,7 +14675,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 114.20613421521244
+        "profit": 114.20280495134733
       },
       {
         "date": "2026-12-02",
@@ -14701,7 +14701,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 221.64533553803113
+        "profit": 221.63701237836835
       },
       {
         "date": "2026-12-04",
@@ -14753,7 +14753,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 64.21806710760622
+        "profit": 64.21640247567366
       },
       {
         "date": "2026-12-08",
@@ -14792,7 +14792,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 49.88806710760623
+        "profit": 49.88640247567368
       },
       {
         "date": "2026-12-11",
@@ -14801,11 +14801,11 @@
         "units": 0,
         "sales": 0,
         "penalty": 0,
-        "aftersales_cost": 214.34193289239377,
+        "aftersales_cost": 214.34359752432633,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": -214.34193289239377
+        "profit": -214.34359752432633
       },
       {
         "date": "2026-12-12",
@@ -14835,29 +14835,29 @@
       },
       {
         "date": "2026-12-14",
-        "orders": 1,
-        "paid_orders": 1,
-        "units": 1.0,
-        "sales": 130.0,
+        "orders": 0,
+        "paid_orders": 0,
+        "units": 0,
+        "sales": 0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 56.068067107606225
+        "profit": 0.0
       },
       {
         "date": "2026-12-15",
-        "orders": 6,
-        "paid_orders": 5,
-        "units": 26.0,
-        "sales": 3380.0,
+        "orders": 5,
+        "paid_orders": 4,
+        "units": 24.0,
+        "sales": 3120.0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 972.0407447977618
+        "profit": 911.3236594161681
       },
       {
         "date": "2026-12-16",
@@ -14870,7 +14870,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 98.42613421521244
+        "profit": 98.42280495134733
       },
       {
         "date": "2026-12-17",
@@ -14883,7 +14883,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 52.318067107606225
+        "profit": 52.31640247567367
       },
       {
         "date": "2026-12-18",
@@ -14896,7 +14896,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 84.43613421521243
+        "profit": 84.43280495134732
       },
       {
         "date": "2026-12-19",
@@ -14922,7 +14922,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 50.37806710760623
+        "profit": 50.37640247567367
       },
       {
         "date": "2026-12-21",
@@ -14935,7 +14935,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 48.02806710760623
+        "profit": 48.02640247567368
       },
       {
         "date": "2026-12-22",
@@ -14948,7 +14948,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 46.75806710760622
+        "profit": 46.75640247567367
       },
       {
         "date": "2026-12-23",
@@ -14961,7 +14961,7 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 140.46326843042488
+        "profit": 140.45660990269465
       },
       {
         "date": "2026-12-24",
@@ -15013,73 +15013,116 @@
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 44.78106710760622
+        "profit": 44.77940247567366
       },
       {
         "date": "2026-12-28",
-        "orders": 0,
-        "paid_orders": 0,
-        "units": 0,
-        "sales": 0,
+        "orders": 2,
+        "paid_orders": 2,
+        "units": 2.0,
+        "sales": 260.0,
         "penalty": 0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
-        "profit": 0.0
+        "profit": 87.07980495134734
       }
     ]
   },
   "today_analysis": {
-    "date": "2026-12-27",
-    "orders": 1.0,
-    "units": 1.0,
+    "date": "2026-12-28",
+    "orders": 2.0,
+    "units": 2.0,
     "avg_unit_price": 130.0,
-    "unit_profit": 44.78106710760622,
+    "unit_profit": 43.53990247567367,
     "product_rows": [
       {
         "label": "金盘-商赢-美东",
         "name": "Gold Plate - SYE-007",
-        "paid_orders": 1,
-        "paid_units": 1.0,
-        "sales": 130.0,
-        "freight_loss": -1.5769999999999982,
-        "cogs": 63.74193289239378,
+        "paid_orders": 2,
+        "paid_units": 2.0,
+        "sales": 260.0,
+        "freight_loss": -5.632999999999996,
+        "cogs": 127.48719504865267,
         "consumable_cost": 0.0,
-        "warehouse_order_ops_cost": 6.89,
-        "advertising_cost": 13.01,
+        "warehouse_order_ops_cost": 13.78,
+        "advertising_cost": 26.02,
         "compensation_income": 0.0,
         "compensation_cogs": 0.0,
         "aftersales_cost": 0.0,
         "return_relist_cost": 0,
         "penalty": 0,
-        "profit": 44.78106710760622,
-        "unit_profit": 44.78106710760622
+        "profit": 87.07980495134734,
+        "unit_profit": 43.53990247567367
       }
     ],
-    "paid_orders": 1.0,
-    "paid_units": 1.0,
-    "sales": 130.0,
-    "freight_loss": -1.5769999999999982,
-    "cogs": 63.74193289239378,
+    "paid_orders": 2.0,
+    "paid_units": 2.0,
+    "sales": 260.0,
+    "freight_loss": -5.632999999999996,
+    "cogs": 127.48719504865267,
     "consumable_cost": 0.0,
-    "warehouse_order_ops_cost": 6.89,
-    "advertising_cost": 13.01,
+    "warehouse_order_ops_cost": 13.78,
+    "advertising_cost": 26.02,
     "aftersales_cost": 0.0,
     "return_relist_cost": 0.0,
     "compensation_income": 0.0,
     "compensation_cogs": 0.0,
     "penalty": 0.0,
-    "profit": 44.78106710760622,
+    "profit": 87.07980495134734,
     "drivers": []
   },
   "day_order_analysis": [
+    {
+      "date": "2026-12-28",
+      "orders": 2.0,
+      "units": 2.0,
+      "avg_unit_price": 130.0,
+      "unit_profit": 43.53990247567367,
+      "product_rows": [
+        {
+          "label": "金盘-商赢-美东",
+          "name": "Gold Plate - SYE-007",
+          "paid_orders": 2,
+          "paid_units": 2.0,
+          "sales": 260.0,
+          "freight_loss": -5.632999999999996,
+          "cogs": 127.48719504865267,
+          "consumable_cost": 0.0,
+          "warehouse_order_ops_cost": 13.78,
+          "advertising_cost": 26.02,
+          "compensation_income": 0.0,
+          "compensation_cogs": 0.0,
+          "aftersales_cost": 0.0,
+          "return_relist_cost": 0,
+          "penalty": 0,
+          "profit": 87.07980495134734,
+          "unit_profit": 43.53990247567367
+        }
+      ],
+      "paid_orders": 2.0,
+      "paid_units": 2.0,
+      "sales": 260.0,
+      "freight_loss": -5.632999999999996,
+      "cogs": 127.48719504865267,
+      "consumable_cost": 0.0,
+      "warehouse_order_ops_cost": 13.78,
+      "advertising_cost": 26.02,
+      "aftersales_cost": 0.0,
+      "return_relist_cost": 0.0,
+      "compensation_income": 0.0,
+      "compensation_cogs": 0.0,
+      "penalty": 0.0,
+      "profit": 87.07980495134734,
+      "drivers": []
+    },
     {
       "date": "2026-12-27",
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 44.78106710760622,
+      "unit_profit": 44.77940247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15088,7 +15131,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": -1.5769999999999982,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 13.01,
@@ -15097,15 +15140,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 44.78106710760622,
-          "unit_profit": 44.78106710760622
+          "profit": 44.77940247567366,
+          "unit_profit": 44.77940247567366
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": -1.5769999999999982,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 13.01,
@@ -15114,7 +15157,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 44.78106710760622,
+      "profit": 44.77940247567366,
       "drivers": []
     },
     {
@@ -15122,7 +15165,7 @@
       "orders": 3.0,
       "units": 4.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 35.11581710760622,
+      "unit_profit": 35.11415247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15131,7 +15174,7 @@
           "paid_units": 4.0,
           "sales": 520.0,
           "freight_loss": -37.35,
-          "cogs": 254.9677315695751,
+          "cogs": 254.97439009730533,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 35.138999999999996,
           "advertising_cost": 52.08,
@@ -15140,15 +15183,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 140.46326843042488,
-          "unit_profit": 35.11581710760622
+          "profit": 140.45660990269465,
+          "unit_profit": 35.11415247567366
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 4.0,
       "sales": 520.0,
       "freight_loss": -37.35,
-      "cogs": 254.9677315695751,
+      "cogs": 254.97439009730533,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 35.138999999999996,
       "advertising_cost": 52.08,
@@ -15157,7 +15200,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 140.46326843042488,
+      "profit": 140.45660990269465,
       "drivers": []
     },
     {
@@ -15165,7 +15208,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 46.75806710760622,
+      "unit_profit": 46.75640247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15174,7 +15217,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 0.40000000000000213,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 13.01,
@@ -15183,15 +15226,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 46.75806710760622,
-          "unit_profit": 46.75806710760622
+          "profit": 46.75640247567367,
+          "unit_profit": 46.75640247567367
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 0.40000000000000213,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 13.01,
@@ -15200,7 +15243,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 46.75806710760622,
+      "profit": 46.75640247567367,
       "drivers": []
     },
     {
@@ -15208,7 +15251,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 48.02806710760623,
+      "unit_profit": 48.02640247567368,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15217,7 +15260,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 1.6700000000000017,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 13.01,
@@ -15226,15 +15269,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 48.02806710760623,
-          "unit_profit": 48.02806710760623
+          "profit": 48.02640247567368,
+          "unit_profit": 48.02640247567368
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 1.6700000000000017,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 13.01,
@@ -15243,7 +15286,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 48.02806710760623,
+      "profit": 48.02640247567368,
       "drivers": []
     },
     {
@@ -15251,7 +15294,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 50.37806710760623,
+      "unit_profit": 50.37640247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15260,7 +15303,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 4.02,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 13.01,
@@ -15269,15 +15312,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 50.37806710760623,
-          "unit_profit": 50.37806710760623
+          "profit": 50.37640247567367,
+          "unit_profit": 50.37640247567367
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 4.02,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 13.01,
@@ -15286,7 +15329,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 50.37806710760623,
+      "profit": 50.37640247567367,
       "drivers": []
     },
     {
@@ -15337,7 +15380,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 42.21806710760622,
+      "unit_profit": 42.21640247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15346,7 +15389,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": -12.559999999999995,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 21.74,
@@ -15355,15 +15398,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 84.43613421521243,
-          "unit_profit": 42.21806710760622
+          "profit": 84.43280495134732,
+          "unit_profit": 42.21640247567366
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": -12.559999999999995,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 21.74,
@@ -15372,7 +15415,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 84.43613421521243,
+      "profit": 84.43280495134732,
       "drivers": []
     },
     {
@@ -15380,7 +15423,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 52.318067107606225,
+      "unit_profit": 52.31640247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15389,7 +15432,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 3.780000000000001,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 10.83,
@@ -15398,15 +15441,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 52.318067107606225,
-          "unit_profit": 52.318067107606225
+          "profit": 52.31640247567367,
+          "unit_profit": 52.31640247567367
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 3.780000000000001,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 10.83,
@@ -15415,7 +15458,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 52.318067107606225,
+      "profit": 52.31640247567367,
       "drivers": []
     },
     {
@@ -15423,7 +15466,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 49.21306710760622,
+      "unit_profit": 49.211402475673665,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15432,7 +15475,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": 2.009999999999991,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 22.32,
@@ -15441,15 +15484,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 98.42613421521244,
-          "unit_profit": 49.21306710760622
+          "profit": 98.42280495134733,
+          "unit_profit": 49.211402475673665
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": 2.009999999999991,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 22.32,
@@ -15458,7 +15501,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 98.42613421521244,
+      "profit": 98.42280495134733,
       "drivers": []
     },
     {
@@ -15466,42 +15509,61 @@
       "orders": 5.0,
       "units": 26.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 37.38618249222161,
+      "unit_profit": 38.3902995962702,
       "product_rows": [
         {
-          "label": "金盘-商赢-美东",
-          "name": "Gold Plate - SYE-007",
-          "paid_orders": 5,
-          "paid_units": 26.0,
-          "sales": 3380.0,
-          "freight_loss": -301.47999999999996,
-          "cogs": 1657.2902552022383,
-          "consumable_cost": 0.0,
-          "warehouse_order_ops_cost": 166.04899999999998,
-          "advertising_cost": 283.14,
+          "label": "金盘-美西",
+          "name": "Gold Plate - 62811-A7",
+          "paid_orders": 1,
+          "paid_units": 2.0,
+          "sales": 260.0,
+          "freight_loss": -28.7,
+          "cogs": 119.93986991314306,
+          "consumable_cost": 2.7560000000000002,
+          "warehouse_order_ops_cost": 0.0,
+          "advertising_cost": 21.78,
           "compensation_income": 0.0,
           "compensation_cogs": 0.0,
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 972.0407447977618,
-          "unit_profit": 37.38618249222161
+          "profit": 86.82413008685695,
+          "unit_profit": 43.41206504342848
+        },
+        {
+          "label": "金盘-商赢-美东",
+          "name": "Gold Plate - SYE-007",
+          "paid_orders": 4,
+          "paid_units": 24.0,
+          "sales": 3120.0,
+          "freight_loss": -272.78,
+          "cogs": 1529.846340583832,
+          "consumable_cost": 0.0,
+          "warehouse_order_ops_cost": 144.68999999999997,
+          "advertising_cost": 261.35999999999996,
+          "compensation_income": 0.0,
+          "compensation_cogs": 0.0,
+          "aftersales_cost": 0.0,
+          "return_relist_cost": 0,
+          "penalty": 0,
+          "profit": 911.3236594161681,
+          "unit_profit": 37.97181914234034
         }
       ],
       "paid_orders": 5.0,
       "paid_units": 26.0,
       "sales": 3380.0,
       "freight_loss": -301.47999999999996,
-      "cogs": 1657.2902552022383,
-      "consumable_cost": 0.0,
-      "warehouse_order_ops_cost": 166.04899999999998,
+      "cogs": 1649.786210496975,
+      "consumable_cost": 2.7560000000000002,
+      "warehouse_order_ops_cost": 144.68999999999997,
       "advertising_cost": 283.14,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 972.0407447977618,
+      "profit": 998.147789503025,
       "drivers": []
     },
     {
@@ -15509,42 +15571,42 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 56.068067107606225,
+      "unit_profit": 66.73006504342845,
       "product_rows": [
         {
-          "label": "金盘-商赢-美东",
-          "name": "Gold Plate - SYE-007",
+          "label": "金盘-美西",
+          "name": "Gold Plate - 62811-A7",
           "paid_orders": 1,
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 7.850000000000001,
-          "cogs": 63.74193289239378,
+          "cogs": 59.96993495657153,
           "consumable_cost": 0.0,
-          "warehouse_order_ops_cost": 6.89,
+          "warehouse_order_ops_cost": 0.0,
           "advertising_cost": 11.15,
           "compensation_income": 0.0,
           "compensation_cogs": 0.0,
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 56.068067107606225,
-          "unit_profit": 56.068067107606225
+          "profit": 66.73006504342845,
+          "unit_profit": 66.73006504342845
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 7.850000000000001,
-      "cogs": 63.74193289239378,
+      "cogs": 59.96993495657153,
       "consumable_cost": 0.0,
-      "warehouse_order_ops_cost": 6.89,
+      "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 11.15,
       "aftersales_cost": 0.0,
       "return_relist_cost": 0.0,
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 56.068067107606225,
+      "profit": 66.73006504342845,
       "drivers": []
     },
     {
@@ -15567,10 +15629,10 @@
           "advertising_cost": 0,
           "compensation_income": 0.0,
           "compensation_cogs": 0.0,
-          "aftersales_cost": 214.34193289239377,
+          "aftersales_cost": 214.34359752432633,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -214.34193289239377,
+          "profit": -214.34359752432633,
           "unit_profit": 0.0
         }
       ],
@@ -15582,12 +15644,12 @@
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 0.0,
       "advertising_cost": 0.0,
-      "aftersales_cost": 214.34193289239377,
+      "aftersales_cost": 214.34359752432633,
       "return_relist_cost": 0.0,
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -214.34193289239377,
+      "profit": -214.34359752432633,
       "drivers": []
     },
     {
@@ -15595,7 +15657,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 49.88806710760623,
+      "unit_profit": 49.88640247567368,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15604,7 +15666,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 1.6499999999999986,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 11.13,
@@ -15613,15 +15675,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 49.88806710760623,
-          "unit_profit": 49.88806710760623
+          "profit": 49.88640247567368,
+          "unit_profit": 49.88640247567368
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 1.6499999999999986,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 11.13,
@@ -15630,7 +15692,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 49.88806710760623,
+      "profit": 49.88640247567368,
       "drivers": []
     },
     {
@@ -15638,7 +15700,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 64.21806710760622,
+      "unit_profit": 64.21640247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15647,7 +15709,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 4.850000000000001,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 0.0,
@@ -15656,15 +15718,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 64.21806710760622,
-          "unit_profit": 64.21806710760622
+          "profit": 64.21640247567366,
+          "unit_profit": 64.21640247567366
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 4.850000000000001,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 0.0,
@@ -15673,7 +15735,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 64.21806710760622,
+      "profit": 64.21640247567366,
       "drivers": []
     },
     {
@@ -15681,7 +15743,7 @@
       "orders": 5.0,
       "units": 5.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 44.32906710760623,
+      "unit_profit": 44.32740247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15690,7 +15752,7 @@
           "paid_units": 5.0,
           "sales": 650.0,
           "freight_loss": -19.39500000000001,
-          "cogs": 318.7096644619689,
+          "cogs": 318.71798762163166,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 34.449999999999996,
           "advertising_cost": 55.8,
@@ -15699,15 +15761,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 221.64533553803113,
-          "unit_profit": 44.32906710760623
+          "profit": 221.63701237836835,
+          "unit_profit": 44.32740247567367
         }
       ],
       "paid_orders": 5.0,
       "paid_units": 5.0,
       "sales": 650.0,
       "freight_loss": -19.39500000000001,
-      "cogs": 318.7096644619689,
+      "cogs": 318.71798762163166,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 34.449999999999996,
       "advertising_cost": 55.8,
@@ -15716,7 +15778,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 221.64533553803113,
+      "profit": 221.63701237836835,
       "drivers": []
     },
     {
@@ -15767,7 +15829,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 57.10306710760622,
+      "unit_profit": 57.101402475673666,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15776,7 +15838,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": 6.6100000000000065,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 11.14,
@@ -15785,15 +15847,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 114.20613421521244,
-          "unit_profit": 57.10306710760622
+          "profit": 114.20280495134733,
+          "unit_profit": 57.101402475673666
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": 6.6100000000000065,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 11.14,
@@ -15802,7 +15864,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 114.20613421521244,
+      "profit": 114.20280495134733,
       "drivers": []
     },
     {
@@ -15810,7 +15872,7 @@
       "orders": 2.0,
       "units": 4.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 32.621567107606225,
+      "unit_profit": 32.61990247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15819,7 +15881,7 @@
           "paid_units": 4.0,
           "sales": 520.0,
           "freight_loss": -52.71,
-          "cogs": 254.9677315695751,
+          "cogs": 254.97439009730533,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 37.206,
           "advertising_cost": 44.629999999999995,
@@ -15828,15 +15890,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 130.4862684304249,
-          "unit_profit": 32.621567107606225
+          "profit": 130.47960990269468,
+          "unit_profit": 32.61990247567367
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 4.0,
       "sales": 520.0,
       "freight_loss": -52.71,
-      "cogs": 254.9677315695751,
+      "cogs": 254.97439009730533,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 37.206,
       "advertising_cost": 44.629999999999995,
@@ -15845,7 +15907,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 130.4862684304249,
+      "profit": 130.47960990269468,
       "drivers": []
     },
     {
@@ -15853,7 +15915,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": -45.47473289239379,
+      "unit_profit": -45.476397524326345,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15862,7 +15924,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": -7.43,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 11.15,
@@ -15871,15 +15933,15 @@
           "aftersales_cost": 86.2628,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": -45.47473289239379,
-          "unit_profit": -45.47473289239379
+          "profit": -45.476397524326345,
+          "unit_profit": -45.476397524326345
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": -7.43,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 11.15,
@@ -15888,7 +15950,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": -45.47473289239379,
+      "profit": -45.476397524326345,
       "drivers": []
     },
     {
@@ -15896,7 +15958,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 41.078067107606216,
+      "unit_profit": 41.07640247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15905,7 +15967,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": -7.449999999999999,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 10.84,
@@ -15914,15 +15976,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 41.078067107606216,
-          "unit_profit": 41.078067107606216
+          "profit": 41.07640247567366,
+          "unit_profit": 41.07640247567366
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": -7.449999999999999,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 10.84,
@@ -15931,7 +15993,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 41.078067107606216,
+      "profit": 41.07640247567366,
       "drivers": []
     },
     {
@@ -15939,7 +16001,7 @@
       "orders": 2.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 42.18173377427288,
+      "unit_profit": 42.18006914234032,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15948,7 +16010,7 @@
           "paid_units": 3.0,
           "sales": 390.0,
           "freight_loss": -11.18,
-          "cogs": 191.22579867718133,
+          "cogs": 191.230792572979,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 28.249,
           "advertising_cost": 32.8,
@@ -15957,15 +16019,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 126.54520132281863,
-          "unit_profit": 42.18173377427288
+          "profit": 126.54020742702096,
+          "unit_profit": 42.18006914234032
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -11.18,
-      "cogs": 191.22579867718133,
+      "cogs": 191.230792572979,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 28.249,
       "advertising_cost": 32.8,
@@ -15974,7 +16036,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 126.54520132281863,
+      "profit": 126.54020742702096,
       "drivers": []
     },
     {
@@ -15982,7 +16044,7 @@
       "orders": 3.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 39.08806710760623,
+      "unit_profit": 39.08640247567367,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -15991,7 +16053,7 @@
           "paid_units": 3.0,
           "sales": 390.0,
           "freight_loss": -27.369999999999997,
-          "cogs": 191.22579867718133,
+          "cogs": 191.230792572979,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 20.669999999999998,
           "advertising_cost": 33.47,
@@ -16000,15 +16062,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 117.26420132281868,
-          "unit_profit": 39.08806710760623
+          "profit": 117.25920742702101,
+          "unit_profit": 39.08640247567367
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -27.369999999999997,
-      "cogs": 191.22579867718133,
+      "cogs": 191.230792572979,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 20.669999999999998,
       "advertising_cost": 33.47,
@@ -16017,7 +16079,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 117.26420132281868,
+      "profit": 117.25920742702101,
       "drivers": []
     },
     {
@@ -16068,7 +16130,7 @@
       "orders": 3.0,
       "units": 4.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 38.36831710760623,
+      "unit_profit": 38.366652475673675,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16077,7 +16139,7 @@
           "paid_units": 4.0,
           "sales": 520.0,
           "freight_loss": -31.789999999999992,
-          "cogs": 254.9677315695751,
+          "cogs": 254.97439009730533,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 35.138999999999996,
           "advertising_cost": 44.629999999999995,
@@ -16086,15 +16148,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 153.47326843042492,
-          "unit_profit": 38.36831710760623
+          "profit": 153.4666099026947,
+          "unit_profit": 38.366652475673675
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 4.0,
       "sales": 520.0,
       "freight_loss": -31.789999999999992,
-      "cogs": 254.9677315695751,
+      "cogs": 254.97439009730533,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 35.138999999999996,
       "advertising_cost": 44.629999999999995,
@@ -16103,7 +16165,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 153.47326843042492,
+      "profit": 153.4666099026947,
       "drivers": []
     },
     {
@@ -16111,7 +16173,7 @@
       "orders": 2.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 37.467919018488296,
+      "unit_profit": 37.463749304960324,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16120,33 +16182,33 @@
           "paid_units": 3.0,
           "sales": 390.0,
           "freight_loss": -30.409999999999997,
-          "cogs": 191.22579867718133,
+          "cogs": 191.230792572979,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 28.249,
           "advertising_cost": 33.47,
-          "compensation_income": 730.0359517641903,
-          "compensation_cogs": 509.9354631391502,
-          "aftersales_cost": 214.34193289239377,
+          "compensation_income": 730.043418206797,
+          "compensation_cogs": 509.94878019461066,
+          "aftersales_cost": 214.34359752432633,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 112.4037570554649,
-          "unit_profit": 37.467919018488296
+          "profit": 112.39124791488098,
+          "unit_profit": 37.463749304960324
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -30.409999999999997,
-      "cogs": 191.22579867718133,
+      "cogs": 191.230792572979,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 28.249,
       "advertising_cost": 33.47,
-      "aftersales_cost": 214.34193289239377,
+      "aftersales_cost": 214.34359752432633,
       "return_relist_cost": 0.0,
-      "compensation_income": 730.0359517641903,
-      "compensation_cogs": 509.9354631391502,
+      "compensation_income": 730.043418206797,
+      "compensation_cogs": 509.94878019461066,
       "penalty": 0.0,
-      "profit": 112.4037570554649,
+      "profit": 112.39124791488098,
       "drivers": []
     },
     {
@@ -16154,7 +16216,7 @@
       "orders": 1.0,
       "units": 1.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 50.55806710760622,
+      "unit_profit": 50.556402475673664,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16163,7 +16225,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 2.34,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 11.15,
@@ -16172,15 +16234,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 50.55806710760622,
-          "unit_profit": 50.55806710760622
+          "profit": 50.556402475673664,
+          "unit_profit": 50.556402475673664
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 1.0,
       "sales": 130.0,
       "freight_loss": 2.34,
-      "cogs": 63.74193289239378,
+      "cogs": 63.74359752432633,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 6.89,
       "advertising_cost": 11.15,
@@ -16189,7 +16251,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 50.55806710760622,
+      "profit": 50.556402475673664,
       "drivers": []
     },
     {
@@ -16197,7 +16259,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 47.00306710760624,
+      "unit_profit": 47.001402475673686,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16206,7 +16268,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": -2.4099999999999966,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 22.32,
@@ -16215,15 +16277,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 94.00613421521248,
-          "unit_profit": 47.00306710760624
+          "profit": 94.00280495134737,
+          "unit_profit": 47.001402475673686
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": -2.4099999999999966,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 22.32,
@@ -16232,7 +16294,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 94.00613421521248,
+      "profit": 94.00280495134737,
       "drivers": []
     },
     {
@@ -16240,7 +16302,7 @@
       "orders": 2.0,
       "units": 4.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 31.589067107606212,
+      "unit_profit": 31.587402475673656,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16249,7 +16311,7 @@
           "paid_units": 4.0,
           "sales": 520.0,
           "freight_loss": -68.0,
-          "cogs": 254.9677315695751,
+          "cogs": 254.97439009730533,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 37.206,
           "advertising_cost": 33.47,
@@ -16258,15 +16320,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 126.35626843042485,
-          "unit_profit": 31.589067107606212
+          "profit": 126.34960990269462,
+          "unit_profit": 31.587402475673656
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 4.0,
       "sales": 520.0,
       "freight_loss": -68.0,
-      "cogs": 254.9677315695751,
+      "cogs": 254.97439009730533,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 37.206,
       "advertising_cost": 33.47,
@@ -16275,7 +16337,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 126.35626843042485,
+      "profit": 126.34960990269462,
       "drivers": []
     },
     {
@@ -16283,7 +16345,7 @@
       "orders": 3.0,
       "units": 6.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 30.008733774272894,
+      "unit_profit": 30.007069142340338,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16292,7 +16354,7 @@
           "paid_units": 6.0,
           "sales": 780.0,
           "freight_loss": -88.51,
-          "cogs": 382.45159735436266,
+          "cogs": 382.461585145958,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 50.986000000000004,
           "advertising_cost": 78.0,
@@ -16301,15 +16363,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 180.05240264563736,
-          "unit_profit": 30.008733774272894
+          "profit": 180.04241485404202,
+          "unit_profit": 30.007069142340338
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 6.0,
       "sales": 780.0,
       "freight_loss": -88.51,
-      "cogs": 382.45159735436266,
+      "cogs": 382.461585145958,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 50.986000000000004,
       "advertising_cost": 78.0,
@@ -16318,7 +16380,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 180.05240264563736,
+      "profit": 180.04241485404202,
       "drivers": []
     },
     {
@@ -16326,7 +16388,7 @@
       "orders": 3.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 42.90473377427287,
+      "unit_profit": 42.903069142340314,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16335,7 +16397,7 @@
           "paid_units": 3.0,
           "sales": 390.0,
           "freight_loss": -15.910000000000004,
-          "cogs": 191.22579867718133,
+          "cogs": 191.230792572979,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 20.669999999999998,
           "advertising_cost": 33.480000000000004,
@@ -16344,15 +16406,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 128.7142013228186,
-          "unit_profit": 42.90473377427287
+          "profit": 128.70920742702094,
+          "unit_profit": 42.903069142340314
         }
       ],
       "paid_orders": 3.0,
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -15.910000000000004,
-      "cogs": 191.22579867718133,
+      "cogs": 191.230792572979,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 20.669999999999998,
       "advertising_cost": 33.480000000000004,
@@ -16361,7 +16423,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 128.7142013228186,
+      "profit": 128.70920742702094,
       "drivers": []
     },
     {
@@ -16369,7 +16431,7 @@
       "orders": 1.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 15.779400440939563,
+      "unit_profit": 15.777735809007007,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16378,7 +16440,7 @@
           "paid_units": 3.0,
           "sales": 390.0,
           "freight_loss": -88.42,
-          "cogs": 191.22579867718133,
+          "cogs": 191.230792572979,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 30.316000000000003,
           "advertising_cost": 32.7,
@@ -16387,15 +16449,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 47.33820132281869,
-          "unit_profit": 15.779400440939563
+          "profit": 47.33320742702102,
+          "unit_profit": 15.777735809007007
         }
       ],
       "paid_orders": 1.0,
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -88.42,
-      "cogs": 191.22579867718133,
+      "cogs": 191.230792572979,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 30.316000000000003,
       "advertising_cost": 32.7,
@@ -16404,7 +16466,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 47.33820132281869,
+      "profit": 47.33320742702102,
       "drivers": []
     },
     {
@@ -16412,7 +16474,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 49.18306710760622,
+      "unit_profit": 49.181402475673664,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16421,7 +16483,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": -9.049999999999997,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 11.32,
@@ -16430,15 +16492,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 98.36613421521244,
-          "unit_profit": 49.18306710760622
+          "profit": 98.36280495134733,
+          "unit_profit": 49.181402475673664
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": -9.049999999999997,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 11.32,
@@ -16447,7 +16509,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 98.36613421521244,
+      "profit": 98.36280495134733,
       "drivers": []
     },
     {
@@ -16560,7 +16622,7 @@
       "orders": 2.0,
       "units": 4.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 33.52156710760622,
+      "unit_profit": 33.51990247567366,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16569,7 +16631,7 @@
           "paid_units": 4.0,
           "sales": 520.0,
           "freight_loss": -93.74000000000001,
-          "cogs": 254.9677315695751,
+          "cogs": 254.97439009730533,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 37.206,
           "advertising_cost": 0.0,
@@ -16578,15 +16640,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 134.08626843042487,
-          "unit_profit": 33.52156710760622
+          "profit": 134.07960990269464,
+          "unit_profit": 33.51990247567366
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 4.0,
       "sales": 520.0,
       "freight_loss": -93.74000000000001,
-      "cogs": 254.9677315695751,
+      "cogs": 254.97439009730533,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 37.206,
       "advertising_cost": 0.0,
@@ -16595,7 +16657,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 134.08626843042487,
+      "profit": 134.07960990269464,
       "drivers": []
     },
     {
@@ -16603,7 +16665,7 @@
       "orders": 2.0,
       "units": 2.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 60.44306710760621,
+      "unit_profit": 60.441402475673655,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16612,7 +16674,7 @@
           "paid_units": 2.0,
           "sales": 260.0,
           "freight_loss": 2.1500000000000057,
-          "cogs": 127.48386578478755,
+          "cogs": 127.48719504865267,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 13.78,
           "advertising_cost": 0.0,
@@ -16621,15 +16683,15 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 120.88613421521242,
-          "unit_profit": 60.44306710760621
+          "profit": 120.88280495134731,
+          "unit_profit": 60.441402475673655
         }
       ],
       "paid_orders": 2.0,
       "paid_units": 2.0,
       "sales": 260.0,
       "freight_loss": 2.1500000000000057,
-      "cogs": 127.48386578478755,
+      "cogs": 127.48719504865267,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 13.78,
       "advertising_cost": 0.0,
@@ -16638,7 +16700,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 120.88613421521242,
+      "profit": 120.88280495134731,
       "drivers": []
     },
     {
@@ -16646,7 +16708,7 @@
       "orders": 3.0,
       "units": 3.0,
       "avg_unit_price": 130.0,
-      "unit_profit": 57.60502708952195,
+      "unit_profit": 57.6044722122111,
       "product_rows": [
         {
           "label": "金盘-商赢-美东",
@@ -16655,7 +16717,7 @@
           "paid_units": 1.0,
           "sales": 130.0,
           "freight_loss": 2.3100000000000023,
-          "cogs": 63.74193289239378,
+          "cogs": 63.74359752432633,
           "consumable_cost": 0.0,
           "warehouse_order_ops_cost": 6.89,
           "advertising_cost": 0.0,
@@ -16664,8 +16726,8 @@
           "aftersales_cost": 0.0,
           "return_relist_cost": 0,
           "penalty": 0,
-          "profit": 61.678067107606225,
-          "unit_profit": 61.678067107606225
+          "profit": 61.67640247567367,
+          "unit_profit": 61.67640247567367
         },
         {
           "label": "金盘-商赢-美西",
@@ -16691,7 +16753,7 @@
       "paid_units": 3.0,
       "sales": 390.0,
       "freight_loss": -20.679999999999993,
-      "cogs": 175.83491873143416,
+      "cogs": 175.8365833633667,
       "consumable_cost": 0.0,
       "warehouse_order_ops_cost": 20.669999999999998,
       "advertising_cost": 0.0,
@@ -16700,7 +16762,7 @@
       "compensation_income": 0.0,
       "compensation_cogs": 0.0,
       "penalty": 0.0,
-      "profit": 172.81508126856585,
+      "profit": 172.8134166366333,
       "drivers": []
     },
     {
@@ -19388,19 +19450,19 @@
       "name": "Gold Plate - SYE-007",
       "purchase_qty": 152.0,
       "available_qty": 136.0,
-      "sold_units": 98.0,
+      "sold_units": 97.0,
       "resend_units": 0.0,
-      "sell_through_rate": 0.6447368421052632,
-      "stock_qty": 38.0,
-      "span_days": 55,
-      "avg_daily_all": 1.7818181818181817,
-      "stock_days_all": 21.3265306122449,
+      "sell_through_rate": 0.6381578947368421,
+      "stock_qty": 39.0,
+      "span_days": 56,
+      "avg_daily_all": 1.7321428571428572,
+      "stock_days_all": 22.51546391752577,
       "recent_units": 7.0,
       "avg_daily_7d": 1.0,
-      "stock_days_7d": 38.0,
+      "stock_days_7d": 39.0,
       "recent_3d_units": 1.0,
       "avg_daily_3d": 0.3333333333333333,
-      "stock_days_3d": 114.0,
+      "stock_days_3d": 117.0,
       "daily_change_3d_vs_7d": -0.6666666666666667,
       "next_arrival_date": "2026-07-30",
       "days_to_arrival": 0,
@@ -19409,8 +19471,8 @@
       "stockout_risk_ratio": null,
       "stockout_risk": "安全",
       "target_days": 45,
-      "target_qty": 81,
-      "recommended_qty": 43,
+      "target_qty": 78,
+      "recommended_qty": 39,
       "action": "立即补货",
       "health_bucket": "safe"
     },
@@ -19454,12 +19516,12 @@
       "name": "Gold Plate - 62811-A7",
       "purchase_qty": 56.0,
       "available_qty": 56.0,
-      "sold_units": 56.0,
+      "sold_units": 59.0,
       "resend_units": 0.0,
-      "sell_through_rate": 1.0,
+      "sell_through_rate": 1.0535714285714286,
       "stock_qty": 0.0,
-      "span_days": 54,
-      "avg_daily_all": 1.037037037037037,
+      "span_days": 124,
+      "avg_daily_all": 0.47580645161290325,
       "stock_days_all": 0.0,
       "recent_units": 0,
       "avg_daily_7d": 0.0,
@@ -19475,8 +19537,8 @@
       "stockout_risk_ratio": null,
       "stockout_risk": "安全",
       "target_days": 45,
-      "target_qty": 47,
-      "recommended_qty": 47,
+      "target_qty": 22,
+      "recommended_qty": 22,
       "action": "立即补货",
       "health_bucket": "out"
     }
@@ -19492,19 +19554,19 @@
           "name": "Gold Plate - SYE-007",
           "purchase_qty": 152.0,
           "available_qty": 136.0,
-          "sold_units": 98.0,
+          "sold_units": 97.0,
           "resend_units": 0.0,
-          "sell_through_rate": 0.6447368421052632,
-          "stock_qty": 38.0,
-          "span_days": 55,
-          "avg_daily_all": 1.7818181818181817,
-          "stock_days_all": 21.3265306122449,
+          "sell_through_rate": 0.6381578947368421,
+          "stock_qty": 39.0,
+          "span_days": 56,
+          "avg_daily_all": 1.7321428571428572,
+          "stock_days_all": 22.51546391752577,
           "recent_units": 7.0,
           "avg_daily_7d": 1.0,
-          "stock_days_7d": 38.0,
+          "stock_days_7d": 39.0,
           "recent_3d_units": 1.0,
           "avg_daily_3d": 0.3333333333333333,
-          "stock_days_3d": 114.0,
+          "stock_days_3d": 117.0,
           "daily_change_3d_vs_7d": -0.6666666666666667,
           "next_arrival_date": "2026-07-30",
           "days_to_arrival": 0,
@@ -19513,8 +19575,8 @@
           "stockout_risk_ratio": null,
           "stockout_risk": "安全",
           "target_days": 45,
-          "target_qty": 81,
-          "recommended_qty": 43,
+          "target_qty": 78,
+          "recommended_qty": 39,
           "action": "立即补货",
           "health_bucket": "safe"
         }
@@ -19561,12 +19623,12 @@
           "name": "Rotating Wooden Turntable - SYE-006",
           "purchase_qty": 320.0,
           "available_qty": 304.0,
-          "sold_units": 381.0,
+          "sold_units": 387.0,
           "resend_units": 0.0,
-          "sell_through_rate": 1.190625,
+          "sell_through_rate": 1.209375,
           "stock_qty": 0.0,
-          "span_days": 61,
-          "avg_daily_all": 6.245901639344262,
+          "span_days": 62,
+          "avg_daily_all": 6.241935483870968,
           "stock_days_all": 0.0,
           "recent_units": 66.0,
           "avg_daily_7d": 9.428571428571429,
@@ -19693,12 +19755,12 @@
           "name": "Gold Plate - 62811-A7",
           "purchase_qty": 56.0,
           "available_qty": 56.0,
-          "sold_units": 56.0,
+          "sold_units": 59.0,
           "resend_units": 0.0,
-          "sell_through_rate": 1.0,
+          "sell_through_rate": 1.0535714285714286,
           "stock_qty": 0.0,
-          "span_days": 54,
-          "avg_daily_all": 1.037037037037037,
+          "span_days": 124,
+          "avg_daily_all": 0.47580645161290325,
           "stock_days_all": 0.0,
           "recent_units": 0,
           "avg_daily_7d": 0.0,
@@ -19714,8 +19776,8 @@
           "stockout_risk_ratio": null,
           "stockout_risk": "安全",
           "target_days": 45,
-          "target_qty": 47,
-          "recommended_qty": 47,
+          "target_qty": 22,
+          "recommended_qty": 22,
           "action": "立即补货",
           "health_bucket": "out"
         }
@@ -19860,19 +19922,19 @@
           "name": "Desktop Paper Towel Holder - JS-002",
           "purchase_qty": 320.0,
           "available_qty": 320.0,
-          "sold_units": 175.0,
+          "sold_units": 178.0,
           "resend_units": 0.0,
-          "sell_through_rate": 0.546875,
-          "stock_qty": 145.0,
+          "sell_through_rate": 0.55625,
+          "stock_qty": 142.0,
           "span_days": 129,
-          "avg_daily_all": 1.3565891472868217,
-          "stock_days_all": 106.88571428571429,
+          "avg_daily_all": 1.37984496124031,
+          "stock_days_all": 102.91011235955057,
           "recent_units": 16.0,
           "avg_daily_7d": 2.2857142857142856,
-          "stock_days_7d": 63.4375,
+          "stock_days_7d": 62.125,
           "recent_3d_units": 7.0,
           "avg_daily_3d": 2.3333333333333335,
-          "stock_days_3d": 62.14285714285714,
+          "stock_days_3d": 60.857142857142854,
           "daily_change_3d_vs_7d": 0.02083333333333348,
           "next_arrival_date": "2026-07-30",
           "days_to_arrival": 0,
@@ -19893,19 +19955,19 @@
           "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
           "purchase_qty": 600.0,
           "available_qty": 600.0,
-          "sold_units": 361.0,
+          "sold_units": 362.0,
           "resend_units": 3.0,
-          "sell_through_rate": 0.6016666666666667,
-          "stock_qty": 236.0,
-          "span_days": 231,
-          "avg_daily_all": 1.5627705627705628,
-          "stock_days_all": 151.01385041551245,
+          "sell_through_rate": 0.6033333333333334,
+          "stock_qty": 235.0,
+          "span_days": 232,
+          "avg_daily_all": 1.5603448275862069,
+          "stock_days_all": 150.60773480662985,
           "recent_units": 19.0,
           "avg_daily_7d": 2.7142857142857144,
-          "stock_days_7d": 86.94736842105263,
+          "stock_days_7d": 86.57894736842105,
           "recent_3d_units": 6.0,
           "avg_daily_3d": 2.0,
-          "stock_days_3d": 118.0,
+          "stock_days_3d": 117.5,
           "daily_change_3d_vs_7d": -0.26315789473684215,
           "next_arrival_date": "2026-07-30",
           "days_to_arrival": 0,
@@ -20021,7 +20083,7 @@
       ]
     },
     "total": 16,
-    "average_days": 36.03703703703704,
+    "average_days": 35.842592592592595,
     "safe_ratio": 0.0625,
     "out_count": 6,
     "low_count": 0,
@@ -20068,12 +20130,12 @@
         "name": "Rotating Wooden Turntable - SYE-006",
         "purchase_qty": 320.0,
         "available_qty": 304.0,
-        "sold_units": 381.0,
+        "sold_units": 387.0,
         "resend_units": 0.0,
-        "sell_through_rate": 1.190625,
+        "sell_through_rate": 1.209375,
         "stock_qty": 0.0,
-        "span_days": 61,
-        "avg_daily_all": 6.245901639344262,
+        "span_days": 62,
+        "avg_daily_all": 6.241935483870968,
         "stock_days_all": 0.0,
         "recent_units": 66.0,
         "avg_daily_7d": 9.428571428571429,
@@ -20200,12 +20262,12 @@
         "name": "Gold Plate - 62811-A7",
         "purchase_qty": 56.0,
         "available_qty": 56.0,
-        "sold_units": 56.0,
+        "sold_units": 59.0,
         "resend_units": 0.0,
-        "sell_through_rate": 1.0,
+        "sell_through_rate": 1.0535714285714286,
         "stock_qty": 0.0,
-        "span_days": 54,
-        "avg_daily_all": 1.037037037037037,
+        "span_days": 124,
+        "avg_daily_all": 0.47580645161290325,
         "stock_days_all": 0.0,
         "recent_units": 0,
         "avg_daily_7d": 0.0,
@@ -20221,8 +20283,8 @@
         "stockout_risk_ratio": null,
         "stockout_risk": "安全",
         "target_days": 45,
-        "target_qty": 47,
-        "recommended_qty": 47,
+        "target_qty": 22,
+        "recommended_qty": 22,
         "action": "立即补货",
         "health_bucket": "out"
       },
@@ -20365,19 +20427,19 @@
         "name": "Desktop Paper Towel Holder - JS-002",
         "purchase_qty": 320.0,
         "available_qty": 320.0,
-        "sold_units": 175.0,
+        "sold_units": 178.0,
         "resend_units": 0.0,
-        "sell_through_rate": 0.546875,
-        "stock_qty": 145.0,
+        "sell_through_rate": 0.55625,
+        "stock_qty": 142.0,
         "span_days": 129,
-        "avg_daily_all": 1.3565891472868217,
-        "stock_days_all": 106.88571428571429,
+        "avg_daily_all": 1.37984496124031,
+        "stock_days_all": 102.91011235955057,
         "recent_units": 16.0,
         "avg_daily_7d": 2.2857142857142856,
-        "stock_days_7d": 63.4375,
+        "stock_days_7d": 62.125,
         "recent_3d_units": 7.0,
         "avg_daily_3d": 2.3333333333333335,
-        "stock_days_3d": 62.14285714285714,
+        "stock_days_3d": 60.857142857142854,
         "daily_change_3d_vs_7d": 0.02083333333333348,
         "next_arrival_date": "2026-07-30",
         "days_to_arrival": 0,
@@ -20398,19 +20460,19 @@
         "name": "Paper towel holder, suitable for roll paper, ideal for kitchen and bathroom use, easy to clean, space‑saving, no installation required.",
         "purchase_qty": 600.0,
         "available_qty": 600.0,
-        "sold_units": 361.0,
+        "sold_units": 362.0,
         "resend_units": 3.0,
-        "sell_through_rate": 0.6016666666666667,
-        "stock_qty": 236.0,
-        "span_days": 231,
-        "avg_daily_all": 1.5627705627705628,
-        "stock_days_all": 151.01385041551245,
+        "sell_through_rate": 0.6033333333333334,
+        "stock_qty": 235.0,
+        "span_days": 232,
+        "avg_daily_all": 1.5603448275862069,
+        "stock_days_all": 150.60773480662985,
         "recent_units": 19.0,
         "avg_daily_7d": 2.7142857142857144,
-        "stock_days_7d": 86.94736842105263,
+        "stock_days_7d": 86.57894736842105,
         "recent_3d_units": 6.0,
         "avg_daily_3d": 2.0,
-        "stock_days_3d": 118.0,
+        "stock_days_3d": 117.5,
         "daily_change_3d_vs_7d": -0.26315789473684215,
         "next_arrival_date": "2026-07-30",
         "days_to_arrival": 0,
@@ -20531,12 +20593,12 @@
       "cn_name": "金色盘子",
       "name": "Gold Plate - SYE-007",
       "purchase_qty": 152.0,
-      "sold_units": 98.0,
+      "sold_units": 97.0,
       "resend_units": 0.0,
       "relisted_units": 0,
       "aftersales_loss_units": 2.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 12740.0,
+      "sales": 12610.0,
       "goods_cost": 5863.31914893617,
       "domestic_freight": 485.1063829787234,
       "purchase_cost": 6348.425531914893,
@@ -20549,29 +20611,29 @@
       "warehouse_inbound_fee_unit": 0.0,
       "sku_code": "SYE-007",
       "storage_cost_raw": 0.0,
-      "storage_cost": 9.614914042499995,
-      "daily_storage_cost": 0.480745702125,
+      "storage_cost": 9.867938096250006,
+      "daily_storage_cost": 0.4933969048125,
       "storage_age_days": 62.0,
       "chargeable_days": 32.0,
-      "volume_cbm": 0.10734525,
+      "volume_cbm": 0.11017012500000001,
       "current_rate_usd": 0.65,
       "special_cost": 0.0,
       "special_unit_cost": 0.0,
       "return_cost": 0.0,
       "penalty_cost": 0.0,
       "logistics_cost": 3815.839736665183,
-      "controllable_total": 9688.773799643854,
-      "unit_cost": 63.74193289239378,
-      "sold_unit_cost": 63.74193289239378,
-      "sold_cost_allocated": 6246.70942345459,
-      "cost_to_sales_rate": 0.4903225607107214,
+      "controllable_total": 9689.026823697603,
+      "unit_cost": 63.74359752432633,
+      "sold_unit_cost": 63.74359752432633,
+      "sold_cost_allocated": 6183.128959859654,
+      "cost_to_sales_rate": 0.490335365571741,
       "components": {
         "商品货值": 5863.31914893617,
         "国内运费": 485.1063829787234,
         "头程": 3330.7333536864594,
         "入仓费": 0.0,
         "海外仓操作": 0.0,
-        "仓储": 9.614914042499995,
+        "仓储": 9.867938096250006,
         "特殊成本": 0.0
       },
       "unit_components": {
@@ -20580,7 +20642,7 @@
         "头程": 21.91271943214776,
         "入仓费": 0.0,
         "海外仓操作": 0.0,
-        "仓储": 0.06325601343749997,
+        "仓储": 0.06492064537006582,
         "特殊成本": 0.0,
         "罚金/退货": 0.0
       }
@@ -20649,12 +20711,12 @@
       "cn_name": "金色盘子",
       "name": "Gold Plate - 62811-A7",
       "purchase_qty": 56.0,
-      "sold_units": 56.0,
+      "sold_units": 59.0,
       "resend_units": 0.0,
       "relisted_units": 6.0,
       "aftersales_loss_units": 0.0,
       "aftersales_unpaid_loss_units": 0.0,
-      "sales": 6798.97,
+      "sales": 7188.97,
       "goods_cost": 2184.0,
       "domestic_freight": 168.0,
       "purchase_cost": 2352.0,
@@ -20681,8 +20743,8 @@
       "controllable_total": 3358.3163575680055,
       "unit_cost": 59.96993495657153,
       "sold_unit_cost": 59.96993495657153,
-      "sold_cost_allocated": 3358.3163575680055,
-      "cost_to_sales_rate": 0.4939448707036515,
+      "sold_cost_allocated": 3538.22616243772,
+      "cost_to_sales_rate": 0.4921742839986424,
       "components": {
         "商品货值": 2184.0,
         "国内运费": 168.0,
