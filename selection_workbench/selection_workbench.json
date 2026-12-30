@@ -127,6 +127,28 @@
           "variant": "",
           "status": "",
           "notes": ""
+        },
+        {
+          "id": "obs-1795902357312",
+          "link_id": "link-1795663158644-2",
+          "observed_on": "2026-11-28",
+          "sold": 619,
+          "reviews": "",
+          "price": "66.3",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796107308474",
+          "link_id": "link-1795663158644-2",
+          "observed_on": "2026-11-28",
+          "sold": 619,
+          "reviews": "",
+          "price": "66.3",
+          "variant": "",
+          "status": "",
+          "notes": ""
         }
       ]
     },
@@ -206,6 +228,17 @@
           "id": "obs-1795663090067",
           "link_id": "link-1795455762774-3",
           "observed_on": "2026-11-25",
+          "sold": 104,
+          "reviews": "",
+          "price": "812",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797705720633",
+          "link_id": "link-1795455762774-3",
+          "observed_on": "2026-12-19",
           "sold": 104,
           "reviews": "",
           "price": "812",
@@ -352,6 +385,83 @@
           "variant": "",
           "status": "",
           "notes": ""
+        },
+        {
+          "id": "obs-1795902465094",
+          "link_id": "link-1795295085724-2",
+          "observed_on": "2026-11-28",
+          "sold": 439,
+          "reviews": "",
+          "price": "110",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1795903587952",
+          "link_id": "link-1795542829879-3",
+          "observed_on": "2026-11-28",
+          "sold": 115,
+          "reviews": "",
+          "price": "113",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796010149684",
+          "link_id": "link-1795295085724-2",
+          "observed_on": "2026-11-29",
+          "sold": 446,
+          "reviews": "",
+          "price": "110",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796063353143",
+          "link_id": "link-1795542829879-3",
+          "observed_on": "2026-11-30",
+          "sold": 116,
+          "reviews": "",
+          "price": "110",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796320002660",
+          "link_id": "link-1795542829879-3",
+          "observed_on": "2026-12-03",
+          "sold": 118,
+          "reviews": "",
+          "price": "110",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797353451914",
+          "link_id": "link-1795542829879-3",
+          "observed_on": "2026-12-15",
+          "sold": 119,
+          "reviews": "",
+          "price": "113",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797353522755",
+          "link_id": "link-1795295085724-2",
+          "observed_on": "2026-12-15",
+          "sold": 493,
+          "reviews": "",
+          "price": "110",
+          "variant": "",
+          "status": "",
+          "notes": ""
         }
       ]
     },
@@ -484,6 +594,13 @@
           "url": "https://www.temu.com/heavy-duty--toilet-footstool-wood-grain-bathroom-squat-aid-stool-metal-frame-500-lb-capacity-toilet-footstool-non-slip-toilet-step-stool--and-clean-household-bathroom-supplies-g-606623007355260.html?_oak_mp_inf=EPzi9uaG94kBGhVwMzB0eTFlcmhpcG0wNGdueWloamEglNya9aA0&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F27946aab-6254-4cf7-8b30-a23dfe7420de.jpg&spec_gallery_id=238312249718&refer_page_sn=10040&freesia_scene=14&_oak_freesia_scene=14&_oak_rec_ext_1=ODk4&refer_page_el_sn=201265&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=mall&refer_page_id=10040_1795542134892_hb845kxtq9",
           "label": "",
           "link_type": "半托"
+        },
+        {
+          "id": "link-1796634206867-2",
+          "platform": "Temu",
+          "url": "https://www.temu.com/heavy-duty-550-lbs-weight-capacity-bathroom-toilet---inch-non-slip-wooden-potty-stool--for--hotels-or-spas-modern-bathroom-g-607013748755232.html?_oak_name_id=8926485567554584225&_oak_mp_inf=EKCW%2Bba2gooBGhZnb29kc194eW5wb2NfcmVjb21tZW5kIJ3M7%2F2kNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fc179c6cf-06c8-43e7-892e-57b215f0e870.jpg&spec_gallery_id=232942949585&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=ODk4&_oak_gallery_order=1577647147&refer_page_el_sn=200444&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1796633972501_lnv7s86j28",
+          "label": "",
+          "link_type": "半托"
         }
       ],
       "competitor_observations": [
@@ -494,6 +611,28 @@
           "sold": 131,
           "reviews": "",
           "price": "",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1795902251377",
+          "link_id": "link-1795542702284-1",
+          "observed_on": "2026-11-28",
+          "sold": 225,
+          "reviews": "",
+          "price": "60",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796634232172",
+          "link_id": "link-1796634206867-2",
+          "observed_on": "2026-12-07",
+          "sold": 791,
+          "reviews": "",
+          "price": "60",
           "variant": "",
           "status": "",
           "notes": ""
@@ -593,6 +732,13 @@
           "url": "https://www.temu.com/41--cm--wall-mounted-towel-rack-and-paper-towel-holder-compact-hanging-storage-organizer-for-bathroom-kitchen-laundry-room-and-apartment-multi-functional-shelf-for-towels-paper-rolls-and-daily-items-towel-racks-g-607206451821130.html?_oak_mp_inf=EMr09qaEiIoBGhZnb29kc19mZ252bTJfcmVjb21tZW5kIJSjn%2FagNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fcd57a81c-8ec5-44e4-ba84-b0bd6b754424.jpg&spec_gallery_id=236993555711&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTYxMw&_oak_gallery_order=855235488&refer_page_el_sn=200444&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1795542802792_c8tjtyvibz",
           "label": "",
           "link_type": ""
+        },
+        {
+          "id": "link-1796010091156-2",
+          "platform": "Temu",
+          "url": "https://www.temu.com/mall.html?_bg_fs=1&mall_id=634418232171610&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1796010073356_z0dhhfi7xn&refer_page_sn=10032",
+          "label": "",
+          "link_type": "半托"
         }
       ],
       "competitor_observations": [
@@ -603,6 +749,39 @@
           "sold": 322,
           "reviews": "",
           "price": "97",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1795902144181",
+          "link_id": "link-1795544827094-1",
+          "observed_on": "2026-11-28",
+          "sold": 345,
+          "reviews": "",
+          "price": "107.5",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796010124932",
+          "link_id": "link-1796010091156-2",
+          "observed_on": "2026-11-29",
+          "sold": 98,
+          "reviews": "",
+          "price": "46.8",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796634261980",
+          "link_id": "link-1796010091156-2",
+          "observed_on": "2026-12-07",
+          "sold": 362,
+          "reviews": "",
+          "price": "46.8",
           "variant": "",
           "status": "",
           "notes": ""
@@ -653,6 +832,548 @@
           "reviews": "",
           "price": "133",
           "variant": "12pcs",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1795902554686",
+          "link_id": "link-1795662822427-1",
+          "observed_on": "2026-11-28",
+          "sold": 538,
+          "reviews": "",
+          "price": "133",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261128-001",
+      "candidate_id": "SP-E-20261128-001",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "金色托盘",
+      "english_title": "6pcs Gold Round Stainless Steel Tray 10 Inch Mirror Polished Serving Tray Coffee Table Decor Jewelry Organizer Candle Holder Home Decor",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "32",
+      "domestic_freight": "13",
+      "length_cm": "26",
+      "width_cm": "26",
+      "height_cm": "10",
+      "weight_kg": "2.4",
+      "head_rate": "8.7",
+      "warehouse_id": "",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "140",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797533861472-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/6-3pcs-jewelry-tray-in--stainless-steel-golden-round-serving-tray-makeup-organizer-for-jewelry-perfume-candle-wedding-decorative-plate-tableware-kitchen-party-plates-g-606384972238583.html?_oak_name_id=610219396490938113&_oak_mp_inf=EPed%2BIaQ8IkBGiA4NjhkMDc2YmJhY2E0NDdhYjEyZDRjYzkwZjI1NjQ2MCDqkeqqqDQ%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F27940805-f298-4885-9ebc-7b0dfc6ad564.jpg&spec_gallery_id=606384972238583&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=MjgwMg&_oak_gallery_order=1564901643%2C1566277692%2C1022789331%2C286854696%2C568447242&search_key=Gold%20Tray&refer_page_el_sn=200049&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=search_result&refer_page_id=10009_1797533635272_h68d1z3wgs",
+          "label": "6pcs",
+          "link_type": "半托"
+        },
+        {
+          "id": "link-1797534741858-2",
+          "platform": "Temu",
+          "url": "https://www.temu.com/6pcs-12-inch-golden-round-serving-tray-stainless-steel-round-plates-wedding-decorative-plate-tableware-kitchen-party-plates--brand-g-605906754454921.html?_oak_name_id=8748531888032078907&_oak_mp_inf=EImL98aa4okBGiA4NjhkMDc2YmJhY2E0NDdhYjEyZDRjYzkwZjI1NjQ2MCDrkeqqqDQ%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2F26d28ff1d6664a6695b29ae4161260a8-goods.jpeg&spec_gallery_id=768380&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=NDA4Mg&_oak_gallery_order=508919171%2C1435509797%2C558377505%2C1303886590%2C1250209875&search_key=Gold%20Tray&refer_page_el_sn=200049&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=search_result&refer_page_id=10009_1797533635272_h68d1z3wgs",
+          "label": "6pcs二号",
+          "link_type": "半托"
+        },
+        {
+          "id": "link-1797703894674-3",
+          "platform": "Temu",
+          "url": "https://www.temu.com/6pcs-12-inch-golden-round-serving-tray-stainless-steel-round-plates-wedding-decorative-plate-tableware-plate-kitchen-party-plates-new-g-605843185617580.html?_oak_mp_inf=EKyV%2Bd6t4IkBGhZnb29kc19tcnVva3lfcmVjb21tZW5kII7H%2BfuoNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2F171fc2d90f8d4b7eb560f3625640593d-goods.jpeg&spec_gallery_id=229752403220&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NDA4Mg&_oak_gallery_order=1598703601%2C508919171%2C1250209875%2C1303886590%2C558377505&refer_page_el_sn=200444&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1797703753992_8ufipgdwm3",
+          "label": "6pcs三号",
+          "link_type": ""
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1797533984425",
+          "link_id": "link-1797533861472-1",
+          "observed_on": "2026-12-17",
+          "sold": 201,
+          "reviews": "",
+          "price": "187",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797534873774",
+          "link_id": "link-1797534741858-2",
+          "observed_on": "2026-12-17",
+          "sold": 95,
+          "reviews": "",
+          "price": "180",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797703768188",
+          "link_id": "link-1797534741858-2",
+          "observed_on": "2026-12-19",
+          "sold": 95,
+          "reviews": "",
+          "price": "273",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797703831594",
+          "link_id": "link-1797533861472-1",
+          "observed_on": "2026-12-19",
+          "sold": 201,
+          "reviews": "",
+          "price": "189",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797703984650",
+          "link_id": "link-1797703894674-3",
+          "observed_on": "2026-12-19",
+          "sold": 69,
+          "reviews": "",
+          "price": "232",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261129-001",
+      "candidate_id": "SP-E-20261129-001",
+      "image_data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAC0ALQDASIAAhEBAxEB/8QAHAAAAgMBAQEBAAAAAAAAAAAABQYAAwQCBwEI/8QAQBAAAgEDAwEGBAMGBQEJAQAAAQIDAAQRBRIhMQYTQVFhcRQigZEyobEjQmLB0fAHJDNS4RUWJTVDRGNyc5Lx/8QAGgEAAwEBAQEAAAAAAAAAAAAAAQIDAAQFBv/EACkRAAICAgIBBAICAgMAAAAAAAABAhEDIRIxQQQTIlFhcTKxgZGhwfD/2gAMAwEAAhEDEQA/AG/dXzNcA5roGvNO2iSH9k3tQvOIJKJv/pt7ULP+jJQMC0C3XabTrdwSqJJLkfutlUH5O/2r2m8XukSIHOxQufYV5R2DtRqPbySbqiOkeCMgiMFz+bkfSvVb+TLMc1KG3J/4HfSQInypJHTNYDl5OnArdJLhjwCPEHkGsxCgblJI9acBU7lEODgnjPlVDOFTC9T4/wDNfZ8u2xSMjk1W+EIAy2Bg80xiDG7Ar5ISqbfInPvXzJJGeg8Kpkl3OVABxx9aNi0fd/PrXZfJC5wKpRdrb/3h+Vdswxkfiz9KDYyR3vOCo8TTDpjKxDKMHHNLkY5A9eQKO6cwTb0A8/Ko3sdrQcuNajhie1gEU12EyI3kCg+lCtM7S3GqX89je2YtLiFdwXJOefUV5R2vlk1LU7wXEsyOrfse7XAIDeJ8+K3aA2sRwQ29vKFnmTADuVDgHxwfXxrifqsvu0+iqwxUb8nqM0UO5y84XB+f+Hihc/8A0iF13TySO/OAccc/boaU9Mv9Tvbu/jvCFEMYZynOXxnIznnFZhqE0umd+Dsj4UqnGR4E49POuyE+auibjxGp7jSY1WUQSyRPnDFuBg4zjrWaW8sGx3drG7HnIZsY96XJLkNA2WbLc8cAefpVts6dyJJFbakhAYE5APX8xTJgCsk9nI2Rp6PjjO5hj86lBpu/V/8ALrlDz+EHn7VKawBIV3XFfc09iH1j8h9qD3U62tjczv8AhjUsfWizH5D7Up9oLgzSW+lxAs87iR1H+wHgfVsD7+VLOSSsyV6Hj/CLTmi0m61OQ/O37LI4BZjvfj32/c01XspLGu9J05dC7MWenD8aJuk9XPJ/M0pfG39t2qu7eV3msZVMqsw4iIHTPl6e1RcvbSi/P9sa7dhG5lxyWC+GSayXeoLpdujXKn9vcJCvPIznn2oRba3a6zpsz3yLDbyytEm4kBlzgHPn61QbmCymttJ1b/NxyyD4WcnOR08OhHT61OeSSa4gb+g6l5BLuUSANjPuPMfY1WjCVsphx/CepoTdXq28hku4SwgBcd3nBiweTjjgdR08qh1C4iv1mt076G4iBiVQSA3XJxnggiqrI/ILCfxMU0CSQuGEih19QfGuY42A+VS3sM0H0lLiK6uDc2D2zyEEMJBImMYCjAGAKIahdi30S9TcVeUIqY896/yo+4+N0NFWaHDIcMCpPga5J5rBBp8JtYzLGBMFwzg4bPnkc1swQgwc4HUnJpouTWw6XR2kmw58c1rS9dU2A4HUmhTSlD1rJNfkpKA+AFz7mpy0URfqTWlzdlgBkHB9aJWVtbT3djKqsr23TacZ8cH7UlSXo39cUf7P3rPfW6MQytuyD4/KaiPQQVku4dSAUK3eAktz+mPp6YrBbgPpkyFmGAM5AB9/tW7TLeYy6pCxwQyICB0AB5OfHwrPfYL3Q/B+z6rzswAPzFVxLQkwF3YjBXcT02nOetG5IwmjlV4Od3uaAGcGSFVIww+ZTx9vKjhYmwwWXJUD+/tTrsD6BcHxDxlgwIJ/e5qVzJIhYEuBx44H61KIowHivmayi8Q9eKsWdGHBFNYiR1czx21rLNMwSONSzMfAVk/w00N9c7STa5eRkRQESkN4Hnu4/oMsfUnzFD75Z+0GqxaRZqZIw4EmP35OoT2HBP09a9d0/ToOzmhQabAQSvzSOB+Nz1NTb5y/C/saqX5ZL+fe55NJmpWt/HqYvBfXdzBuO61jjUgL7cZx9T6Ufu5/2h+bknFDnZpXKhzjoalKVsbjoAQXMFtbyafepa90xxHhyxC/iJII+XBwPr6Up6z/AJS7tZbOSPUbSOQOse4ySAAjA8scHjy8aJ9pLVtIs7hLe2W3FwTiaRwTyCGHoSDjGTSXq+vX9tcwywp8LIYygETblEYGM++Op96kk5V9kZOgxo+v3l9dS2dxI0ts37RlUf7mAZCxIxwTx0z9KOdmXhvLAx6bqki3EbYCvtK8DbnaOdpx44PjgV57pWo3NnYNc29urSyyEqYwGC7hzwDwQOnHjXqugz2+oWkV7HYNZzY/8yMKT6gjgirpcTQ2FJCwtkLgK5UZAOQD44PjS52svTadnZHUkTtIoQkZwQVNNmlXllPrqW91ErRBSQpzge9X9oG0a8f4KTSoJYI8MrbjzkelaVTWmXWn0LemXEs3xneyiTZOUU4AwuAcfma22t9bXN/JavaFBnCsJCMYxnOQfPyrVCLdbPuobeONFBwBzj60v2E91Prs6yLko8acDwMYJ/QUHJxSimGrtjNJo9u0e+RZlQnAYSAj9KVu0NrFp1wqW8pYMm4ljyOaZC5JljLkbWOBSl2nc/HMCeigD7UU+SsnFvlTF+WZt/Tk9KYOzczf9YQoeI1J/lSwrssjDOdwwT+dFuzcxXUpPECJj+YoSRZMeNIlMx1BosKWZBhh0OMcnx/v2rJIgKTbJA4EeNyqRk4HnXfZViTfqzDYzqeeccHpV1/F3Et4oJCYJVcjPPPnxyfyp8IuQUmJN4sTgHHio6UejXEWOT8o58KB8G83HCknA2k0fh+WADwxTR7M+gPLBEshHdStjxFStZYISP1qU4heO4bquKzXaLtMVvIVc/ib/YD/ADPgPr0Fb/hxFEZJj3a9BxyfHgeJ5H3+7j2X7KLZKmp6lFsf8cNu/JT+J/Nunt6dAknyfGPf9CpVtnzsV2Wi7O6ct/cxlLuVcRxt1iQ88/xHqff3rZf3uS2G5rXqN+Wyc49KXLm4RmyeSOanNpLjHoeKt2z5vDSgyE4PQZHJ/pVE1xtdtg2gk8Z6V2k4x+FcdazXciIwbACnrjwqT0UOJLOz1WSOK/to7hQeN4ztHjSV297EpbW8N9aXfcxSo2Y3UYC5wQCOgwPWn6xiMpkk2khF5I9fWlvt80Z0fE8U0sSKqEiTjkHw98UsnStCuKvYN7HaCLACWOR5lcbVDADBHlgZ++aZY0YEY3Nk4AHJNTSFguLGM24eBG54fJHpRbs8tvpbXcsUCh14z1rY1N1bC+KWkKV7ZXkfbuyHw0gjEKkkxn5SWQ/pmmDXII7fVZ1hVVQkMAvTkZP5k0Wk1z4yQM8SgjgHHNYtXmFxHGSo3KcA+OKvLAoRckxY5HJpNAiSSWK1Vo22tuA+h4rRpRjmuHaUf6qgEAY5UAA/aqriNms0AKAsQ43sFyAeSM9fpXNkscas73MYyPw4bP6VxPI60W4qz6z7b+QA8E8UMvNKXUo9UunmMZtVJQBc7iBuOfoPzrZcHfdrKvKs2MDr9utXRaksCTWbRJiSZmYsPxIUI59OAPrVcOVRS5EuLvR5s4xliRz0ot2V2yyXrMgO2MdfehWoxS293LDLG0UiMQUcEEfQ0R7Kgi2vpAR82I8EdetdUv42FdjP2XuG+Jvo1baQVJO3p18aK6gWa3ly6tKwGXHH0x4UtdlZdmrX2ZMMQORyAPWmG5UiwlUx7Djcf1yMfSthBkFdl23aruJ96OW7bo6CSEpcFiOvj1opZyfIKZdmfRxLgSnNSvlwCZiRzUphaPUdI7NQ6Y4vdRdLm96rx8kXjwPPPjV9/fs5OCcVXcXhccmhVxOTnPjSNpLjHoVK3bKLqcsCCaDu53eea1XLls81iVGD5BI9ajIqi7c23I5xVGe8LGZxHbjmRiMgDz/T711321/mi3jjkHkciuRZ2GoExPeTFX5aGRgq56jwwcetc08qT4+Sqj5NFj8QHliDq0Yb9nsyMjzOaE9s1EmjpGTnE8YYDnjn8+K1zaXLYyrPDFi5i4RhyceI58wSPrWPUe1cd9AtnqWkSqsbbsA/KW2kZ8/Gmhj+FdCTds1djIJJrGGMAhIyV5U+Zopp8iuupIEdO7bb83j1ot2Y1u1nsS9pp8ls7DAQ8nIXHtS7bagbSDUHmhZixJcAgMDz4VdJY4p2TTbdUR0e3tPiWwqMcJu6ufQeNcSS3Ri5YRJnwGW+/h9KHW92nfb3YySEdFTAAq27N5fIsVvHLAQerADd6c0XGWSNv/Rlp0S6gje1BySxcbmJ5NQFELGJyCvhjjFU29vPayN8XMiqgw26QZH0863S6xpirhZWk384ReRxxngetcThG9styfg7ewtpZ0YMWDjPDdaHXFzLa3CqJW+Q4VTyQAD/AF6V9W502e7KpGqkjiRiAc+1ZLrWrCJpFKR5C/LIibsk+nHpTuKa+H/Al/YF1rSrvUbmS5ghZl43FF3Y45JA5/KuezsTW+m3kTle83bgoYEgdOR1HPnirLbtExuYVWbuZtwUyINoI9RnxrULm91CGU37TK9tOCF7wlSQCAceWGqqnKuLQ3FXaPnZtUXVL7axHyAE4zTLBH3di/zE5TcOc4yOMmljQGHxt477c4X5sdKaEZzYSHP7vA8QBx+WMfSunD2TyCtc/NeYGTtwPQ0TtVIjobK3+ZJKbQOBRC3kyoo+TeC8jmpXzNSqkx7llZlyvJHUYrFJvnbHifKmN9CDkHIOeoFc/A6fZOTcXaKQfw7gP+al7cg8kK4sZWb8J+lRLCSQlRwc4pjm1jQbU5SRHb+EFqGTdtrKAMILRzt5OSFH5UHiXlhU34RkudNNnbma4RlXoOMZPgKvtuyi/DIJkXL/ADMWOSCfXrSxqfa6719UjSNYgk26PacggDPOeDzjHsayT6zq7BxLqNw+fxDvCAPoOK5lGEpNyVropcktDhPpD6cg7nU4lC8iG4Py+wJ5FKvaDV7aDTZ5PhWnnQj5YMOM5xkffP0pZluZrufZ3vjycZ4r46yhggdiDz14Fb2Yxfwdfjwbk2tjzZ9oWito4rePdIFwQWC+ZzgVhOsSy3E7CBZEdj8hXgfYjmh1npsqWKsrBpJVLdQNq5wPqfCtqqsShDgbeBiliubqT6D1tIp+Kmj7yNVWMH5iSB+R6iqHnubkoHkkYLwobJx7fY1ZfqWtpAhALqVJNZb1xI2nFTho7cow9S5OfyNGWNc1Grv7sylps77uLaScyZP72CKw3TgXksKjIdAQvgCCDWxljiZ5jneygEkk8Dp+tD2HeXxbIG5TkiuuOKKVUiLk2zVAQ6LLnOBS7dOQpGeKOxzItoCOnQYpeujkHw4poPlBMD02gfKfmHPjTfYakb/s+H3bZFyrknrjpSVO2BTDoTBezxcnGJGGfTipeoVRU/ofE90bezlxm9vmHBXbj19ab7Zu80xzxtZd3tnmkzs2z/H3sbKG3qrZJwKdI2b4B8ZRsEknnPmafF2GYrzIWujkjB56YNa4QVxzwaqndviQxwQeTgYFaYVzCxOMHgHB4oeQ+C0bSPmcA+9Sumixj9mZCRndux/I1KqTDEuqandptmupmB8C+OfYVikgdiHZzuH9+NFJ9NntYjJMYUUf+8ufbGetYnJPykULAjMy+BBIz51RdR4tZSMZ21s2+dUXqZs5cf7aWXQyMGmxKlokgHz8jP2/rWfUJcRbectnpWm2O3TRjxJyfotDbtiW3eAwK4sT0/2y0kU2hVHIx1q+xha+1WG1TAaaRY1z5k4FY4f9Q0S0dmtr+S5IK91DIVbHIYqVUj13EH6VSUq2wJBC/wBYWF72a3YhC8UduOfwCQKD74INWWupXEtth7h5lI6SfMPseKG3cTxdmp+/iUOk8bKSfm4kX8qstlc2IaFUwOML+mBXNhpy2h5KkXXNhdtaRCGGaYLIhYlc5GeSfT8qDWqXd3qs6IGkPxAmY4H7wJxn+VemXGtXFhbM4jik2gAbx08PDFK0l3DJctILaGKRzuLIgXmrNpzUkxUtUwHfyOrCAgqzHoRXxsCbA6JGaI6pfzLcRuSpLKeWUHoR50ImuGmRxnrxlVAJ8+fGun3dN10R4Uzu0wNLLMuDyQDQa6xtLYwaKiBvhWaRidqkihF1krx9qrCPGKQrdtsD3TE54xTHoPydmAWG5e/Iz6kcUuzpv5NM+lWWdLsUjJ/aSFmBPGef6UvqK9t2HF/I2aNbyJrdyIl6xjHoc9KbraKT4Ni+FJG4AnPB5/v+dJ3Z+OVdZuDJO8nyAgNzk5p4shEqqpkbey4Py4xxwKGJbHm9AK5t1YqrNswuBjx9/WrbPT0ePiZmbqFAAx9xX28kKzZVO8QHOP6VZbQXUsJaG07pMZLSAc+gGKzXyD4L5IraEhHncMB0H/8AalfFvoQMT2qySDgscDPHkalWTiSpihokoZ2vJXeaLfwwJ/ZsuDjkYP3zTxOhIBpG0a2W1laB5jJY3E++WNyS69enmOnt48c0/wAghkhSS2neaFhnJTH2OTkV5+CSTdl5q6MpxgDxqqWMPEwY9R4VpKADjpWaViVIUZyOvhXTJ6JoECTurOWLpzn3PT+lDbhSIec5Nbb2MwOzk7iwzjwzVEtxBdWqSRtnd1XHKnxB+tcEbjJr72dFWrBaOyPxwabI5Y59JWMJGG2jaw4OOOopWcIM4PWmfTZF/wCz0M3dqzhgpOPDkUM8mo6NBKxkvtNsJNJENpcW4UoCJFXJDdTkHqKEG3tb62ZrWO2hEWHBUEF/fHXNF1t4BZptTK7QVBpa0yNbO3NvFwsShPsMUuXLKCT+zQimdyTj/OxCIQhFjKoDkYOefvmhj3CiXrV0s5NxqoY/gEQH/wCSf50O0O9/71l3IjgL0YZHWjjk5bYzVaR91DvbsyqoLd0qEAeRIBP2rq1a2tZu5vIigdSIpJDiPJOM588jx9aYJzY3f/pWjbHzFZMZ9Paq2EfwjwCJTGR0b5gPvXQoya7Jtq+gTLCz2+InRi6NtI6Njgkfcfel/UI3tWeKYbJkxlSORkZBpy0OJUWGPAYQKSuQDwetZ+19nCumSXaxgzTyqC2OmAeg8OlXxLJpslNx6R59yzgY4pk0y+kTT55XiDQ2cZYYOCSx2gfmaAFfn6eNE9VlGn9mre0AAmum75xxkKOF9R4mq5lyqH2JB8bZZ2f1Zp9ckRIhHvjPOc9OlehWF7b2qjv5I1Kghjn7nJrx7SbhbHU4rmZW7tTk46kfWmiXWtGeFpDdvuPRRGSfama4v4oyaa2xs1PtZo2mr+yiN0/TKjJb1z4HgUpP/iFql/qKW8EaQRDO0nls/pQ24v7G4XKd+uDxuUf1rNaxwm8jcO34vLrStTYbih3S1utQjW4a9ljLDkBM/oKla9N1L4ayWNU3Dr4VKdRf0DkvsVdPDPDCBw+Adw65pz7Mdo7js9N3d3Gstm8ZKqw+VvEEHw9aWdFh3IMDmM/o2KYbe3N32XsSFzJ8PGy++0V4+FcpP7R1zql+Tu/7TWtxqzCX4RA5wFtVfg+RzjmrJ3YIQvGeh8B71z2Un/6bpZWaxsFmgnZFuJSCSrYZBz+8FZR9Kz3k/el2XA5OB4V2dIgtgy5aNQd+WJ/eoLcym0dnX/Txlgo5P8X9aNq6C6DTgmMA5x7datl0+G4DyDbNGwA3L5+qj6eFQyPaorEWNzSNywXPTJx+tNegSxv2da1dwJhnahbaWYNkD7gUMTTxusowOGy7Y8q4MqpYSBYZZNhbJiGSo6jik9QpxSfY2Om6HmK8X4VQX/AMHPX7Uu2Tu3el/kdj0I4r7o92b3RpGaK4LBcBGjKucenj71mvVj7pmW2niwM7y68c+POQK4ck5zqLRWKUbKJD/wCLykHDOoz/APFAp/MfnQXRpdmqS8/u/wA6s1bS5Gt2nW4MpYnb3TEBVJzgelBtMjuLC/dliMp24OSSSM16uPC1A55ZPkP1tJksfarJJAI3JP7poHaag8pYRW9wzYyVCZNazb6hcxuGgEaMp5Zuv0FVtRXydE7t6Nmh3GZQOu6OteuSxzaaLfehcHcV3cquDzj3wPrSzY2VlZoneXSh1Uq8QY9f6VZFfwy38drbWzgINxd1+QnoPpnH9im97HFb2heEmzTadmo7mZZJspDH8zkceuB5noPrQrXdOu9QuZL5VIib5UABAVBwFz04xjg0yWdxB8O0VrcrOofcSvXPv1866MfeKynao8fGhBTc+cev+guqp9nmU9iU6g5qpLKVhu6IPE16edIguFKdyAnjnqaXTZpJ2lu7MgAxFViXou0qOnrnNdcpUrZKMeTpABbK4WRYjA5bG4KFOSPPFWxxTw3ao8LowOSpGCKfbTszbo/+bbAZCBs5IbHH0obqGjy2WdvI27iVpI54t0Vfp5JWdWu/4detSq9Bu5b2zm+cOIZTEHAHzAAHn15x9KldKdqzlaaNXZ+IC6uI/Vj9zn+dMEU0NnpsEe4YijVBz1wMUDsAbG5uCMszgquPA9M056N2V0jV9PhvpJviAwyVD/KD5cGvC9Irm/0ejmdRQnNd2aTO6IoeQ5IjX5m9TjrVgW+1AAWmmzOCOGIwK9OtdE02yjVbSziCr0wtaSrKMbFUeGDXo+19nL7h5gnZLXJ0LymK1TaSR1ag0fw+nu8yy3MrjjuyduT6qATXsDksD+ycg8UvX+hM0/xNofhZwMBlxn28iPQ/SufNGUUuPXkpjkn2J9oZ55pJn06eDapO5lIBHlVi21vewd7aOUliG1ghwc5wM0amnUKYNSh25ODIoIVj/KgGpWMluJhCo+HnjMbAHJKkYxnrUVHlFcXaKXT2arGw1KG7SVzK4jXChjgYNR7W0S7ln2Ngg70CksPP6etBbrVdTlQLJd3EYXoARGPy5oVFc3Vnd9/aExy+MgJJPv50PYfjRvc+xhNzoUEcve3csm/GVjGNpxyQaEXHabSLJl+D0wPIo2d5M+dy+3nVr3FnqmTqVkYJjyZrc4DHzK1lfQbOVQ9peZUnacwtkH1wDiqrSrI3/wC/Qn5iYrjtZqFyNsXdQKv4e7TkDy5oRc3mo3pKzXEsozkhmJH26Cme17OwmfbcX0Sxg4IU/MT5c0TGhWEMgEVvdXBJwBxtUg5z0GfLnIoxlhi/grf6A1N9sV9K0y6niMxxHCpwZGOB/f8AWiUMsU8nwkUHeBkwxKkswHt4cmmy30h9kTS28SbCTiaTcFHhhB8v0xRG10hWVFaQuBkBI1Ea8/3509Tm7aF1HSZ57J2fnt5VmsZnhJUsFbOB9eoNMmlpeGANdgz8Z3rx9v8Aimg6P8HtZLdSQMBwdzY9zzU2SE8xt9atDFJStsRzVUYLZFJz3cgz5mlQWMV7/iDe2kxURts3b+eO79aedsg/eVOfLNeXdobz4ft5esr5yUGR/wDWKHq03jfHsr6Z1PZ7VpfZvTV062eYO7tAsaqDgKSBzgeXnSd250BbAySLczG37pdyNKxX5mI6Zx4UnDtTqNpalba+nhyAPkkK0D1XtHe3cTC7vJZeD+Nyf1ryoPJKkjufGLbbs9A7H2EJ7PI4COHkfkdODgfpUon2Qjgt+x+mqigBoQ5yeSTyT96lfQQ1FI8qTttgOLsjfw6tOzCa4imyuJrgsoBH3+1ehdlrBdD0opI8UYYKSiA4XHHU8mq9ju2SefTirVgJHNc8PTRg7DLK5Kgq+rxqvyOX+lZptYfrHGN3m3NZhCoPNQqq9BXTxJWZ57+9l6zuo/g+X9K7tbi9AGZJJVz0f5v1qFdzUVtIdigeOK3E1mSe2gv48MoST3xn0/4NK93Yy6VKUT/R6GNhhR6jxX9Kd5rRX+Zflb9azELkR3UW9R0z1Hsa5cnplJ8oumVhlpU9o83urG2ue9eMmORT+Fuc+2K4i0WMqcRXMuQGQgBM+9egy6UqK0kSJIp53YwR71iktCeCAvopNJ7E3/KQ/uLwgBHo5KkC3soBwQXXvGH3/rXyTTLa4Z3nuJrjLZwDsVce3P50fNigXazEnyJzUitIWODHnHpTx9PFeBXkYEtLK1tXZoLVBuOSyoB+fjW428kpwqkL5k4oqLRAcgY9D0qOqohZ3UY8qsoJCORmg0eOfBdclfEn9KyapbXUOnSmykXvoSGw2TW4XBSZHAymcc5Fa5rRbuRbi3neKVf9oBB9CD1/XyIoNWqQy1ti/wBn+08d7I9tcnbcp1jxzjpkedHpIQ/zoNy4yeeRQHVtNjkdDOnwt0zYSaDP0yf61XZaxdabIIr1Vw3SVWyjj38D78UqdaYzV7QXnsXmjZkx5YPFeP8AbHsnrtlr0uoJay3EMpDbkXO3AAwQPavbYp4blN3Ck88HFXFWHzKfvTOCkgcmj8u3OqTwuYpoSki9VJwR965hhutYuEtIbZpGkIX5RnAPiceFfpySygmz39rDKG65UH+Vcx6XZRKBBaxxcYxGoHFJHDGLtBeRsWLQzW1nFAqhREgQADI4FSmg6eg8HP2/pUqlC8i4ADoK6HSpUq5E+Gq3qVKxju2QPMAaKRcAYqVKAC09KrZFk4YZFSpWMZcmKRtpIwcV3JEjQLLtAYnBx0qVKD6CVGNAMhRn2rkAAcACpUrIxOPIVy8aOMMoI9qlSsYXe0NuqW+VZxjkYPSqezOqXVxaAyuGYSMm7HJA86lSovsuuhqCLPBlxknIpK1+CPTLmCO3GIriUI8bcrz1IHgalStPoEOwZLdTWWr20MbkpNnIbnbgeHlTtYTyzKd7+fgPCpUqcHsefQRHTOaoldlDc9DxUqV0kDA97MCMNjIBqVKlAx//2Q==",
+      "name": "圆形化妆品架",
+      "english_title": "Modern Golden Bathroom Organizer Shelf, 2-Tier Countertop Storage Rack for Bathroom, Vanity, Kitchen Counter, Perfume, Cosmetics & Home Decor Additions",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "40",
+      "domestic_freight": "3",
+      "length_cm": "28.7",
+      "width_cm": "28",
+      "height_cm": "15.2",
+      "weight_kg": "1.2",
+      "head_rate": "",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "100",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1795902950449-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/modern-golden-bathroom-organizer-shelf-2-tier-countertop-storage-rack-for-bathroom--counter-perfume-cosmetics-home-decor-additions-g-605540860170278.html?_oak_name_id=6662005118670144947&_oak_mp_inf=EKag%2BL7H14kBGhZnb29kc19xbTd0ejdfcmVjb21tZW5kIKrW86CiNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2Ffb5c8b8b2e044096926dd67eb057a967-goods.jpeg&spec_gallery_id=230886335813&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTkxNg&_oak_gallery_order=232683223%2C1636995785%2C490798107%2C643970003%2C1685885537&refer_page_el_sn=200444&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1795902202889_pz9au32is5",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1795903041627",
+          "link_id": "link-1795902950449-1",
+          "observed_on": "2026-11-28",
+          "sold": 51,
+          "reviews": "",
+          "price": "131",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261129-002",
+      "candidate_id": "SP-E-20261129-002",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "木质沙发托盘",
+      "english_title": "Wooden Multifunctional Sofa Tray, Sofa Armrest Clip Tray, Foldable Sofa Tray, Durable And Portable - Perfect for Relaxing And Watching Movies, Making It an Ideal Holiday Gift for Friends And Family",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "25",
+      "domestic_freight": "3",
+      "length_cm": "33",
+      "width_cm": "23",
+      "height_cm": "3",
+      "weight_kg": "1.2",
+      "head_rate": "",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "60",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1795903328290-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/wooden-multifunctional-sofa-tray-sofa-armrest--foldable-sofa-tray-durable-and-portable-perfect-for-relaxing-and-watching-movies-making-it-an-ideal-holiday-gift-for--g-606930802171807.html?_oak_name_id=152654012144424930&_oak_mp_inf=EJ%2B%2F97aBgIoBGhZnb29kc19sbHFxZzZfcmVjb21tZW5kIOnzlKGiNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Faisc_image%2Falgo%2Fpass%2Ff3b9c914%2Fa8afafc6%2F792da297-20af-4a8e-b8f9-9befb75ab87f.jpg&spec_gallery_id=234761989170&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTI0OA&_oak_gallery_order=1778791238&refer_page_el_sn=200444&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1795902747256_7s2ypkaplw",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1795903398572",
+          "link_id": "link-1795903328290-1",
+          "observed_on": "2026-11-28",
+          "sold": 392,
+          "reviews": "",
+          "price": "83",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261129-003",
+      "candidate_id": "SP-E-20261129-003",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "10pcs金杯",
+      "english_title": "Golden Stainless Steel Drinking Cups, 13.53fl.oz Each, Stackable Metal Tumblers for Thanksgiving Dinner and Christmas Parties",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "38",
+      "domestic_freight": "2",
+      "length_cm": "15",
+      "width_cm": "8.3",
+      "height_cm": "5.8",
+      "weight_kg": "0.51",
+      "head_rate": "7.5",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "120",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1795942544786-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/6pcs-golden-stainless-steel-drinking-cups-13-53fl-oz-each-stackable-metal-tumblers-for-thanksgiving-dinner-and-christmas-parties-g-607600917745571.html?_oak_mp_inf=EKOf%2BObBk4oBGiBlZTljNTA2NGZmNzY0ZDk5ODczZjM4YzdkNmRlMjY1YyDz04e0ojQ%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2F70c47525d491432383055362c60bd142-goods.jpeg&spec_gallery_id=239539293053&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=MTQ5NA&_oak_gallery_order=96266389&search_key=gold%20cup&refer_page_el_sn=200049&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=search_result&refer_page_id=10009_1795942332369_9oo6ran9zc",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1795942644412",
+          "link_id": "link-1795942544786-1",
+          "observed_on": "2026-11-29",
+          "sold": 22,
+          "reviews": "",
+          "price": "100",
+          "variant": "6pcs",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796108721130",
+          "link_id": "link-1795942544786-1",
+          "observed_on": "2026-12-01",
+          "sold": 23,
+          "reviews": "",
+          "price": "117",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796232328713",
+          "link_id": "link-1795942544786-1",
+          "observed_on": "2026-12-02",
+          "sold": 25,
+          "reviews": "",
+          "price": "119",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1796634350293",
+          "link_id": "link-1795942544786-1",
+          "observed_on": "2026-12-07",
+          "sold": 35,
+          "reviews": "",
+          "price": "95.14",
+          "variant": "6",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261215-001",
+      "candidate_id": "SP-E-20261215-001",
+      "image_data": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAC0ALQDASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAABAUAAwYCBwH/xABDEAACAQMDAgQEAwUGAwcFAAABAgMABBEFEiEGMRMiQVEHFGFxMoGRI0KhsdEVFnOSweFS0vAXJDNDgoOTU1RicvH/xAAZAQADAQEBAAAAAAAAAAAAAAABAgMEAAX/xAApEQACAgICAQQCAgIDAAAAAAAAAQIRAyESMUEEEyJRFJFSoTJhQnGB/9oADAMBAAIRAxEAPwBnp3Wd2LhBcojIxUEDggEVvFYMoYdiM14qkp2KwOPKp/TivZdO/b2MBHOUH8q8P085StNnv+ohGNNBKkVegzjFAR6lpYnmjbU7RXt8+KpmXMeDg7vbnjmjTqGlRXlnaHUbcz3wDW6K+4yg5wRj04PP0rYkYmxzaOAoBowqHFAeC8XcUXC5Iqsfoi/s63tFweRV8bq/Y1W5VYmeRlRFGWZjgAe5NL4tW0yRiYtQg4UycvtBUd2Ge4GDyOKa6FqxzgVU9uCcrwaH07UrbUbOO6tZkngkGVdTwaOHPam0xHcWC+M8XEgyPeuJYILlcjGaJuXgggaW5kjiiQZZ5GCgfcmlcN9p93Iq2d5GzyDcinKlx7rn8Q+ooPWmNHe0UXFo0Le4ofGPSmcqynhhQ3y5J5qTRVP7JCsDABxRPyFtIOAKq+SO3IrlVmiPrRX+0d/0yx9KiHpQ8mmD9xsUbFcnswrl76yN+tkbmNbt13rFu8xHviucYguQomspU/dzQu4xrjkeX/WtG6lcgilN7aeOzFTtY1GcNaKwn9gsV+8ZwTkUwhuo51wCPtSCe1u4s5f+FBlr1DlZsH7VDaLUmao2UTHJWpWZGo6sowLgf5RUof8Agaf2eZz6BqNk0UcwhBdSB5845yPSvR+k9SSe1gtif2kaLn9Kp6g0MfKLOl4kvgAsy7CuR96QdMXaR3tuUYHKYJ/hWfHyxTSfk1T45YNrwLumRJc/Fj4hWlrZ/OTz20sSRAgDLOoySeAOaBtNF1DoPrro7T9RuEmvfBecI0n7OHLNiMN7ZGSfdjW/6Y6Q0/p/q296ittR1CW+1DcLgStGUcEg4wEBHIHYimPU/wAO9B6y1231vVr2/jktYPBVIpESMJyTnKE/vH1r1lGLR5LckzL23xP1q96rsNHklspItT0uW5aWGM4ilUTf+EwI3KNgGTnkHBpH0l19qmhdCdJQBmvJ+oNRmiaVozLLGolw5GT53JcYzwMeua1en/DfoLTL3TLmPX9Vkn0xHhRnuw2+Js/szheFG5sbNp8xyTVf/Zj8PP7ujSP7a1No4ZzcWkzXQ8SzJOSIvLtAPrkEngk5AI73cX8l+wcMn8X+hr4/UHVnw31nTtdiOhXslwLW2nkUxicGRRHkAnG8kIf/ANjx6VlbfrbUdHQdN9W6LCmo6dZTvZzSRgpKiwvlHH7yMARkEema2z6b0zN0rNoNzrF5exTlWlup7lmuXdWDK5f3BVcYGOO1CXXTvTWrSvNq/Ueoalc/KPZRTztCGgjdSr7dkagsQxGWDHnjFTlPFJ3yX7KRhkSrixBa/EC80X4ZadqNha2Mb3jm3srGOJmLyb+T+LOAOPUkkUfJ8QerDrOqaFZWUV1q+lW0TvHb25dJZm2llPm8qKGxnOSR+VfLL4c9Iafc6ZPbdVasH0rJtN7wOsRJyTgwkE5Oec1fF8POj7fU7bU7TqPVrS/iDCe5gvQkt5lyx8VguSTkjIwcfYUFkxx1zX7OcJt3w/oF+K2tX846Mt762eys9Slje9hZuEclMxsexxub9K9A6x1TTOm+nW128jDHTF324U4JYjaFH0OaD1uw6P6m6eTRdRa3aziULEqPtMWBhSpHYigj03oV0tumr9S32t29tE0UcF5NEEAK7ST4aIWbHqxJ/OnWTFbfJb/2ibhkpLi9GaHxO1mGDp6e5WzkXX7WWVFERxBIpO3HmBK425BOc559KH034kdRX0fR8+7TQOobie3Mfy7YTZIqg535P4u305z6OLb4f9HWfgAa1eTCzgkt7ISzRsLRXYlink5PmIBfdgY9hQ9t8P8ApSxi0SOHqXUwuhSyTWWZITsZ2DNn9l5uVHep+5j/AJr9lVGX8P6Er/FnqCLRFlH9ntKdXk01nNu3YBSGA3Yzyff0o9PiRrVvrep6HqEuliew1SC2e4ClC0Mm/Phx5O5xtGO/fsaznW/QNraWFjbdLajdXqy6mb+58eWL9kSMFlO1eTxwcjj750978O+hL5kupta1IaqLz506ok6rdM/oCQm0AYBACjGOD3yY5ILuf9gcZeIf0Z+7+Luu2+gXNwkFmZrbVn04tLCQzqOQxG7Ct6Hgj6CiNR6o6l6f68W11PTNIvdZSymmiktYnDMoViq8tz27YzjjPNM7n4ZdBXMM8J6g1ZIJ7w3xjE6NiXGM7mjLH8ye9M+oOlukuoep01+46i1GC+jhEKNbypGFA7MPJkNnnOe9FyxPuS/ZyWRf8X+jLXHx1C6FELdo5dXmZIXt7iEobeXOHPB5T2HcepNW9VfFDVenL3qHTVW0mn0qSLw5pIj545ACAwDAbhuHIGDjtT65+HPSHUf9oNc31xqV/fbDJdFo45lK9iojRVz91OfWqtW+Feh6na6hFfXepS3GpTrPdXZeMSy7fwr+Daqj2UD65pvjJWmDa7RdovVOoX3xO1vpi/a1kgs7eOaNooihBZEbHJOR5/4enan13ppBLR8j2pHZ9I2Wm9X3PUsd/fzahdwrBN4pj2OFRVBwqDBwgPGOa0MF8VbD8iklXQ8bWxW0TKcFSDUrQjwJRu8vNSk9sfmZLVHLaBflvxm3f+VeZdL3bC/h5OAWA/WvQLu+gvtGvI7aVJpXgdUVGyWJB4FeY6K7W+qxo6lGEpBBGMVlzf5RZrw/4yR7Haz8KQaE661Se36Xh8IkbpwshHquD3/PFSxfMan6UyMcN3bPbXMYlhkGGVvWtMlyi4/ZmT4yTMD0xqS3WqmG5EbReDK/nA/EI228n64/hV6zWFzpgvDf+FN4aSvFxgDeUYAAd9xQj6FvatD/AHA0CRiQLhAfQSdv1qxfhxoDdzc//J/tWWPppVTSZd503abRm1ngtNatoWV7uOQS74hIA+0bgrKe2cYYD1OB600mtLR7eN0u3mhjaR5CioshAUbUwAfMSQDyQOTTuH4X9Nyjh7oH/E/2rv8A7KOngeTdY/xP9qovStLpE36hN9sybW9q9q7RXsiv4Amjd9vhyeQEjIORzuHIxxgkV3YyQ3mjaaslwIjJJukCsA20yBS3Psua1q/Cbpph+K7z/if7V8b4S6AvKm6P3k/2ofiNbUUd+SnpyZk1ms7XqjR7SGVriGdY5ZZJHBQhu424GOx7k9/pVJngcMtxcPamFo//ABMLujZiGPAPIY8ZP4RWxT4adOxnzwTN95TXb/Djpphxayr9RKaX8aXXFDfkR+2Y6drCytZJLv5xnjnSFgk8YADbyWGA2QAqn0/F9ie7dIo5J9lyLjw2uIWIcADEQKHn3JYA/wD4VqF+GugxyCSP5lGU5BEnaqj8MOn2Ykm5ye/7SivTNb4oD9QnrkzL3S21taSsbqQTQxCZl3gqwEpjZQccNyhHHv8ASrNNvbZrLT57wIlu8Nx478btwDeHjP72QuP6VrE+GOhfLvCkt2I3ILKJOCR29PrQ7/C3QUPJucf4n+1H8Vp2kjvyE1TbF7WemnVji4lDCaM58SPaFMqofLsxwCW9uO1ARaZBOirFLcGURo7/ALQMOVQngLkcsw9e1PR8Men/AHuf/k/2q23+Hek2chktpruNipUkSdx7dqP499xQvvV1Jnn6ateWfUXhWQlEsdxsiWQYYkNgBh7+4r3CSNJ059ayun9G6RpV381FC8twDkSSsWIPv96dJO8TepFVwYvaTvyJmye41Xgqu7J4zleRSPV706dZ+NnaNwUnGSM1ro5lmXH8K4k0Ky1NJIbmEOjDOPY571WcG18RIzUX8jJXZuLCVY5tW8zIHG2LjBqVo9X6Vtr+9EjXEybUCALtxgVKyvDms0RzYmtmJ0ax1GOzEtzpsFnL4jKAu07ePKe/vWF6lgl03qHThM6PNsDOUGATuIr1y5crBheTuzzXknxHk2dV2ZJOfBU4/wDUe1Lmi0u2x8L30bSxvnMAIIBUcjFNIr+SVRs8uO5IrLacJSEITIIGRnvT23SQONkeAe/NWTJNDyK7fGM8/arvnZVfbkH17UBFHKVzsOauWGXw+FJbHfNUtk6Qwh1OQYK4z7YprbaqzrtmwD74rOxQSxn8B/Wi1ErDGymjJoVxTHxnlU7lII+1Xw3r8K5BJNJrN7lHCFMp9T2pmINx3eXP0NUUm9om4paZfMkrjIK/YCl08s8Unpt9eKPg8VWIZcr75r7cQiQcYOeaLVrQqdOmLDfyH8IGB64qfMu44wPyrmW1lQnw488+9BavOdL0O9vpHW2W2haQyshcJgZyQOT9qRNjtIPF3KoIB5H071Yt5Iy4bGftXkWnfFDVhqMHz0FnPbLatL/3d1JuP2cjhwQTgDw9rEZCng8kYd6j8TTZOjRaPFdwGJpTNBe7lIVUZtvk8wxIMH15p6kLcTdyyy7srjH2rgXki9+32pDrGsalFpvVF7YeEsWj27GMyREh5EQu/PGeMD2zSJes3juNdTUdV06xS38UQmSJs27KzgIwzl2KJvAHJyMelDiwqUfJvDcSPzkAfahzJIc5b7cV5jd/EzVbXSrK4NpI8Etq8jXUVuWWV9+F2sA0YwuNw3HDHFa7pTqxurbB7n+zjZDwo5kBl8TcrlwM8DBzGeOe4pXFrsZSXgeJeTRSHzD6cU90W+a5ldZDkqvtWbkSXccIeMY5p105GwuJyygeQYOfrS42+SOyJcWM7kyCc47VK+3EZadj/OpVn2RTVGOlYRQZbAYtzn7Vh9YsLLV9ajusRTPEAit3wc9v409/utdTW7R3WoTzKzknPB5Hua5i6dgsBHbxKu0bW++DnnP2rDLlJ9HoR4rpndvp5jULt2447UdLbSpptw0EE0soQ7EhZVkY+gUtwD96uOnw7t7W8RBPogoqCKyglRWjgDv+FSoyfyqmoq2RdvoxlradfQTW0sNvfSoLZvHF0Yfxb1xtUNgsF3YBIB7kjtT+xj6wGvRyXlun9mbyHjEaB9uyfnIY87kh9P8AzD7caLVZ10m1D/IQOT2BUc/wrzS++JOopqPgwaRZbc4wYNx/WlfqoJ0dHDOStGivdN6v8LQJbGScPJOZ76Py7VUyxttbJBwI964Hr+RpXf2nxHlW9nt4ruMmUOkKPCMrtkKqhzwMmMNn2OM+rXQNdv8AV9QSF9MtFBGTiDFOrvXLfTdVisZdNhkd+5RACPyro+sx+QS9NkukBaFH1XFqoTVbdEsMTE5KsQxkYr5s5I2kAcdq0iM2/jirms4Li3WRrJEDYxuQVQNMtY3ybOP/ACCtF8toktaZat2jRq65ZWGQRS3WhNd6XPDaSmOd9u1t2MYYE9voDRItzbW0cMYO1FCjj0FdLHn/AIa4akDn50vlb4Af4Q/rRUBvQwzeA/8AtD+tKde1yw6egSS7bMkufDjU5Zsev2oC31F9c05bq3uNqry0YbAHPY+9QyZlj/2ykMXM10161tDue6HqciPPasdrHxNs9KJDTTu4OMeAo/jmtHc3q3eirGIHMm3BJ8ozXmmr9KwahdM06Yyc8MazS9Rkv4spjwRauSGtn8UoJEdoYDEGYs2I0G4nuT9a01l1TJdWJupJ3gQe8IP+tYSz6RtIo9iRgD65rXtaPJoDWKRQoSu0OuQaT8jKvJR4MT8D/TtZttTj/wC76pDK3bHh7Tn7Gu7m1upO14g+8Q/rSDozpuKzcrdEMfXI4amfV+u2XTzxDbuJ/HGDyB9K1QzNw5z0Z5Y0p8IbLItKuvEDfOof/aH9at6ftbnQtItEugZ51hWOZg2ckDk59eaDsb2DUbRLqzm3RuMj0x96baeS7OGJOMY5q63uJOSrUi2/1G2guikjsGwDwM1K+XcYkuXZoY29Mlc1KSXu26oMeFKyuTVGVDvtMt9qHF9ZTSr4lkC2PYUY0mox8GKJ/SlGta2lqsNrcwpE9y20nGePWqTlxVsEI26SEPUnXGm2OoJZWNsrH/zZh2X6D61VHYR3l7FqFtcZ3+cEntVOvdPadp7pOXE5lJdFJzu+p+lVWt54eOcY7AV5uRvI/kbsaUF8TZ6h41/Zqskx8o7INo/rWUbS4EkPkBOec0+03UkkUI7DmqNUt/AuQwHlbtQcb2CL4/FHzTNPgVxJ4YyOxHpTFNGhudRW68PMq/vMc5H1r7pkDPGAo70ZealDp8JjRgX9TRjBdsWc3dR7ButNYmsen3jt4S7MNrFD+EUH0fe6vNoJl1FfFjj4WRjhsfX3pVd6kbiQktxVmsdVPH0v8nAvhkDYXXg4/rTrK1Pm34F9qoKCXk1TXCKMsrE1Tc38cMPkAMznait2JpJ0tqJ1bQIpJBiSL9m3lwMj2/LB/Os/1ZfyrrcSwswFrhh7Fvv/AKfStU8tQ5LySjiuXFinqHprUrrWZrm/dm38lyeEX0A9vtROixW+lJtgySTks3c/0o3XeoLnVLe3gddoRAZMfvN9fsP9aSCZlbgECsVWa09G7sdQWVQrHvVGqQGPzgcGsva6i0TjBwK1VlexarZNAW/a48tdxA3QHaeZxjmtDaW5lIXHFItLiaS7MeDlTgin15qcGkweGGBlPf6UVH7BJvpB091Dp0O0EbsVgdfsYNavVk3mOTOCfQj7VZeaw9zISz96CF2FbOeRQls6EeOzf2ukWPTXTIk3gMg8QsDw2e4x7Ufpd9a3aeJE4IcAivMNb127uNG8DxmMaHG3PYGnfw+1B4NK8O8DDa5CHBOUGCCSfvj7LWnDlqSilSIZML4uTds3M3hmZ+QealKri7gedmWUqCe2Kla2yKjoOe5nQ7ElDj7Cs3rOjSdRzXFxHMou7Q+GIxx5cA/zJpjFbtCv43DYrD9U6pc6F1VFNFLJClygDMP3mU+b+BFZvUNuOy2GNS+PYRc6bcyyKDuYRqEXPsP+s/nVB0u6TspNekWmlCeBJOCrqGB981e2mWkC5mZRUFilVjPPBOjzKOK/t2DCNjj2p3HqRu7AwXCPHLHyjMpwfpmneoavp9kpWCESOPVqUSSXV5ZSXly21T5Yo1GAPc4oNUOny3R8v+q7extvlbNtzgYeT/QVmJtZadyWfOa10el2mtaeJBGq3KjDED8X1pBd6D4DkGMDB9qDf2GNCk3/ALmrbUpqV2llKT4cpwdvcevH6V0+mKDjFFaVo1614ZbBMzxqdpxkAnjP86XTHejSWEkNrrEtlb4SGGEfsx6Ekcn61W0miak11pl9thuo3Lq5437juH88Ul0q2m0m6ukmn8a4LZmY84Y8kZ9cAD9aS9VxTLqVtqNrGSmBHIFbPIJYMfbJLDHoFHvTPWNE6uejYHpzxOcZzVbdKMx/DWvsdTsZtKt7lQP2kYbn7UJedSRQg+Gqg03CKW2Isk26UTKt0VK5O1WFUN01eaa4lW+hhKnI3tR9/wBTXM/lSQjPoKr0mwkv7kT3bFlXnB7UNeCny8lJvb+1E8lrAklw6hndScKMdwCM81np5b6dyz8k98mtFLfG36jM6fhPlI9Me1NdQ0WC/h+ZtlALckCgHo8+8O4Gcg18IlB5Bp1dWE1u5HPFCkMp8yjFCx6KtKgF1qsNtOhaKU4YD2rWy3EcesC3jRYkjjUeEO6jnGfrSCxlltpWubSEyTxr5MDOGPANc6dBd2tzNdagS97OxZu5Kjjap/ifzFCO5oWS0zTMYmOdzfxqUCssrjO5F+mM1K22Z6NtJA8r7VGF9f8A+1m+q+nIbu0R5Y1dEPvyD6Y/X3/Ktoy7sEmgr9F+XKSMCjcEHHb2qmbGpRaZHFkakqM1o3U4t9ITTzJmW2XYN3BKjt+Y7Uvv9dmuGKhjXy50Q2+qRyLEJbY8ZL4dD6c9iPv/ABqqewFrqAVopkic8MykgcA4OOx5FedylVSNvGKdxXZ1p1nJfXK7xkE8051rZFCkEfCoO1M9MsUtbbxQAeO4pDrEheVqeqQilylrwV6JdfL3GM4BNaS6tI7uLeB3FY20JE64BPPpWutr+3tbdTeTJCO3nIArotdM7ImvkhDeaaISzthUXkseAKTQ9XPp9tMLJkhjbIWVx5pG9gPb/rj076t6o07JW4ukkiwGjtYCd03GRk+x454HP0rEW8d9q90k86LHEi7UROyippb0VXyXyNJa3Li0LOSWdizH3JPJr4msGzvkjfDRPgYcZB57fn7/AGo/T7MC1QZ/I0NrGjyTqpyQpHPFaJK4CJrkOb/U7NLaJbRjECPwen5Gkz3Ekzc55pXYwXi3SW06s9spJ3sOFGPX2+/8DWoTRpLZVleRJIZBlCpyeBk/fHv9ffis6XEo6KNPsWlkUkZFaoqtpprAcEjFDaPFDMpMTq23hgO4+4q/WnK2+0U66sm9ujI3bZn3D3rT9P32YxE3asnd535xTHSJWV19KW6GatUaq/0tJ0LqOTWbvNK8PcSAAOSTwAK1sOo2kUSrczqrYzjPIH19vzpB1ZPp0tufGv8Aw7ZGwyx/vsDyo9Sf9vvXTSq0ThJp8WDWPUFppGmSJZWvzM34nlbAA9sZ/wCv1xSNJpLmc3BkO6TnLcml4kl1I7bceDaq24Re/tmncVq0aIGiOT/w8iqYk/I0kk7RajMqAbwT74qVyYJ8+SPj65qVopk9G1gkuZM7ZA6j0LcijYpYypE4IPsaRsPlSCncn0otL7yftAsg9T61oozPfQx2Wt7+zADjsRSbXul7iS3K2N54eFKhJBkDOMgHuO3oabWTwTsvhkZz2q/UZHSTtkD0qcsUZxtnKcoypHmEdx1h05DcF7Z7sPwp+YO1B9AQf50iuOtdfiYpJ081w5/eZh/WvaoirwkEAg0HPpFhc5D26Fvtior07W7L+9Hyjwm31zq43lw6WbRxTKVWMycRn3HBr5/YnU2sXiz3106MAoymcjHYgk8H7V7YenrGHOIyB9Dmq10W3QEoHYenNd7I3urweb6V0THZ/tp8yOR+Jzyf15NaGHT0jIAXaBz2rWPYxKioIiR3PParIYIIRgRrgHIz6Uyw7A81IV2umySRqUgP0PYUZJo0bxqZpc4PKr2piHIUsGLL+tUSOZQNrd/SruKqiKk7s+R6HBcRiNAuweg4pHqnTN5BvbS7rwgTzEy7o2+6nitZpiOhJ5GASfrVFzOHl85Pf0qU8UWtjRyyUq8HlOqaj1JpU6SmxuIvDz57R9ysSc5Kv6/nQWqfFCVLOGF45zOBmQz2reb/AC9v1r18xpP5WUMDwRj0pXqXS2l3TZa1XPqRUfYf2W92P0eMTfEqOTj5SLPv4cn9aKh+I0h0orZ2dx86rfjjhO3Ht569FfoPS3yUCo3sQKpHSFpAcDwl28Dy1zxBU0ea/wBpdSazctIFMaMeEdtwUYxjHb19c1otK6Xu7uQXF9NLNKP/AKjEn8hWuh0qOP1UKPULWh020hjsJ28QAkYOVoLEF5KMrBYeCVVVxg9u9N2jbaAUxxRIsYHmDo+4/T+lNVt4yu0pwO2avjhRLJOzPiKTHIx/GpWlSGILwsdSrcSPMXzIgBzg0C8QIGFBX7VaC0QLZDHuR2r6rGSMNkA+3tR7AtdH22fwXDKpGD71fdanMZMsDg+9DqpRt2c59M1YwZsGhsPk7i1GUHmMBPcHmj4btZFwePvSYxtGwJbPvgUQgY+4ooDodJtKeXDCuPDZsnkE+3egomdcYJFFQ30bu6GRGZCAwDDKk9gfbNMt9idECuMhyDUMSnsKKKhxnua4a3ZgQc4o0CwbaMeVs1wwIBDIMUTtxJ4KupkI3BM+bHvVDwxmLx2lXYf39/l+nPag0xk0F2EoAYY/d4pbeSbZMiMkk+lGQwvHkHPNUqFuAWjZXU5GVORQdtUcqTsoiuhHwxbPsaJ8Z5ADEAfueMVyYFyYxguACR6gen8j+lU7Hibv/GhTGtML2M+N4Ax3xU+ThkXKgHPP0odLt87WHFFLMr9qKSFbaBZtN9VAP2rmSyaLT9xBJLYx70wXj8J/WrpP2lqFODzXOCO5tGQMbQybl8rA54ou21eRPLIAT7UwuNNEvYc/Wll3aPEyjb25x3FTpx2VtSGaX8LoCRtPtipSGZbjxONq8dialc8jB7aGLxSMANmF/U0N4PhEqh7859ayket38YJFyTkcj2q+DqDUFt9zOGJGTxRckzuLRqkiI8wYn8hVrKzDIdkPqRj/AFBrMHqm7jjDFUOfccVdF1a75L268HGaPKIOMh60crDHzEv+VP8Alr6iyAYa5kH/AKU/5aSL1bC0uxoG5PfPFEf3lsNwUrIpP1oXH7DxkOoiy95Wk++Bj9AKS6l0udRkllg1eeynd2dZIVIKbniYjIYE8RY9PxGro9e06XgSsMe4q06pZd1uQp7fSnjJLom4N9oEbprUUuopYeqr9VRmJikMjq6sHG0nxA3G4YIIOVFO7SzaDRdPsJNSvJZLTwzJcmVvEnZe+4sScMe4z64oRL2GTB+ZjI9PSrlmUjyyofsaZy5aF4Vs51rp9tV1RdRsdZuNLuvD8JjHuZWUBseXcACCxOR9jnjC5uhb5l8H+9FwbPcjfLmJip2qoxzJgZK7uABk9icktPFbjDZz7GrEupY+OcU3Ni8EHyWxbU5LsXM2Gh8EQFsxDnO7b7+mfas2nS1zDcOsXUN+lk7QsIDJJuTZKzsquHBwwbac5OAOcACnq3wIwwwa+krIM7qVOuhqvsTN0xdvdR3C9S6gxjiRNu4ruKyO+TtYA5D7cEHgDOaM0i0vLTQ7a2vp2nuIl2tK77nf6sff9avZmRfIx+1fFuWxhhnHqa5y8MKjW0Vtbyf/AHMv+VP+WuQJAcfMyj8k/wCWiDJGwBZ/yFBXE24Yt/NzyfaptJDq2GRzSIRvuZCB3yEx/Kixeo0OQQce1I2LbCXOAP8AiOciqHvDGuY493qcdq7lSDxs0DSmdWCMD7AHFWiDH4k3ZOcGltjdrkMwRQRTaORWXKsDntTLe2JLWkVNZwOclAD9qlEg7eODUpqJ2zx3aDIAf3mJJruEbWSME7f9s1KlZkbGd3gHyzDAI7ULI7Qq4Q8bc4NSpRkBHSRKELc5Xt9OK6l5tmb1A71Kld4CVQE+IRnOVDVZMSIGHvUqUvgbydRMwYLuOFXPevpuZllVRI2Dn1qVK59A8ke+ukmwszgAe9XQaxfbc+OxNSpSW7HpUHwa7f8AOZc49xRtprt7I5LMhxx+GpUp1JiuK+hjb6rPKSHWM+n4aZQzlyFKLjipUq8TPI6EYeXcfT0FCFjvTHGSc49alSlY0SOfEl8JgChHIoKWMRbgmVCsBjNSpSsMQgooUEdzV0M8iEbW4qVKp5FG8Fw5iBODUqVKckz/2Q==",
+      "name": "金色不锈钢餐盘(带弧形）",
+      "english_title": "7pcs Golden Stainless Steel Dinner Plates, 23cm 9.06in & 26cm 10.24in Two Sizes, Round Reusable Metal Serving Plates, Heavy Duty Elegant Dishware for Family Dining, Parties, Holiday Gift for Christmas, Thanksgiving, Housewarming & Wedding 240 sold Sold by Everflare Kitchen 5.0 out of five stars",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "38",
+      "domestic_freight": "5",
+      "length_cm": "14.5",
+      "width_cm": "14.5",
+      "height_cm": "10.5",
+      "weight_kg": "2.75",
+      "head_rate": "8.7",
+      "warehouse_id": "",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "101",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797355679240-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/7-11-21pcs-golden-stainless-steel-dinner-plates-23cm-9-06in-26cm-10-24-sizes-round-reusable-metal-serving-plates-heavy-duty-elegant-dishware-for-family-dining-parties-holiday-gift-for-christmas-thanksgiving-housewarming-wedding-g-607268728885804.html?_oak_name_id=824897867776415466&_oak_mp_inf=EKyk%2BabsiYoBGhZnb29kc18xczVvcGVfcmVjb21tZW5kILax7dWnNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F7f2ab928-09ca-4248-b208-107181605766.jpg&spec_gallery_id=236799216894&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTc2OQ&_oak_gallery_order=1751872598&refer_page_el_sn=200444&ab_scene=0&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1797354818339_wk3f1nu61i",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1797355925624",
+          "link_id": "link-1797355679240-1",
+          "observed_on": "2026-12-15",
+          "sold": 240,
+          "reviews": "",
+          "price": "122",
+          "variant": "7pcs10.24in",
+          "status": "",
+          "notes": ""
+        },
+        {
+          "id": "obs-1797704410604",
+          "link_id": "link-1797355679240-1",
+          "observed_on": "2026-12-19",
+          "sold": 262,
+          "reviews": "",
+          "price": "136",
+          "variant": "7pcs",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261219-001",
+      "candidate_id": "SP-E-20261219-001",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "13英寸金色圆形托盘",
+      "english_title": "13\" Golden Round Serving Tray Suitable for Coffee Table Ottoman, Bathroom Decor",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "",
+      "domestic_freight": "",
+      "length_cm": "",
+      "width_cm": "",
+      "height_cm": "",
+      "weight_kg": "",
+      "head_rate": "",
+      "warehouse_id": "",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "60",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797704853456-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/13-golden-round-serving-tray-suitable-for-coffee-table--bathroom-decor-modern-polished-foil-decorative-plate-with-sturdy-handle-for-snacks-desserts-spreads-appetizers-elegant-for-entertaining-and-use-g-606308602337199.html?_oak_name_id=3608215222754691268&_oak_mp_inf=EK%2Bv98bz7YkBGhZnb29kc19rYncxMm5fcmVjb21tZW5kIM6VmPyoNA%3D%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F4b29153e-06fb-438e-9fb8-4bbee89705d5.jpg&spec_gallery_id=784644&refer_page_sn=10032&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTI5Ng&_oak_gallery_order=789088863%2C159915351%2C2038608902%2C1250131138&refer_page_el_sn=200444&_x_sessn_id=qdxlshebq3&refer_page_name=goods&refer_page_id=10032_1797704255498_eaunoq1bsd",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1797704898671",
+          "link_id": "link-1797704853456-1",
+          "observed_on": "2026-12-19",
+          "sold": 322,
+          "reviews": "",
+          "price": "86.8",
+          "variant": "1pcs",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261219-002",
+      "candidate_id": "SP-E-20261219-002",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "金色长方形托盘",
+      "english_title": "",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "15",
+      "domestic_freight": "3",
+      "length_cm": "32",
+      "width_cm": "20",
+      "height_cm": "7.5",
+      "weight_kg": "0.612",
+      "head_rate": "8.7",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "80",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797705565592-1",
+          "platform": "Amazon",
+          "url": "https://www.amazon.com/dp/B0HDNN14R1/ref=mweb_up_am_fl_st_na_un_up_sm_web?th=1",
+          "label": "",
+          "link_type": ""
+        }
+      ],
+      "competitor_observations": []
+    },
+    {
+      "id": "SP-E-20261219-003",
+      "candidate_id": "SP-E-20261219-003",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "鸡蛋篮",
+      "english_title": "",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "15",
+      "domestic_freight": "2",
+      "length_cm": "20",
+      "width_cm": "20",
+      "height_cm": "13",
+      "weight_kg": "0.38",
+      "head_rate": "8.8",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "50",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797705937495-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/1pc-egg-organizer-basket-cute-hen-shaped-egg-basket-wrought-iron-kitchenware-with-lid-creative-fruit-and-vegetable-storage-basket-fun-decorative-item-for-countertop-or-living-room-storage-as-a-gift-for-easter-mothers-day-thanksgiving-gifts-g-601101390100900.html?_oak_mp_inf=EKTz0pat1ogBGiA0ZDI4MTBlNzU4NjQ0Nzc3ODBkNTNjOWNhZWVhZTM2YiCfz%2FT8qDQ%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F03e9442b-d9f3-4dc4-a4b3-a35d12ccb41a.jpg&spec_gallery_id=242718&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=OTk3&_oak_gallery_order=1019536220%2C1827869858%2C794477329%2C1187712315%2C1529344961&search_key=Metal%20Tray%20Iron%20Art%20Storage%20Desktop%20Living%20Room%20Coffee%20Table%20Decoration%20Baking%20Paint%20Process%20Bathroom&refer_page_el_sn=200049&refer_page_name=search_result&refer_page_id=10009_1797704950218_9bamqsmfwi&_x_sessn_id=qdxlshebq3",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1797706021066",
+          "link_id": "link-1797705937495-1",
+          "observed_on": "2026-12-19",
+          "sold": 980,
+          "reviews": "",
+          "price": "66.8",
+          "variant": "",
+          "status": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "SP-E-20261219-004",
+      "candidate_id": "SP-E-20261219-004",
+      "image_data": "data:image/jpeg;base64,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",
+      "name": "铁艺宽口花瓶",
+      "english_title": "",
+      "category": "",
+      "target_region": "east",
+      "purchase_price": "17",
+      "domestic_freight": "3",
+      "length_cm": "19",
+      "width_cm": "19",
+      "height_cm": "11",
+      "weight_kg": "0.35",
+      "head_rate": "8.8",
+      "warehouse_id": "east_shopwin",
+      "warehouse_ops": "",
+      "ad_cost": "",
+      "sale_price": "37",
+      "daily_sales": "",
+      "stock_days": "45",
+      "benchmark_type": "半托链接",
+      "temu_semi_hosted_band": "",
+      "benchmark_low": "",
+      "benchmark_high": "",
+      "operator_notes": "",
+      "competitor_links": [
+        {
+          "id": "link-1797706258449-1",
+          "platform": "Temu",
+          "url": "https://www.temu.com/1pc-vintage-golden-metal-vases-small-pedestal-centerpiece-bowls-for-wedding-party-tabletop-decor-christmas-home-decor-retro-display-g-606044327670816.html?_oak_name_id=7940466822298743677&_oak_mp_inf=EKDo%2BYab5okBGiA0ZDI4MTBlNzU4NjQ0Nzc3ODBkNTNjOWNhZWVhZTM2YiChz%2FT8qDQ%3D&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2F38bd97a8139745b187a7db9067a92c7a-goods.jpeg&spec_gallery_id=224490163599&refer_page_sn=10009&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=Njk1&_oak_gallery_order=389237302&search_key=Metal%20Tray%20Iron%20Art%20Storage%20Desktop%20Living%20Room%20Coffee%20Table%20Decoration%20Baking%20Paint%20Process%20Bathroom&refer_page_el_sn=200049&refer_page_name=search_result&refer_page_id=10009_1797704950218_9bamqsmfwi&_x_sessn_id=qdxlshebq3",
+          "label": "",
+          "link_type": "半托"
+        }
+      ],
+      "competitor_observations": [
+        {
+          "id": "obs-1797706297502",
+          "link_id": "link-1797706258449-1",
+          "observed_on": "2026-12-19",
+          "sold": 394,
+          "reviews": "",
+          "price": "46.5",
+          "variant": "",
           "status": "",
           "notes": ""
         }
